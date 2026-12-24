@@ -1,0 +1,213 @@
+paper,folder,ctype,value,unit,Pa,conditions,where
+01-02_HFan_2023,cold_plate,Liquid / cold plate,309.59,Pa,309.59,NCGA optimum,Section 4.3
+01-05_Qian_2016,cold_plate,Liquid / cold plate,527.7,Pa,527.7,"2 channels, 0.001 kg/s",Table 2
+01-05_Qian_2016,cold_plate,Liquid / cold plate,326.4,Pa,326.4,3 channels,Table 2
+01-05_Qian_2016,cold_plate,Liquid / cold plate,373.3,Pa,373.3,4 channels,Table 2
+01-05_Qian_2016,cold_plate,Liquid / cold plate,277.8,Pa,277.8,5 channels,Table 2
+01-05_Qian_2016,cold_plate,Liquid / cold plate,316.4,Pa,316.4,6 channels,Table 2
+01-05_Qian_2016,cold_plate,Liquid / cold plate,257.4,Pa,257.4,7 channels,Table 2
+01-05_Qian_2016,cold_plate,Liquid / cold plate,277.8,Pa,277.8,"channel width 3 mm, 0.001 kg/s",Table 3
+01-05_Qian_2016,cold_plate,Liquid / cold plate,196.5,Pa,196.5,channel width 4 mm,Table 3
+01-05_Qian_2016,cold_plate,Liquid / cold plate,151.7,Pa,151.7,channel width 5 mm,Table 3
+01-05_Qian_2016,cold_plate,Liquid / cold plate,124.2,Pa,124.2,channel width 6 mm,Table 3
+01-09_huang_2019,cold_plate,Liquid / cold plate,3877,Pa,3877.0,"max of streamline models, 0.005 kg/s","Sec 4.2, Conclusions"
+01-09_huang_2019,cold_plate,Liquid / cold plate,2350,Pa,2350.0,"difference straight 3 vs 7 channels, 0.005 kg/s",Sec 4.2
+01-15_Amalesh_2020,cold_plate,Liquid / cold plate,around 78,Pa,78.0,baseline,Section 3.3
+01-15_Amalesh_2020,cold_plate,Liquid / cold plate,about 72,Pa,72.0,D1 and D3,Section 3.3
+01-15_Amalesh_2020,cold_plate,Liquid / cold plate,about 152,Pa,152.0,D2,Section 3.3
+01-15_Amalesh_2020,cold_plate,Liquid / cold plate,131,Pa,131.0,D4,Section 3.3
+01-15_Amalesh_2020,cold_plate,Liquid / cold plate,about 225,Pa,225.0,D5,Section 3.3
+01-15_Amalesh_2020,cold_plate,Liquid / cold plate,about 90,Pa,90.0,D6,Section 3.3
+01-15_Amalesh_2020,cold_plate,Liquid / cold plate,271,Pa,271.0,D7,Section 3.3
+01-16_Monika_2020,cold_plate,Liquid / cold plate,190.61,Pa,190.61,"width 6 mm, 5 channels, 2e-3 kg/s",Section 3.3
+01-16_Monika_2020,cold_plate,Liquid / cold plate,331,Pa,331.0,3e-3 kg/s optimum,Conclusions
+01-17_Monika_2021,cold_plate,Liquid / cold plate,27.10,Pa,27.1,"grid test chosen mesh, 5 ch 3 mm, 0.001 kg/s, 5C",Table 5
+01-17_Monika_2021,cold_plate,Liquid / cold plate,143.1,Pa,143.1,"port design 1; Tmax 28.5 °C, Tσ 0.65 °C",Table 7
+01-17_Monika_2021,cold_plate,Liquid / cold plate,300.82,Pa,300.82,"port design 2; Tmax 29.96 °C, Tσ 0.93 °C (text says 0.90)",Table 7; Section 3.3
+01-17_Monika_2021,cold_plate,Liquid / cold plate,182.51,Pa,182.51,"port design 3; Tmax 30.27 °C, Tσ 0.90 °C (text 0.85)",Table 7; Section 3.3
+01-17_Monika_2021,cold_plate,Liquid / cold plate,203.27,Pa,203.27,"port design 4; Tmax 30.02 °C, Tσ 0.85 °C",Table 7
+01-17_Monika_2021,cold_plate,Liquid / cold plate,100.3,Pa,100.3,5 ch 4 mm optimum (Conclusions say 100.1 Pa),Section 3.5; Conclusions
+01-17_Monika_2021,cold_plate,Liquid / cold plate,512.7,Pa,512.7,"optimum 0.003 kg/s, Re 1165.04",Conclusions
+01-18_Wang_2021,cold_plate,Liquid / cold plate,27.06,Pa,27.06,optimum scheme 17,Section 4.4; Conclusions
+01-19_Fan_2022,cold_plate,Liquid / cold plate,181.75,Pa,181.75,"tree-like net, 15 g/s; Tmax 310.64 K; Tσ 0.99 K",Table 5
+01-19_Fan_2022,cold_plate,Liquid / cold plate,870.96,Pa,870.96,serpentine net same area; Tmax 316.31 K; Tσ 3.22 K,Table 5
+01-19_Fan_2022,cold_plate,Liquid / cold plate,67.64,Pa,67.64,double-layer reverting net (Deng) re-simulated; Tmax 323.30 K; Tσ 3.24 K,Table 5
+01-19_Fan_2022,cold_plate,Liquid / cold plate,319.62,Pa,319.62,zeroth bifurcation tree net (92.5% of 345.5 Pa straight),Section 3.4.1
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.68,kPa,680.0,L16 case 1,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.38,kPa,380.0,case 2,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.28,kPa,280.0,case 3,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.19,kPa,190.0,case 4,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.60,kPa,600.0,case 5,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.45,kPa,450.0,case 6,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,1.54,kPa,1540.0,case 7,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.88,kPa,880.0,case 8,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.72,kPa,720.0,case 9,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,1.00,kPa,1000.0,case 10,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,1.49,kPa,1490.0,case 11,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.50,kPa,2500.0,case 12,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.02,kPa,2020.0,case 13,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,4.15,kPa,4150.0,case 14,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,1.06,kPa,1060.0,case 15,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,1.44,kPa,1440.0,case 16,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.50,kPa,500.0,optimum,"Abstract, Sec 6.4"
+01-20_liu_2023,cold_plate,Liquid / cold plate,0.52,kPa,520.0,optimum channel at M 0.10 m/s in comparison,"Sec 6.4, Fig 15"
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"128,691.2",Pa,128691.2,test 1,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"46,016.6",Pa,46016.6,test 2,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"29,942.52",Pa,29942.52,test 3,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"22,855.89",Pa,22855.89,test 4,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"173,071.4",Pa,173071.4,test 5,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"11,271.46",Pa,11271.46,test 6,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"25,571.32",Pa,25571.32,test 7,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,8300.12,Pa,8300.12,test 8,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"156,326.5",Pa,156326.5,test 9,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"35,530.11",Pa,35530.11,test 10,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,2083.308,Pa,2083.308,test 11,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,2444.232,Pa,2444.232,test 12,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"109,914.1",Pa,109914.1,test 13,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,"11,563.07",Pa,11563.07,test 14,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,2360.807,Pa,2360.807,test 15,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,483.223,Pa,483.223,test 16,Table 5
+01-21_Guo_2022,cold_plate,Liquid / cold plate,2985.952,Pa,2985.952,"optimum W4H4Q4, -74.18% vs reference","Table 8, Abstract"
+01-22_bulut_2021,cold_plate,Liquid / cold plate,659.24,Pa,659.24,base design,Table 6
+01-24_Fu_2025,cold_plate,Liquid / cold plate,6.95,Pa,6.95,"LCP-B, 0.4e-3 kg/s",Sec 3.1
+01-24_Fu_2025,cold_plate,Liquid / cold plate,5.94,Pa,5.94,LCP-A,Sec 3.1
+01-24_Fu_2025,cold_plate,Liquid / cold plate,4.61,Pa,4.61,LCP-C,Sec 3.1
+01-24_Fu_2025,cold_plate,Liquid / cold plate,4.03,Pa,4.03,Tin 30 °C (min),Sec 3.2.2
+01-24_Fu_2025,cold_plate,Liquid / cold plate,2.53,Pa,2.53,aspect ratio 5/2 (min),Sec 3.3.1
+01-24_Fu_2025,cold_plate,Liquid / cold plate,3.94,Pa,3.94,fin spacing 12 mm,Sec 3.3.2
+01-24_Fu_2025,cold_plate,Liquid / cold plate,1.51,Pa,1.51,"min dP (No.29 A5B1C1D1), Tmax 30.19 °C",Sec 3.4
+01-24_Fu_2025,cold_plate,Liquid / cold plate,4.12,Pa,4.12,optimum No.30,Sec 3.4
+01-24_Xu_2023,cold_plate,Liquid / cold plate,3872.883,Pa,3872.883,D2,Table 3
+01-24_Xu_2023,cold_plate,Liquid / cold plate,7577.200,Pa,7577.2,Z-type,Table 3
+01-24_Xu_2023,cold_plate,Liquid / cold plate,3942.316,Pa,3942.316,symmetrical Z-type,Table 3
+01-24_Xu_2023,cold_plate,Liquid / cold plate,3106.987,Pa,3106.987,optimum; -19.16 %,Conclusions
+01-27_Li_2025,cold_plate,Liquid / cold plate,279.35,Pa,279.35,"Case 3 SIUC, 1 g/s",Fig 9
+01-27_Li_2025,cold_plate,Liquid / cold plate,462.94,Pa,462.94,"dP reduction vs serpentine (abstract value, conflicts with 462.91)",Abstract
+01-27_Li_2025,cold_plate,Liquid / cold plate,164.94,Pa,164.94,Fin 0.6 g/s,Section 4.3
+01-27_Li_2025,cold_plate,Liquid / cold plate,459.91,Pa,459.91,Fin 1.6 g/s,Section 4.3
+01-30_Chen_2022,cold_plate,Liquid / cold plate,15.6,Pa,15.6,"max pressure initial design, sim",Section 2.5
+01-30_Chen_2022,cold_plate,Liquid / cold plate,5.420817,Pa,5.420817,"Pmax optimal design, surrogate",Table 4
+01-32_Tong_2026,cold_plate,Liquid / cold plate,1165.55,Pa,1165.55,straight channel,Abstract; Conclusions
+01-32_Tong_2026,cold_plate,Liquid / cold plate,1231.65,Pa,1231.65,6°–20° (5.67% increase vs straight),Abstract; Conclusions
+01-37_Liu_2026,cold_plate,Liquid / cold plate,34.89,Pa,34.89,Vin 0.1 m/s,Sec 3.3
+01-37_Liu_2026,cold_plate,Liquid / cold plate,95.83,Pa,95.83,Vin 0.6 m/s,Sec 3.3
+01-38_Ahmed_2026,cold_plate,Liquid / cold plate,510,Pa,510.0,"periodic converging-diverging MCP, M3, Tin 30 °C, 0.1 m/s",Sec 5.1 / Fig 6b
+01-38_Ahmed_2026,cold_plate,Liquid / cold plate,445,Pa,445.0,"modified wavy MCP, M3",Sec 5.1 / Fig 6b
+01-39_Dagnaw_2026,cold_plate,Liquid / cold plate,15,kPa,15000.0,serpentine (abstract: at 9.84 L/min),Table 5 / Abstract
+01-39_Dagnaw_2026,cold_plate,Liquid / cold plate,7,kPa,7000.0,parallel flow,Table 5
+01-39_Dagnaw_2026,cold_plate,Liquid / cold plate,1.2,kPa,1200.0,0.5 L/min,Fig 6 / Fig 10a text
+01-39_Dagnaw_2026,cold_plate,Liquid / cold plate,15,kPa,15000.0,3 L/min (conflicts with 15 kPa at 9.84 L/min),Fig 6 / Fig 10a text
+02-17_Mehrabi-Kermani_2019,pcm,Hybrid PCM,4,kPa,4000.0,heat sink pressure drop,Sec 3.1
+02-21_wang_2022,pcm,Hybrid PCM,1083.388,Pa,1083.388,"bottom, 0.001 kg/s, 680 s",Table 6
+02-21_wang_2022,pcm,Hybrid PCM,959.2589,Pa,959.2589,1-sided,Table 6
+02-21_wang_2022,pcm,Hybrid PCM,957.789,Pa,957.789,2-sided,Table 6
+1-s2.0-S0360544226010686-main,mlb,Liquid / cold plate,87.40,Pa,87.4,"PSO optimum predicted, Nu 14.93",Table 4
+1-s2.0-S0360544226010686-main,mlb,Liquid / cold plate,90.45,Pa,90.45,"simulated optimum, Nu 15.03",Table 8
+1-s2.0-S0378775326000078-main,mlb,Liquid / cold plate,736.9651,Pa,736.9651,Scenario A,Table 3
+1-s2.0-S0378775326000078-main,mlb,Liquid / cold plate,285.0664,Pa,285.0664,Scenarios B-F,Table 3
+1-s2.0-S0378775326000078-main,mlb,Liquid / cold plate,275.2564,Pa,275.2564,Scenario G,Table 3
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,83.28,Pa,83.28,"baseline, hierarchical sim",Table 7
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,84.28,Pa,84.28,"baseline, coupled sim",Table 7
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,65.07,Pa,65.07,"hierarchical sim, full-field constrained, dP-optimal",Table 9
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,67.42,Pa,67.42,"hierarchical sim, multi-objective optimal",Table 9
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,60.11,Pa,60.11,"coupled sim, full-field, dP-optimal",Table 9
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,82.56,Pa,82.56,"coupled sim, multi-objective",Table 9
+1-s2.0-S1359431124014947-main,mlb,Liquid / cold plate,7,kPa,7000.0,"baseline, approx",Sec 3.1
+1-s2.0-S1359431124014947-main,mlb,Liquid / cold plate,3.53,kPa,3530.0,optimal,Table 3
+1-s2.0-S1359431124014947-main,mlb,Liquid / cold plate,7.90,kPa,7900.0,baseline,Table 3
+1-s2.0-S1359431124014947-main,mlb,Liquid / cold plate,3.6,kPa,3600.0,abstract bound for optimised design,Abstract
+1-s2.0-S2352152X24027981-main,mlb,Hybrid PCM,173.45,Pa,173.45,Case0,Table 8
+1-s2.0-S2352152X24027981-main,mlb,Hybrid PCM,77.75,Pa,77.75,Case1,Table 8
+1-s2.0-S2352152X24027981-main,mlb,Hybrid PCM,100.04,Pa,100.04,Case2,Table 8
+1-s2.0-S2352152X24027981-main,mlb,Hybrid PCM,232.88,Pa,232.88,Case3,Table 8
+1-s2.0-S2352152X25002981-main,mlb,Liquid / cold plate,1200,Pa,1200.0,"average, serpentine channel, 0.01-0.5 m/s, 3 mm channel",Sec 4.1
+1-s2.0-S2451904926003008-main,mlb,Liquid / cold plate,108.665,Pa,108.665,"knee point W 8.000 mm, V 0.11897 m/s",Table 10
+1-s2.0-S2451904926003008-main,mlb,Liquid / cold plate,192.505,Pa,192.505,"k=1.7 near-knee, W 7.97490 mm",Section 3.2.3
+1-s2.0-S2451904926003008-main,mlb,Liquid / cold plate,205.264,Pa,205.264,"optimized W 7.89958 mm, V 0.16853 m/s",Table 10
+1-s2.0-S2451904926003008-main,mlb,Liquid / cold plate,102,Pa,102.0,threshold beyond which diminishing thermal returns on Pareto front,Table 10
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,imm,Immersion,2.32,kPa,2320.0,"pack, config K / 3C cooling 10 L/min","Sec 3.3, Sec 3.6"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,imm,Immersion,1.45,kPa,1450.0,"pack, 3C cooling, 5 L/min",Sec 3.6
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,imm,Immersion,4.42,kPa,4420.0,"pack, heating, 10 L/min (+90.52%)",Sec 3.6
+09-01_Xiang_2025,cp2,Hybrid PCM,0.1664,Pa,0.1664,"3D, TO(3C)",Sec 4.2
+09-01_Xiang_2025,cp2,Hybrid PCM,0.1810,Pa,0.181,"3D, TO(3C-9C)",Sec 4.2
+09-01_Xiang_2025,cp2,Hybrid PCM,0.1879,Pa,0.1879,"3D, TO(9C)",Sec 4.2
+09-01_Xiang_2025,cp2,Hybrid PCM,0.2275,Pa,0.2275,"3D, parallel",Sec 4.2
+09-02_Wu_2026,cp2,Liquid / cold plate,20.998,Pa,20.998,G-I,Sec 3.1
+09-02_Wu_2026,cp2,Liquid / cold plate,20.546,Pa,20.546,G-II,Sec 3.1
+09-02_Wu_2026,cp2,Liquid / cold plate,20.067,Pa,20.067,G-III,Sec 3.1
+09-02_Wu_2026,cp2,Liquid / cold plate,18.267,Pa,18.267,C-II,Sec 3.1
+09-02_Wu_2026,cp2,Liquid / cold plate,16.841,Pa,16.841,TC 0.6,Sec 3.2.1
+09-02_Wu_2026,cp2,Liquid / cold plate,5.819,Pa,5.819,"TC 1.0, 0.1 m/s",Sec 3.2.2
+09-02_Wu_2026,cp2,Liquid / cold plate,36.76,Pa,36.76,"TC 1.0, 0.3 m/s",Sec 3.2.2
+09-02_Wu_2026,cp2,Liquid / cold plate,61.25,Pa,61.25,SLC,Sec 3.5
+09-03_Fan_2026,cp2,Liquid / cold plate,2656.75,Pa,2656.75,"5 wt%, ~44 % above water",Sec 4.2
+09-03_Fan_2026,cp2,Liquid / cold plate,2365.60,Pa,2365.6,LCP1 transverse serpentine,Sec 4.3
+09-03_Fan_2026,cp2,Liquid / cold plate,1726.96,Pa,1726.96,LCP2 longitudinal serpentine,Sec 4.3
+09-03_Fan_2026,cp2,Liquid / cold plate,153.10,Pa,153.1,"LCP3 leaf-vein (153.05 Pa elsewhere, 93.53 % below LCP1)",Sec 4.3
+09-03_Fan_2026,cp2,Liquid / cold plate,246.10,Pa,246.1,LCP4 tree fractal,Sec 4.3
+09-03_Fan_2026,cp2,Liquid / cold plate,57.80,Pa,57.8,Re 300,Sec 4.5
+09-03_Fan_2026,cp2,Liquid / cold plate,345.20,Pa,345.2,Re 1200,Sec 4.5
+09-03_Fan_2026,cp2,Liquid / cold plate,621.34,Pa,621.34,Re 1800,Sec 4.5
+09-04_Gong_2026,cp2,Liquid / cold plate,41.8,kPa,41800.0,"conventional serpentine, 2C, 23 L/min",Table 5
+09-04_Gong_2026,cp2,Liquid / cold plate,10.2,kPa,10200.0,"proposed design, 2C",Table 5
+09-04_Gong_2026,cp2,Liquid / cold plate,88.2,kPa,88200.0,"conventional serpentine, 3C, 35 L/min",Table 5
+09-04_Gong_2026,cp2,Liquid / cold plate,20.0,kPa,20000.0,"proposed, 3C",Table 5
+09-05_Tekin_2026,cp2,Liquid / cold plate,215,Pa,215.0,"spider web cold plate, CFD",Sec 2.3
+09-05_Tekin_2026,cp2,Liquid / cold plate,310,Pa,310.0,"Mosaic plate, CFD",Sec 2.3
+09-06_Yang_2026,cp2,Liquid / cold plate,34,Pa,34.0,Flow Scheme I,Table 3
+09-06_Yang_2026,cp2,Liquid / cold plate,26,Pa,26.0,Flow Scheme II,Table 3
+09-06_Yang_2026,cp2,Liquid / cold plate,26,Pa,26.0,Flow Scheme III,Table 3
+09-06_Yang_2026,cp2,Liquid / cold plate,9.3,Pa,9.3,"TOPSIS optimum predicted; actual 11.9, error 2.7",Table 14
+09-07_Jishnu_2026,cp2,Liquid / cold plate,37.7,Pa,37.7,diamond,Table 4
+09-07_Jishnu_2026,cp2,Liquid / cold plate,35.1,Pa,35.1,LVP,Table 4
+09-08_Khan_2026,cp2,Liquid / cold plate,1341.5,Pa,1341.5,"unfinned MCCG1, 5C 5 kg/h",Table 5
+09-08_Khan_2026,cp2,Liquid / cold plate,1322.9,Pa,1322.9,"unfinned CCG1, 5C 5 kg/h",Table 5
+09-08_Khan_2026,cp2,Liquid / cold plate,1341.5,Pa,1341.5,"finned MCCG1 R134a, 4C",Table 6
+09-08_Khan_2026,cp2,Liquid / cold plate,1345.5,Pa,1345.5,R1234yf,Table 6
+09-08_Khan_2026,cp2,Liquid / cold plate,1342.9,Pa,1342.9,R407c,Table 6
+09-10_Bianco_2026,cp2,Hybrid PCM,826.72,Pa,826.72,DC-FC 0.2 m/s,Table 9
+09-12_Zhang_2026,cp2,Liquid / cold plate,92.52,Pa,92.52,LINMAP optimum (NSGA-II),Table 8
+09-12_Zhang_2026,cp2,Liquid / cold plate,97.13,Pa,97.13,LINMAP optimum CFD; error 4.9%,Table 9
+09-12_Zhang_2026,cp2,Liquid / cold plate,125,Pa,125.0,parallel-channel cold plate (vs 97.13 optimised),Sec 4.4
+09-13_Ba_2026,cp2,Liquid / cold plate,4.1,Pa,4.1,TOCP R134a,"Abstract, Conclusions"
+09-14_Zhang_2026,cp2,Liquid / cold plate,121.4,Pa,121.4,SCCP,Table 9
+09-14_Zhang_2026,cp2,Liquid / cold plate,397.2,Pa,397.2,SCP,Table 9
+09-14_Zhang_2026,cp2,Liquid / cold plate,192.3,Pa,192.3,LNCP,Table 9
+09-19_Tahiragaoglu_2026,cp2,Liquid / cold plate,600.72,Pa,600.72,"CP1 pin-fin, 2 L/min, 15 C",Sec 3.3
+09-19_Tahiragaoglu_2026,cp2,Liquid / cold plate,947.25,Pa,947.25,"CP2 dual separated, 2 L/min, 15 C",Sec 3.3
+09-20_Kang_2026,cp2,Liquid / cold plate,5.3,kPa,5300.0,"S1 2 pass h1 mm (Tavg 299.58, Tmax 304.27, dT 8.58 K, score 99.29)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,15.3,kPa,15300.0,"S2 3 pass h1 (Tavg 297.48, Tmax 299.27, dT 4.95, score 96.80)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,39.2,kPa,39200.0,"S3 4 pass h1 (296.53, 299.27, 4.91, 98.18)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,94.1,kPa,94100.0,"S4 5 pass h1 (296.83, 297.70, 2.96, 100.99)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,207.8,kPa,207800.0,"S5 6 pass h1 (296.50, 297.23, 2.70, 108.98)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,1.0,kPa,1000.0,"S6 2 pass h2 (303.01, 308.27, 10.81, 101.48)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,3.2,kPa,3200.0,"S7 3 pass h2 (300.12, 302.25, 6.10, 97.48)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,7.4,kPa,7400.0,"S8 4 pass h2 (298.85, 302.25, 4.78, 96.49)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,15.8,kPa,15800.0,"S9 5 pass h2 optimum (Tavg 298.32, Tmax 299.39, dT 3.89, score 96.36)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,34.2,kPa,34200.0,"S10 6 pass h2 (297.89, 298.75, 3.39, 97.23)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,0.6,kPa,600.0,"S11 2 pass h3 (307.53, 313.49, 13.21, 104.42)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,1.3,kPa,1300.0,"S12 3 pass h3 (302.85, 305.03, 7.12, 98.83)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,2.9,kPa,2900.0,"S13 4 pass h3 (301.11, 305.03, 5.84, 97.56)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,5.9,kPa,5900.0,"S14 5 pass h3 (300.21, 301.55, 5.08, 96.99)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,12.1,kPa,12100.0,"S15 6 pass h3 (299.54, 300.67, 4.55, 96.88)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,0.2,kPa,200.0,"S16 2 pass h4 (310.46, 315.84, 13.39, 105.34)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,0.7,kPa,700.0,"S17 3 pass h4 (305.21, 308.03, 8.57, 100.48)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,1.6,kPa,1600.0,"S18 4 pass h4 (303.03, 308.03, 7.56, 99.18)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,3,kPa,3000.0,"S19 5 pass h4 (301.87, 303.60, 6.80, 98.40)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,6.2,kPa,6200.0,"S20 6 pass h4 (301.05, 302.52, 5.93, 97.81)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,0.2,kPa,200.0,"S21 2 pass h5 (313.57, 318.48, 13.67, 106.43)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,0.5,kPa,500.0,"S22 3 pass h5 (307.29, 310.67, 9.85, 101.97)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,0.9,kPa,900.0,"S23 4 pass h5 (304.76, 310.67, 9.40, 100.85)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,1.8,kPa,1800.0,"S24 5 pass h5 (303.40, 305.49, 8.38, 99.80)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,3.7,kPa,3700.0,"S25 6 pass h5 (302.40, 304.21, 7.23, 98.89)",Table 6
+09-20_Kang_2026,cp2,Liquid / cold plate,15.60,kPa,15600.0,Type 2 manifold,Abstract
+09-21_Hmidi_2026,cp2,Liquid / cold plate,179.829,Pa,179.829,0.001 kg/s water,Table 3
+09-21_Hmidi_2026,cp2,Liquid / cold plate,388.072,Pa,388.072,0.002 kg/s,Table 3
+09-21_Hmidi_2026,cp2,Liquid / cold plate,619.014,Pa,619.014,0.003 kg/s (optimal),Table 3
+09-21_Hmidi_2026,cp2,Liquid / cold plate,870.716,Pa,870.716,0.004 kg/s,Table 3
+09-21_Hmidi_2026,cp2,Liquid / cold plate,1142.16,Pa,1142.16,0.005 kg/s,Table 3
+09-22_Wang_2025,cp2,Liquid / cold plate,3174,Pa,3174.0,"TOCP, 6 L/min",Fig 11
+09-22_Wang_2025,cp2,Liquid / cold plate,5816,Pa,5816.0,"SCP, 6 L/min",Fig 11
+11-02_Jafarmadar_2026,sd2,Hybrid PCM,10.1,Pa,10.1,"s2 PCM/air Re 50, Tmax 307.57 K, LF 0.31",Table 2
+11-08_Xu_2025,sd2,Hybrid PCM,33.05,Pa,33.05,0.05 m/s; pump power 1.32×10-5 W,Sec 3.1
+11-08_Xu_2025,sd2,Hybrid PCM,6.28,Pa,6.28,0.01 m/s; pump power 2.51×10-6 W,Sec 3.1

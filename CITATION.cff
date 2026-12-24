@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite it and the original studies listed with each record."
+title: "BTMS evidence portal: coded literature database and design tool for lithium-ion battery thermal management"
+type: software
+authors:
+  - family-names: Tiwari
+    given-names: Nishant
+    affiliation: "School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India"
+repository-code: "https://github.com/nishanttiwari4/btms-evidence-portal"
+url: "https://nishanttiwari4.github.io/btms-evidence-portal/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-25"
+keywords:
+  - battery thermal management
+  - lithium-ion battery
+  - machine learning
+  - cooling
+  - evidence database

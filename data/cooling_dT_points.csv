@@ -1,0 +1,391 @@
+paper,folder,ctype,value,unit,dT,crate2,conditions,where
+01-05_Qian_2016,cold_plate,Liquid / cold plate,13.8,°C,13.8,5.0,"7 channels, 0.001 kg/s","Section 3.1, Fig 4"
+01-05_Qian_2016,cold_plate,Liquid / cold plate,9,°C,9.0,5.0,"design 2, 0.001 kg/s","Section 3.5, Fig 14"
+01-05_Qian_2016,cold_plate,Liquid / cold plate,13.7,°C,13.7,5.0,"design 1, 0.001 kg/s",Fig 14
+01-06_Sheng_2019,cold_plate,Liquid / cold plate,3.7,°C,3.7,9.0,"Case 4.1, 9C, 0.25e-3 L/s, end of discharge",Sec 3.1
+01-06_Sheng_2019,cold_plate,Liquid / cold plate,8.3,°C,8.3,9.0,"Case 5 single inlet/outlet, 9C, 0.5e-3 L/s",Sec 3.1
+01-09_huang_2019,cold_plate,Liquid / cold plate,2.07,K,2.07,,"inlet-outlet coolant ΔT, straight 7 channels, 0.001 kg/s (best)",Sec 4.2
+01-09_huang_2019,cold_plate,Liquid / cold plate,1.68,K,1.68,,"inlet-outlet coolant ΔT, straight 4 channels, 0.001 kg/s (worst)",Sec 4.2
+01-10_Patil_2020,cold_plate,Liquid / cold plate,19.0,°C,19.0,4.0,"4C, Re 782, DH 1.47",Section 4.3.1
+01-10_Patil_2020,cold_plate,Liquid / cold plate,10.1,°C,10.1,4.0,"4C, Re 782, DH 1.54",Section 4.3.1
+01-10_Patil_2020,cold_plate,Liquid / cold plate,1.1,°C,1.1,3.0,"minimum, 3C, Re 3823, DH 1.54",Section 4.3.1
+01-12_Chen_2022,cold_plate,Liquid / cold plate,3.26,K,3.26,,"TCP-RCP, 150 Pa",Section 3.4.1
+01-12_Chen_2022,cold_plate,Liquid / cold plate,3.58,K,3.58,,"TCP-SCP, 150 Pa",Section 3.4.1
+01-18_Wang_2021,cold_plate,Liquid / cold plate,8.864,°C,8.864,12.0,optimum scheme 17 (text calls it lowest though scheme 16 is 8.858),Section 4.4; Conclusions
+01-19_Fan_2022,cold_plate,Liquid / cold plate,10.24,K,10.24,,"max temperature difference, tree net anode dispersion layer",Section 3.4.2
+01-19_Fan_2022,cold_plate,Liquid / cold plate,15.65,K,15.65,,serpentine net internal,Section 3.4.2
+01-20_liu_2023,cold_plate,Liquid / cold plate,5.21,°C,5.21,3.0,L16 case 1,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,5.38,°C,5.38,3.0,case 2,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,5.42,°C,5.42,3.0,case 3,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,5.58,°C,5.58,3.0,case 4,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,3.27,°C,3.27,3.0,case 5,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,3.71,°C,3.71,3.0,case 6,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,3.32,°C,3.32,3.0,case 7,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,3.18,°C,3.18,3.0,case 8,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,3.51,°C,3.51,3.0,case 9,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.54,°C,2.54,3.0,case 10,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.66,°C,2.66,3.0,case 11,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.54,°C,2.54,3.0,case 12,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.20,°C,2.2,3.0,case 13,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.15,°C,2.15,3.0,case 14,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.15,°C,2.15,3.0,case 15,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.23,°C,2.23,3.0,case 16,Table 5
+01-20_liu_2023,cold_plate,Liquid / cold plate,5.58,°C,5.58,3.0,D 3.0 mm (5.21 at D1.5),Sec 6.3.2
+01-20_liu_2023,cold_plate,Liquid / cold plate,5.17,°C,5.17,3.0,α 160°,Sec 6.3.3
+01-20_liu_2023,cold_plate,Liquid / cold plate,5.58,°C,5.58,3.0,N 16 (5.21 at N10),Sec 6.3.4
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.78,°C,2.78,3.0,"optimum, abstract value",Abstract
+01-20_liu_2023,cold_plate,Liquid / cold plate,2.87,°C,2.87,3.0,"optimum, body/conclusions value","Sec 6.4, Conclusions"
+01-21_Guo_2022,cold_plate,Liquid / cold plate,9.934,K,9.934,,"max temperature rise, reference W4H2Q3; Tσ 2.385418 K, dP 11,563.07 Pa",Table 8
+01-21_Guo_2022,cold_plate,Liquid / cold plate,9.343,K,9.343,,"W1H1Q4 (-5.95%); Tσ 2.402266 K; dP 684,350.9 Pa",Table 8
+01-21_Guo_2022,cold_plate,Liquid / cold plate,12.688,K,12.688,,W4H4Q1 (+27.72%); Tσ 2.292481 K; dP 483.223 Pa,Table 8
+01-21_Guo_2022,cold_plate,Liquid / cold plate,9.662,K,9.662,,"W4H2Q4; Tσ 2.395100 K; dP 16,795.42 Pa (+45.25%)",Table 8
+01-21_Guo_2022,cold_plate,Liquid / cold plate,9.911,K,9.911,,W4H3Q4; Tσ 2.389239 K; dP 6012.869 Pa (-48.00%),Table 8
+01-21_Guo_2022,cold_plate,Liquid / cold plate,9.987,K,9.987,,"optimum W4H4Q4 (W 26.5 mm, H 4 mm, Q 80 g/s); Tσ 2.383043 K","Table 8, Conclusion"
+01-23_Deng_2019,cold_plate,Liquid / cold plate,2.40,°C,2.4,3.0,"3C, 0.1 g/s",Sec 3.1
+01-23_Deng_2019,cold_plate,Liquid / cold plate,6.42,°C,6.42,5.0,"5C, 0.1 g/s",Sec 3.1
+01-23_Deng_2019,cold_plate,Liquid / cold plate,1.56,°C,1.56,3.0,"3C, 1 g/s",Sec 3.1
+01-23_Deng_2019,cold_plate,Liquid / cold plate,5.00,°C,5.0,5.0,"5C, 1 g/s",Sec 3.1
+01-23_Deng_2019,cold_plate,Liquid / cold plate,1.51,°C,1.51,3.0,"3C, 2 g/s",Sec 3.1
+01-23_Deng_2019,cold_plate,Liquid / cold plate,4.41,°C,4.41,5.0,"5C, 2 g/s",Sec 3.1
+01-23_Deng_2019,cold_plate,Liquid / cold plate,2.64,°C,2.64,3.0,"flow direction Design 2 (max), 3C",Sec 3.4
+01-23_Deng_2019,cold_plate,Liquid / cold plate,7.10,°C,7.1,5.0,"flow direction Design 2, 5C",Sec 3.4
+01-23_Deng_2019,cold_plate,Liquid / cold plate,0.34,°C,0.34,3.0,"flow direction Design 6 (min), 3C",Sec 3.4
+01-23_Deng_2019,cold_plate,Liquid / cold plate,1.15,°C,1.15,5.0,"flow direction Design 6, 5C",Sec 3.4
+01-24_Fu_2025,cold_plate,Liquid / cold plate,4.55,°C,4.55,1.0,"LCP-C, 0.4e-3 kg/s, 1.0C",Sec 3.2.1
+01-24_Fu_2025,cold_plate,Liquid / cold plate,5.30,°C,5.3,,Tin 22.5 °C,Sec 3.2.2
+01-24_Fu_2025,cold_plate,Liquid / cold plate,3.81,°C,3.81,,Tin 27.5 °C,Sec 3.2.2
+01-24_Fu_2025,cold_plate,Liquid / cold plate,4.68,°C,4.68,,fin spacing 12 mm; std 2.34 °C,Sec 3.3.2
+01-24_Xu_2023,cold_plate,Liquid / cold plate,10,°C,10.0,6.0,"approx. temperature rise, D2 plate",Sec 4.1
+01-24_Xu_2023,cold_plate,Liquid / cold plate,9.108,°C,9.108,6.0,D2,Table 3
+01-24_Xu_2023,cold_plate,Liquid / cold plate,12.010,°C,12.01,6.0,Z-type,Table 3
+01-24_Xu_2023,cold_plate,Liquid / cold plate,11.313,°C,11.313,6.0,symmetrical Z-type,Table 3
+01-24_Xu_2023,cold_plate,Liquid / cold plate,8.664,°C,8.664,6.0,optimum; -5.15 %,Conclusions
+01-26_Li_2024,cold_plate,Liquid / cold plate,4.045,K,4.045,3.0,"dTrise reduction, D7 vs D1, vin 0.4 m/s, 3C",Abstract
+01-26_Li_2024,cold_plate,Liquid / cold plate,3.122,K,3.122,3.0,"dTdiff reduction, D7 vs D1, vin 0.4 m/s, 3C",Abstract
+01-27_Li_2025,cold_plate,Liquid / cold plate,5.52,K,5.52,3.0,Case 3 SIUC liquid only,Fig 8
+01-27_Li_2025,cold_plate,Liquid / cold plate,9.04,K,9.04,3.0,Case 1 serpentine,Fig 8
+01-27_Li_2025,cold_plate,Liquid / cold plate,7.38,K,7.38,3.0,Case 2 U-type same-side inlets,Fig 8
+01-27_Li_2025,cold_plate,Liquid / cold plate,4.26,K,4.26,3.0,Case 4,Section 4.2
+01-27_Li_2025,cold_plate,Liquid / cold plate,2.22,K,2.22,3.0,Case 6 PGHF,Section 4.2
+01-27_Li_2025,cold_plate,Liquid / cold plate,2.06,K,2.06,3.0,Fin 0.6 g/s,Section 4.3
+01-27_Li_2025,cold_plate,Liquid / cold plate,2.53,K,2.53,3.0,Fin 1.6 g/s,Section 4.3
+01-27_Li_2025,cold_plate,Liquid / cold plate,1.82,K,1.82,3.0,"optimum, 1.0 g/s, porosity 45.68%",Abstract
+01-27_Li_2025,cold_plate,Liquid / cold plate,6.82,K,6.82,3.0,reduction vs serpentine cold plate,Abstract
+01-28_Malik_2018,cold_plate,Liquid / cold plate,1.1,°C,1.1,,"max rise, drive cycle US06+UDDS+HWFET, coolant 10 °C",Section 4.4
+01-28_Malik_2018,cold_plate,Liquid / cold plate,0.5,°C,0.5,,"rise, drive cycle, coolant 40 °C",Section 4.4
+01-29_An_2017,cold_plate,Liquid / cold plate,10,°C,10.0,5.0,"single cell surface, no cooling, 5C",Fig 3
+01-29_An_2017,cold_plate,Liquid / cold plate,5,°C,5.0,3.0,"single cell surface, no cooling, 3C",Fig 3
+01-29_An_2017,cold_plate,Liquid / cold plate,4,°C,4.0,,temperature difference within module,Section 3.2.1
+01-32_Tong_2026,cold_plate,Liquid / cold plate,8.30,K,8.3,,straight channel,Abstract; Conclusions
+01-32_Tong_2026,cold_plate,Liquid / cold plate,6.85,K,6.85,,fixed-angle 10° Tesla,Conclusions
+01-32_Tong_2026,cold_plate,Liquid / cold plate,6.69,K,6.69,,6°–20° (19.40% reduction vs straight),Abstract; Conclusions
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,14.4,°C,14.4,1.0,"1C charge, no cooling",Section 3.1
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,9.1,°C,9.1,1.0,"1C charge, LC 300 ml/min",Section 3.1
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,15.9,°C,15.9,1.0,"1C discharge, no cooling",Section 3.1
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,9.4,°C,9.4,1.0,"1C discharge, LC 300 ml/min",Section 3.1
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,27.2,°C,27.2,2.0,"2C charge, no cooling",Section 3.2
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,20.1,°C,20.1,2.0,"2C charge, LC 400 ml/min",Section 3.2
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,38.6,°C,38.6,2.0,"2C discharge, no cooling",Section 3.2
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,23.5,°C,23.5,2.0,"2C discharge, LC 400 ml/min",Section 3.2
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,26.1,°C,26.1,3.0,"3C charge, no cooling",Section 3.3
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,20.1,°C,20.1,3.0,"3C charge, LC 600 ml/min",Section 3.3
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,40.2,°C,40.2,3.0,"3C discharge, no cooling",Section 3.3
+01-33_Khoharo_2026,cold_plate,Liquid / cold plate,34.4,°C,34.4,3.0,"3C discharge, LC 600 ml/min",Section 3.3
+01-36_Dubey_2021,cold_plate,Immersion,2,°C,2.0,0.5,difference in max cell T immersion vs cold plate at 0.5C (<2 °C in Conclusions),Section 3.2; Conclusions
+01-37_Liu_2026,cold_plate,Liquid / cold plate,4.8,K,4.8,5.0,"Tamb 293 K, 2 channels, 5C",Sec 3.1
+01-37_Liu_2026,cold_plate,Liquid / cold plate,6.5,K,6.5,5.0,"Tamb 343 K, 2 channels, 5C",Sec 3.1
+01-37_Liu_2026,cold_plate,Liquid / cold plate,5.25,K,5.25,5.0,"2 channels, 0.1 m/s",Sec 3.2
+01-37_Liu_2026,cold_plate,Liquid / cold plate,4.25,K,4.25,5.0,6 channels,Sec 3.2
+01-37_Liu_2026,cold_plate,Liquid / cold plate,5.25,K,5.25,5.0,Vin 0.1 m/s,Sec 3.3 / Fig 10
+01-37_Liu_2026,cold_plate,Liquid / cold plate,4.20,K,4.2,5.0,Vin 0.6 m/s,Sec 3.3 / Fig 10
+01-38_Ahmed_2026,cold_plate,Liquid / cold plate,10.8,°C,10.8,3.0,"M3 case I2, Tin 30 °C, 0.1 m/s, Cell 2 end",Sec 5.4
+01-39_Dagnaw_2026,cold_plate,Liquid / cold plate,± 4,°C,4.0,,serpentine uniformity,Table 5
+01-39_Dagnaw_2026,cold_plate,Liquid / cold plate,± 6.5,°C,6.5,,parallel flow uniformity,Table 5
+01-40_Kwon_2026,cold_plate,Liquid / cold plate,0.58,°C,0.58,4.0,"total HGR, 4C, volume-averaged five positions; temperature deviation 0.272 °C",Fig 4(b)
+01-40_Kwon_2026,cold_plate,Liquid / cold plate,5.65,°C,5.65,4.0,"local HGR, 4C; temperature deviation 2.0 °C",Fig 4(b)
+01-40_Kwon_2026,cold_plate,Liquid / cold plate,3.46,°C,3.46,4.0,"temperature deviation, total-HGR MOTO CP, low ReDh",Fig 24
+01-40_Kwon_2026,cold_plate,Liquid / cold plate,2.50,°C,2.5,4.0,"temperature deviation, local-HGR MOTO CP, low ReDh (reduction 0.96)",Fig 24
+01-40_Kwon_2026,cold_plate,Liquid / cold plate,below ~1.03,°C,1.03,4.0,"straight CP, low ReDh",Fig 24
+02-01_Xie_2017,pcm,Hybrid PCM,3.2,°C,3.2,,"ITMS mode 1, all cycles; 1.5 °C in discharge",Fig 11(a)
+02-01_Xie_2017,pcm,Hybrid PCM,3.3,°C,3.3,,ITMS mode 2,Fig 11(b)
+02-05_kong_2020,pcm,Hybrid PCM,4,°C,4.0,3.0,"chosen design, end 3C, Tamb 30 °C, sim",Abstract
+02-05_kong_2020,pcm,Hybrid PCM,1.17,°C,1.17,,decrease of dT from 0.1 to 0.5 m/s,Sec 3.3.2
+02-05_kong_2020,pcm,Hybrid PCM,4.2,°C,4.2,1.5,exp average at end of each 1.5C discharge,Sec 3.4.2
+02-05_kong_2020,pcm,Hybrid PCM,11.1,°C,11.1,3.0,"Tamb 40 °C, 0.2 m/s, end 3C",Sec 3.5.1
+02-09_Bai_2017,pcm,Hybrid PCM,9.83,K,9.83,2.0,increase in ΔT before slow decrease with flow,Section 3.3
+02-09_Bai_2017,pcm,Hybrid PCM,13,K,13.0,2.0,with PCM/water plate during 5 cycles,Section 3.6
+02-11_Hussain_2018,pcm,PCM,2,°C,2.0,,"cell 1 vs 3, Ni foam, 2.2 A, 33 °C",Section 5.4
+02-11_Hussain_2018,pcm,PCM,0.7,°C,0.7,,"cell 1 vs 3, GcN/paraffin, 2.2 A, 33 °C",Section 5.4
+02-12_Huang_2018,pcm,Hybrid PCM,0.88,°C,0.88,1.0,"Pure PCM, 1C",Section 3.3
+02-12_Huang_2018,pcm,Hybrid PCM,3.5,°C,3.5,1.0,"Pure PCM, 1C cycling",Section 3.4
+02-12_Huang_2018,pcm,Hybrid PCM,≤1,°C,1.0,1.0,"HP-Liquid, 1C, 5 cycles",Section 3.4
+02-13_Lv_2016,pcm,Hybrid PCM,4.7,°C,4.7,1.0,"no PCM, 1C",Fig 5a
+02-13_Lv_2016,pcm,Hybrid PCM,3.6,°C,3.6,1.0,"L-CPCM, 1C",Fig 5a
+02-13_Lv_2016,pcm,Hybrid PCM,12,°C,12.0,2.5,"no PCM, 2.5C",Fig 5b
+02-13_Lv_2016,pcm,Hybrid PCM,3.9,°C,3.9,2.5,"L-CPCM, 2.5C",Fig 5b
+02-13_Lv_2016,pcm,Hybrid PCM,3.2,°C,3.2,1.0,"L-CPCM-F, 1C",Fig 8a
+02-13_Lv_2016,pcm,Hybrid PCM,2.6,°C,2.6,2.5,"L-CPCM-F, 2.5C",Fig 8b
+02-13_Lv_2016,pcm,Hybrid PCM,5.7,°C,5.7,3.5,"L-CPCM no fins, 3.5C",Fig 8c
+02-13_Lv_2016,pcm,Hybrid PCM,3.2,°C,3.2,3.5,"L-CPCM-F, 3.5C (Tmax <50 °C)",Fig 8c
+02-14_Alipanah_2016,pcm,PCM,25,°C,25.0,,"pure octadecane surface, 1000 s, 600 W/m2",Abstract
+02-17x_Hussain_2016,pcm,Hybrid PCM,3,°C,3.0,1.5,"cell 1 vs cell 3, natural air, 1.5 C",Sec 3.2 Fig 8a
+02-17x_Hussain_2016,pcm,Hybrid PCM,0.8,°C,0.8,1.5,"cell 1 vs cell 3, Ni foam-paraffin, 1.5 C",Sec 3.2 Fig 8b
+02-18_Huang_2020,pcm,PCM,6,°C,6.0,,"centre LIB to wall, paraffin/EG, normal",Sec 4.1 Fig 9
+02-21_wang_2022,pcm,Hybrid PCM,4.6,°C,4.6,5.0,"cell 2 vs cell 4, 2-sided hybrid, tolerance level 5 (under 5 at all levels)",Sec 3.4
+02-21_wang_2022,pcm,Hybrid PCM,1.12,°C,1.12,5.0,"extreme cell effect, 5/8/11/17-cell packs",Sec 2.1 Fig 4
+02-22_Yang_2023,pcm,PCM,3.06,°C,3.06,1.0,"baseline continuous lower than delayed, 1C Re=10",Sec 3.1
+02-22_Yang_2023,pcm,PCM,4.11,°C,4.11,1.0,"D1 continuous lower than delayed, 1C Re=10",Sec 3.1
+02-22_Yang_2023,pcm,PCM,3.86,°C,3.86,1.0,"D1 vs baseline reduction, continuous, 1C Re=10",Sec 3.1
+02-22_Yang_2023,pcm,PCM,2.71,°C,2.71,1.0,"D1 vs baseline reduction, delayed, 1C Re=10",Sec 3.1
+02-23_Najafi Khaboshan_2023,pcm,PCM,3,K,3.0,3.0,max surface T reduction case 4 (PCM-foam-fins) vs pure PCM,"Abstract, Conclusions"
+02-24_Najafi Khaboshan_2024,pcm,Hybrid PCM,3,K,3.0,3.0,surface T reduction case 4 vs pure PCM,"Abstract, Sec 5.1"
+02-25_Zhu_2025,pcm,PCM,2.77,K,2.77,3.0,"further reduction 2 to 15 mm, 3C, h=10",Sec 4.1
+02-27_Peng_2022,pcm,Hybrid PCM,3.2,°C,3.2,2.0,"cell surface A-B, with PCM, end of 2C",Sec 3.2
+02-28_Bai_2019,pcm,Hybrid PCM,5.5,K,5.5,2.0,"mineral oil, flow >2×10^-4 kg/s",Sec 3.2
+02-30_Saudi_2025,pcm,PCM,1.2,°C,1.2,,"4-cell module, RT-35 HC",Fig 15
+02-31_Chen_2020,pcm,PCM,0.2,°C,0.2,,"Sanyo, PCM+fin vs PCM difference",Section 3.1
+Lokhande 2024,pcm,PCM,1.06,K,1.06,4.0,"four-segment block, cell surface, 4C",Section 4.2
+Lokhande 2025 ATE,pcm,Hybrid PCM,2.5,°C,2.5,,"water outlet-inlet rise, 0.08 m/s",Sec 5.4
+Lokhande 2025 ATE,pcm,Hybrid PCM,1,°C,1.0,1.0,"cell-cooling system, 1C, PCM mini-cavity","Sec 5.4, Fig 15"
+Lokhande 2025 ATE,pcm,Hybrid PCM,2.75,°C,2.75,2.0,"2C, PCM mini-cavity",Sec 5.4
+Lokhande 2025 ATE,pcm,Hybrid PCM,2.25,°C,2.25,2.0,"2C, segmented PCM mini-cavity",Sec 5.4
+1-s2.0-S0017931023001771-main,mlb,Liquid / cold plate,2.67,K,2.67,5.0,"Tdiff decrease, scheme A vs original (Tmax +0.37 K)",Section 5.1
+1-s2.0-S0017931023008578-main,mlb,Air,28.6,°C,28.6,4.0,"uniform 6 m3/s, 15 °C",Table 6
+1-s2.0-S0017931023008578-main,mlb,Air,48.6,°C,48.6,4.0,"non-uniform flow, inlet 5 = 2 m3/s (+69.2 %)",Table 6
+1-s2.0-S0017931023008578-main,mlb,Air,34.5,°C,34.5,4.0,"uniform 5 m3/s, 23 °C",Table 7
+1-s2.0-S0017931023008578-main,mlb,Air,38.2,°C,38.2,4.0,"5 m3/s, inlet 1 = 15 °C",Table 7
+1-s2.0-S0017931023008578-main,mlb,Air,56.1,°C,56.1,4.0,"5 m3/s, inlet 3 = 15 °C",Table 7
+1-s2.0-S0017931023008578-main,mlb,Air,42.9,°C,42.9,4.0,"5 m3/s, inlet 5 = 15 °C",Table 7
+1-s2.0-S0378775321004298-main,mlb,Air,0.52,K,0.52,1.0,"tab vs surface temperature difference at 1C (exp, ignored)",Sec 2.3
+1-s2.0-S0378775321004298-main,mlb,Air,16.89,K,16.89,1.0,"original U-type, Fluent",Table 6
+1-s2.0-S0378775321004298-main,mlb,Air,10.34,K,10.34,1.0,1 additional outlet optimum,Table 6
+1-s2.0-S0378775321004298-main,mlb,Air,10.04,K,10.04,1.0,2 outlets optimum,Table 6
+1-s2.0-S0378775321004298-main,mlb,Air,9.98,K,9.98,1.0,3 outlets optimum,Table 6
+1-s2.0-S0378775321004298-main,mlb,Air,10.53,K,10.53,1.0,4 outlets optimum,Table 6
+1-s2.0-S0378775321004298-main,mlb,Air,10.65,K,10.65,1.0,5 outlets optimum,Table 6
+1-s2.0-S0378775321004298-main,mlb,Air,16.71,K,16.71,1.0,original (conflicts with 16.89 in Table 6),Conclusion
+1-s2.0-S0735193322003311-main,mlb,Liquid / cold plate,5.48,°C,5.48,9.0,"Case 1, 9C (sim)",Sec 4.1
+1-s2.0-S0735193322003311-main,mlb,Liquid / cold plate,7.15,°C,7.15,9.0,water coolant,Sec 4.3
+1-s2.0-S0735193322003311-main,mlb,Liquid / cold plate,5.3,°C,5.3,9.0,50% EGAS coolant (5.4 in Conclusions),Sec 4.3
+1-s2.0-S0735193324005979-main,mlb,Immersion,2.0,°C,2.0,5.0,FIC base case,Section 3
+1-s2.0-S0735193324005979-main,mlb,Immersion,0.15,°C,0.15,5.0,sb=0.5 mm,Section 3.1
+1-s2.0-S0735193324005979-main,mlb,Immersion,3.2,°C,3.2,5.0,sb=10 mm,Section 3.1
+1-s2.0-S0735193324005979-main,mlb,Immersion,1.0,°C,1.0,5.0,sbw=12 mm,Section 3.2
+1-s2.0-S0735193324005979-main,mlb,Immersion,4.8,°C,4.8,5.0,sbw=0.5 mm,Section 3.2
+1-s2.0-S0735193324005979-main,mlb,Immersion,3.6,°C,3.6,5.0,1 inlet,Section 3.4
+1-s2.0-S0735193324005979-main,mlb,Immersion,0.4,°C,0.4,5.0,5 inlets,Section 3.4
+1-s2.0-S0735193324005979-main,mlb,Immersion,0.3,°C,0.3,5.0,ANN optimum (86% lower),Section 4.2
+1-s2.0-S0735193324005979-main,mlb,Immersion,0.4,°C,0.4,5.0,"optimum, CFD check",Section 4.2
+1-s2.0-S0735193325018949-main,mlb,PCM,1.91,K,1.91,3.0,"0 fins, discharge",Section 5.1
+1-s2.0-S0735193325018949-main,mlb,PCM,1.76,K,1.76,3.0,"3 fins, discharge (7.75% lower)",Section 5.1
+1-s2.0-S0735193325018949-main,mlb,PCM,1.85,K,1.85,3.0,"0 fins, charging",Section 5.1
+1-s2.0-S0735193325018949-main,mlb,PCM,0.45,K,0.45,3.0,"3 fins, charging (75.67% lower)",Section 5.1
+1-s2.0-S0735193326026692-main,mlb,Liquid / cold plate,0.88,°C,0.88,1.0,"SC03 dynamic, band 31.95-32.83 °C",Section 4.3
+1-s2.0-S1290072926008719-main,mlb,PCM,1.8357,K,1.8357,8.0,n=1,Section 3.1
+1-s2.0-S1290072926008719-main,mlb,PCM,3.0703,K,3.0703,8.0,"W=5 mm, H=6 mm; reduced by 0.1683/0.4296/0.6739/0.8098 K as W decreases",Section 3.2
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,26.09,K,26.09,3.0,"baseline, hierarchical sim",Table 7
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,21.62,K,21.62,3.0,"baseline, coupled sim",Table 7
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,21.10,K,21.1,3.0,"hierarchical sim, full-field constrained, dTmax-optimal",Table 9
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,20.96,K,20.96,3.0,"hierarchical sim, multi-objective optimal",Table 9
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,17.76,K,17.76,3.0,"coupled sim, full-field, dTmax-optimal",Table 9
+1-s2.0-S1359431124012675-main,mlb,Liquid / cold plate,18.54,K,18.54,3.0,"coupled sim, multi-objective",Table 9
+1-s2.0-S1359431124014947-main,mlb,Liquid / cold plate,2.9,°C,2.9,,"leftmost cell, baseline sim",Sec 3.1
+1-s2.0-S1359431124021422-main,mlb,Hybrid PCM,1.64,K,1.64,4.0,"phi_II = 0.5, 4C",Sec 5.2.2
+1-s2.0-S1359431124021422-main,mlb,Hybrid PCM,2.07,K,2.07,,phi_II = 0.75,Sec 5.2.2
+1-s2.0-S1359431124021422-main,mlb,Hybrid PCM,1.36,K,1.36,4.0,"reverse flow case 13, 4C, 298 K",Table 10 / Conclusions
+1-s2.0-S2352152X24020206-main,mlb,Liquid / cold plate,7.7,°C,7.7,,"indirect liquid only, p=6, x=5 mm, m=0.2 kg/s, sim","Section 3.1, Fig 5"
+1-s2.0-S2352152X24020206-main,mlb,Liquid / cold plate,5.9,°C,5.9,,"middle-row battery, p=6, x=5 mm, m=0.2 kg/s, sim",Section 3.1
+1-s2.0-S2352152X24020206-main,mlb,Liquid / cold plate,4.7,°C,4.7,0.7,"hybrid, 0.7C, sim",Section 4.1.1
+1-s2.0-S2352152X24020206-main,mlb,Liquid / cold plate,4.2,°C,4.2,0.7,"hybrid, 0.7C, exp",Section 5
+1-s2.0-S2352152X24020206-main,mlb,Liquid / cold plate,3.2,°C,3.2,0.7,"hybrid, 0.7C, exp (abstract)",Abstract
+1-s2.0-S2352152X24027981-main,mlb,Hybrid PCM,4.93,K,4.93,,Case0 ΔTtsd,Table 8
+1-s2.0-S2352152X24027981-main,mlb,Hybrid PCM,4.80,K,4.8,,Case1 ΔTtsd,Table 8
+1-s2.0-S2352152X24027981-main,mlb,Hybrid PCM,4.79,K,4.79,,Case2,Table 8
+1-s2.0-S2352152X24027981-main,mlb,Hybrid PCM,4.75,K,4.75,,Case3,Table 8
+1-s2.0-S2352152X24030652-main,mlb,Hybrid PCM,1.06,°C,1.06,,Case1.1 Tdif,Sec 4.1
+1-s2.0-S2352152X24030652-main,mlb,Hybrid PCM,0.66,°C,0.66,,Case2.3 Tdif (lowest),Sec 4.1
+1-s2.0-S2352152X24030652-main,mlb,Hybrid PCM,0.03,°C,0.03,3.0,"34–36 °C PCM, 3C Tini25",Sec 4.3
+1-s2.0-S2352152X24031992-main,mlb,Liquid / cold plate,0.908,°C,0.908,0.5,"no cooling, 0.5C",Sec 3.6
+1-s2.0-S2352152X24031992-main,mlb,Liquid / cold plate,2.27,°C,2.27,1.0,"no cooling, 1C",Sec 3.6
+1-s2.0-S2352152X24031992-main,mlb,Liquid / cold plate,0.808,°C,0.808,,water 150 ml/min,Sec 3.6
+1-s2.0-S2352152X24031992-main,mlb,Liquid / cold plate,0.762,°C,0.762,,water 350 ml/min,Sec 3.6
+1-s2.0-S2451904923004225-main,mlb,Air,3.2,K,3.2,5.0,BTMS-1,Sec 3.3.2
+1-s2.0-S2451904923004225-main,mlb,Air,1.8,K,1.8,5.0,BTMS-2 (1.9 K also stated),Sec 3.3.2
+1-s2.0-S2451904923004225-main,mlb,Air,2.3,K,2.3,5.0,BTMS-3,Sec 3.3.2
+1-s2.0-S2451904923004225-main,mlb,Air,2.1,K,2.1,5.0,BTMS-4,Sec 3.3.2
+1-s2.0-S2451904923004225-main,mlb,Air,2.8,K,2.8,5.0,BTMS-5,Sec 3.3.2
+1-s2.0-S2451904923004225-main,mlb,Air,2.35,K,2.35,5.0,BTMS-6,Sec 3.3.2
+1-s2.0-S2451904923004225-main,mlb,Air,2.6,K,2.6,5.0,BTMS-7,Sec 3.3.2
+1-s2.0-S2451904923004225-main,mlb,Air,1.74,K,1.74,5.0,GA geometry across cells,Sec 3.4.2
+1-s2.0-S2451904926003008-main,mlb,Liquid / cold plate,8.650,K,8.65,5.0,"no cooling baseline, 5C, adiabatic, 300 K",Table 10
+1-s2.0-S2451904926003008-main,mlb,Liquid / cold plate,2.76288,K,2.76288,5.0,"knee point W 8.000 mm, V 0.11897 m/s",Table 10
+1-s2.0-S2451904926003008-main,mlb,Liquid / cold plate,2.63133,K,2.63133,5.0,"k=1.7 near-knee, W 7.97490 mm, V 0.16853 m/s",Section 3.2.3
+1-s2.0-S2451904926003008-main,mlb,Liquid / cold plate,2.62067,K,2.62067,5.0,"optimized W 7.89958 mm, V 0.16853 m/s (k=2.0)",Table 10
+Deep-Learning-Based_Temperature-Field_Prediction_and_Optimization_for_Power_Battery_Thermal_Management_Systems,mlb,Liquid / cold plate,6.9,degC,6.9,,baseline,Table III
+Deep-Learning-Based_Temperature-Field_Prediction_and_Optimization_for_Power_Battery_Thermal_Management_Systems,mlb,Liquid / cold plate,2.7,degC,2.7,,optimized,Table III
+Deep-Learning-Based_Temperature-Field_Prediction_and_Optimization_for_Power_Battery_Thermal_Management_Systems,mlb,Liquid / cold plate,below 2.8,degC,2.8,,"optimized, severe conditions",Abstract
+s10765-026-03719-5,mlb,Air,0.35,°C,0.35,,Design 3,Sec 3.1
+s10973-026-16096-w,mlb,PCM,3.7,°C,3.7,,PSO optimum temperature uniformity,Table 3
+s10973-026-16096-w,mlb,PCM,4.1,°C,4.1,,"after optimization (Table 12), conflicts with Table 3 value 3.7",Table 12
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,8,K,8.0,3.0,"bottom cooling, 3C",Sect 3.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,7.1,K,7.1,3.0,"pure immersion, 3C",Sect 3.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,6.0,K,6.0,3.0,"metal foam immersion, 3C",Sect 3.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.10,K,5.1,3.0,Novec 649,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.23,K,5.23,3.0,Novec 7000,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.15,K,5.15,3.0,Novec 7100,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.19,K,5.19,3.0,Novec 7200,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.17,K,5.17,3.0,Novec 7300,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.13,K,5.13,3.0,Novec 7500,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.33,K,5.33,3.0,Novec 7600,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.10,K,5.1,3.0,FC-3284,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.11,K,5.11,3.0,FC-72,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.12,K,5.12,3.0,FC-84,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.06,K,5.06,3.0,FC-770,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.12,K,5.12,3.0,FC-3283,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.21,K,5.21,3.0,FC-40,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.22,K,5.22,3.0,FC-43,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.68,K,5.68,3.0,Ester,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.69,K,5.69,3.0,Mineral oil,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.43,K,5.43,3.0,Silicone oil,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.22,K,5.22,3.0,Opteon 2P50,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.05,K,5.05,3.0,Opteon SF10,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.13,K,5.13,3.0,HFO-1336mzz-Z,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.17,K,5.17,3.0,HFE-347E,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.13,K,5.13,3.0,TMC-7300E,Table B.1
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5.7,K,5.7,3.0,oil (text),Sect 3.4
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion,5,K,5.0,3.0,silver foam + Opteon SF-10,Sect 3.4
+07-03_Effects-of-working-fluids--properties-and-battery-spaci_2026,imm,Immersion,2,°C,2.0,4.0,"approx. temperature difference between 0.6 mm and 1 mm spacings, 100% SoC, 4C, exp",Section 4.3
+07-03_Effects-of-working-fluids--properties-and-battery-spaci_2026,imm,Immersion,1,°C,1.0,4.0,"within, temperature decrease over 2.4-6 mm spacing range, 4C, exp",Section 4.3
+07-03_Effects-of-working-fluids--properties-and-battery-spaci_2026,imm,Immersion,5.62,°C,5.62,4.0,"rapid temperature decrease over 1-2.4 mm spacing (transition region), 4C, exp","Section 4.3, Conclusions"
+07-05_Enhancing-energy-and-thermal-efficiency-of-single-phase-liqu,imm,Immersion,13.10,K,13.1,8.0,forced air 8C,Sec 3.1
+07-06_Enhancing-high-density-battery-performance-through-innovati_,imm,Immersion,3.41,°C,3.41,3.0,"optimum verified; -4.66 °C, 57.74 % vs no spray",Table 11
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,imm,Immersion,4,°C,4.0,3.0,"ILC 3C sim, within",Sec 3.2
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,imm,Immersion,6.39,°C,6.39,1.0,top-inlet/bottom-outlet 1C sim,Sec 3.2
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,imm,Immersion,8.38,°C,8.38,2.0,top-inlet/bottom-outlet 2C sim,Sec 3.2
+07-09_Experimental-investigation-of-a-localized-flow-control-strat,imm,Immersion,2.9,°C,2.9,,ΔTall mode A (TH–TL = 1 °C),Sec 3.2.3
+07-09_Experimental-investigation-of-a-localized-flow-control-strat,imm,Immersion,0.45,°C,0.45,,"ΔTave below this at TH 29, 29.5 °C mode B",Sec 3.2.4
+07-09_Experimental-investigation-of-a-localized-flow-control-strat,imm,Immersion,0.7,°C,0.7,,ΔTave at TH ≥30 °C mode B,Sec 3.2.4
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,imm,Immersion,6.5,°C,6.5,2.0,"2C, 25 °C, 5 L/min",Sec 3.1
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,imm,Immersion,6.1,°C,6.1,3.0,"3C, 25 °C, 5 L/min",Sec 3.1
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,19.8,°C,19.8,1.0,"no fluid baseline, 1C discharge",Sec 4.2
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,2.1,°C,2.1,2.0,"vertical difference, 2C discharge",Sec 4.3
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,2.5,°C,2.5,0.3,charge 0.3C,Sec 4.4.1
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,4.1,°C,4.1,0.5,charge 0.5C,Sec 4.4.1
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,5.4,°C,5.4,0.75,charge 0.75C,Sec 4.4.1
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,6.6,°C,6.6,1.0,charge 1C,Sec 4.4.1
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,3.5,°C,3.5,0.5,discharge 0.5C,Sec 4.4.1
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,6.5,°C,6.5,1.0,discharge 1C,Sec 4.4.1
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,8.7,°C,8.7,1.5,discharge 1.5C,Sec 4.4.1
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion,9.3,°C,9.3,2.0,discharge 2C,Sec 4.4.1
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,imm,Immersion,4.8,°C,4.8,4.0,"ethanol, 4C",Sec 3.3
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,imm,Immersion,4.4,°C,4.4,1.0,air,"Sec 7, Fig 8"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,imm,Immersion,1.8,°C,1.8,1.0,100% immersion,"Sec 7, Fig 8"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,imm,Immersion,2,°C,2.0,1.0,75% immersion,"Sec 7, Fig 8"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,imm,Immersion,2.2,°C,2.2,1.0,50% immersion,"Sec 7, Fig 8"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,imm,Immersion,2.7,°C,2.7,1.0,25% immersion,"Sec 7, Fig 8"
+07-15_Experimental-study-on-the-effect-of-discharge-modes-and-cool,imm,Immersion,0.15,°C,0.15,1.0,ΔTmodule difference CCD vs CPD below 1C/P,Sec 3.1
+07-15_Experimental-study-on-the-effect-of-discharge-modes-and-cool,imm,Immersion,1.21,°C,1.21,3.0,ΔTmodule difference CCD vs CPD at 3C/P,Sec 3.1
+09-03_Fan_2026,cp2,Liquid / cold plate,3.86,K,3.86,0.4,"Battery 1, 3 wt%",Sec 4.2
+09-03_Fan_2026,cp2,Liquid / cold plate,4.21,K,4.21,0.4,"pack, 3 wt%; dP 2365.55 Pa",Sec 4.2
+09-03_Fan_2026,cp2,Liquid / cold plate,5.91,K,5.91,0.4,"pack, Re 300",Sec 4.5
+09-03_Fan_2026,cp2,Liquid / cold plate,3.28,K,3.28,0.4,"pack, Re 1200",Sec 4.5
+09-03_Fan_2026,cp2,Liquid / cold plate,3.01,K,3.01,0.4,"pack, Re 1500",Sec 4.5
+09-03_Fan_2026,cp2,Liquid / cold plate,2.83,K,2.83,0.4,"pack, Re 1800",Sec 4.5
+09-04_Gong_2026,cp2,Liquid / cold plate,3.03,°C,3.03,2.0,"dTrow, baseline straight channels no orifice, 2C, sim",Sec 3.1.1
+09-04_Gong_2026,cp2,Liquid / cold plate,0.83,°C,0.83,,dTrow orifice manifolds (72.6% reduction in text; 72.4% in abstract/conclusion),Sec 3.1.1
+09-04_Gong_2026,cp2,Liquid / cold plate,6.53,°C,6.53,,"dTcol, straight channel with orifice manifolds",Sec 3.2.1
+09-04_Gong_2026,cp2,Liquid / cold plate,7.19,°C,7.19,,dTcell straight channel,Sec 3.2.1
+09-04_Gong_2026,cp2,Liquid / cold plate,2.61,°C,2.61,,dTcell 3-pass,Sec 3.2.1
+09-04_Gong_2026,cp2,Liquid / cold plate,5.89,°C,5.89,2.0,"dTcell conventional serpentine, 2C",Table 5
+09-04_Gong_2026,cp2,Liquid / cold plate,2.75,°C,2.75,2.0,"dTcell proposed, 2C",Table 5
+09-04_Gong_2026,cp2,Liquid / cold plate,4.99,°C,4.99,3.0,"dTcell conventional serpentine, 3C",Table 5
+09-04_Gong_2026,cp2,Liquid / cold plate,2.06,°C,2.06,3.0,"dTcell proposed, 3C",Table 5
+09-06_Yang_2026,cp2,Liquid / cold plate,3.55,°C,3.55,,Flow Scheme I,Table 3
+09-06_Yang_2026,cp2,Liquid / cold plate,3.51,°C,3.51,,Flow Scheme II,Table 3
+09-06_Yang_2026,cp2,Liquid / cold plate,2.2,°C,2.2,,Flow Scheme III,Table 3
+09-06_Yang_2026,cp2,Liquid / cold plate,2.51,°C,2.51,,wall thickness 1 mm,Section 5.4
+09-06_Yang_2026,cp2,Liquid / cold plate,1.74,°C,1.74,,"TOPSIS optimum predicted; actual 1.65, error 0.09",Table 14
+09-07_Jishnu_2026,cp2,Liquid / cold plate,15.6,°C,15.6,5.0,diamond and LVP,Table 4
+09-08_Khan_2026,cp2,Liquid / cold plate,23.74,°C,23.74,5.0,"unfinned MCCG1 config A, 5C; finned reduces by 3 °C",Sec 4.2
+09-08_Khan_2026,cp2,Liquid / cold plate,14.95,°C,14.95,4.0,"finned MCCG1, 4C",Sec 4.3
+09-08_Khan_2026,cp2,Liquid / cold plate,9.31,°C,9.31,3.0,"finned MCCG1, 3C",Sec 4.3
+09-08_Khan_2026,cp2,Liquid / cold plate,4.38,°C,4.38,2.0,"finned MCCG1, 2C",Sec 4.3
+09-09_Yang_2026,cp2,Hybrid PCM,6.43,K,6.43,,"CFD, 1.0 g/s",Sec 3.4.1
+09-09_Yang_2026,cp2,Hybrid PCM,3.53,K,3.53,,"CFD, 2.0 g/s",Sec 3.4.1
+09-09_Yang_2026,cp2,Hybrid PCM,3.97,K,3.97,,"h = 20 W/(m2 K), 13 % lower than h = 0",Sec 3.4.2
+09-10_Bianco_2026,cp2,Hybrid PCM,30,°C,30.0,,AC-FC 1 m/s gradient along flow (more than),Sec 3.1.2
+09-10_Bianco_2026,cp2,Hybrid PCM,3.80,°C,3.8,,DC-FC 0.2 m/s,Table 8
+09-10_Bianco_2026,cp2,Hybrid PCM,7.59,°C,7.59,5.0,DC-PCM 5C,Table 8
+09-10_Bianco_2026,cp2,Hybrid PCM,6.22,°C,6.22,5.0,DC-PCM(F) 5C,Table 8
+09-10_Bianco_2026,cp2,Hybrid PCM,6.80,°C,6.8,,TO 0.2 m/s,Table 8
+09-11_Li_2025,cp2,Hybrid PCM,5.1,°C,5.1,,WLTC Tam 35 contour case,Sec 3.3
+09-11_Li_2025,cp2,Hybrid PCM,2.5,°C,2.5,,NEDC max across Tam,Sec 3.3
+09-11_Li_2025,cp2,Hybrid PCM,6.2,°C,6.2,,WLTC Tam 35,Sec 3.3
+09-12_Zhang_2026,cp2,Liquid / cold plate,5.01,°C,5.01,,Pareto point A (dP 154.86 Pa) lambda 4.95 u 0.15,Table 8
+09-12_Zhang_2026,cp2,Liquid / cold plate,8.56,°C,8.56,,Pareto point B (dP 55.12 Pa),Table 8
+09-12_Zhang_2026,cp2,Liquid / cold plate,6.38,°C,6.38,,LINMAP optimum lambda 3.33 phi 1.02 u 0.112 m/s theta 5.1,Table 8
+09-12_Zhang_2026,cp2,Liquid / cold plate,6.4,°C,6.4,,"optimum, abstract",Abstract
+09-12_Zhang_2026,cp2,Liquid / cold plate,6.53,°C,6.53,,LINMAP optimum CFD; error 2.3%,Table 9
+09-13_Ba_2026,cp2,Liquid / cold plate,4.57,°C,4.57,,"TOCP R134a, Tin 30 °C","Abstract, Conclusions"
+09-14_Zhang_2026,cp2,Liquid / cold plate,11.83,°C,11.83,4.0,"SCCP, 4C",Table 9
+09-14_Zhang_2026,cp2,Liquid / cold plate,10.96,°C,10.96,4.0,"SCP, 4C",Table 9
+09-14_Zhang_2026,cp2,Liquid / cold plate,2.37,°C,2.37,4.0,"LNCP, 4C",Table 9
+09-14_Zhang_2026,cp2,Liquid / cold plate,41.17,°C,41.17,,"no cooling, NEDC, Tamb 35 °C","Sec 3.3, Conclusions"
+09-14_Zhang_2026,cp2,Liquid / cold plate,4.4,°C,4.4,,"no cooling, WLTC, Tamb 35 °C",Sec 3.3
+09-17_Kong_2025,cp2,Hybrid PCM,7.3,°C,7.3,4.0,Case2PCM3,Sec 3.1
+09-18_Duan_2026,cp2,Liquid / cold plate,7.6,K,7.6,5.0,unidirectional flow,Table 2
+09-20_Kang_2026,cp2,Liquid / cold plate,3.76,K,3.76,,Type 2 manifold,Abstract
+09-21_Hmidi_2026,cp2,Liquid / cold plate,6.63,°C,6.63,4.0,"4C, 0.001 kg/s",Fig 8b
+09-22_Wang_2025,cp2,Liquid / cold plate,8.6,°C,8.6,3.0,"TOCP, 6.0 L/min, 3C",Sec Temperature uniformity
+09-22_Wang_2025,cp2,Liquid / cold plate,12.3,°C,12.3,3.0,"SCP, 6.0 L/min, 3C",Sec Temperature uniformity
+10-02_Gu_2026,sd,Hybrid PCM,0.25,°C,0.25,2.5,further Tmax drop 0.13 to 0.26 m/s,Section 3.1
+10-02_Gu_2026,sd,Hybrid PCM,4.05,°C,4.05,2.5,"intra-cell dTsingle, baseline",Section 3.5
+10-02_Gu_2026,sd,Hybrid PCM,0.31,°C,0.31,2.5,"pack dTpack, baseline",Section 3.5
+10-04_Kwon_2026,sd,Air,6.69,°C,6.69,,I-type max,Abstract
+10-04_Kwon_2026,sd,Air,2.13,°C,2.13,,"dTmax,avg J-type",Section 6.3
+10-04_Kwon_2026,sd,Air,5.40,°C,5.4,,"dTmax,avg I-type",Section 6.3
+10-07_Wu_2024,sd,PCM,2.2,K,2.2,5.0,Tbat difference across gravity at fl 0.8,Sec 3.1.2
+10-07_Wu_2024,sd,PCM,3.83,K,3.83,5.0,"Tbat theta 45 vs theta 0, late melting, 10 g",Sec 3.2.2
+10-09_Zhao_2026,sd,Liquid / cold plate,0.4,°C,0.4,1.0,NLFP pouch 1C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,1.1,°C,1.1,1.0,ALFP pouch 1C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,0.9,°C,0.9,2.0,NLFP pouch 2C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,2.2,°C,2.2,2.0,ALFP pouch 2C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,1.2,°C,1.2,1.0,NLFP hard-case 1C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,1.8,°C,1.8,1.0,ALFP hard-case 1C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,3.9,°C,3.9,2.0,NLFP hard-case 2C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,6.6,°C,6.6,2.0,ALFP hard-case 2C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,0.5,°C,0.5,1.0,NNFM pouch 1C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,0.8,°C,0.8,2.0,NNFM pouch 2C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,1.2,°C,1.2,3.0,NNFM pouch 3C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,1.1,°C,1.1,1.0,ANFM pouch 1C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,1.9,°C,1.9,2.0,ANFM pouch 2C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,3.3,°C,3.3,3.0,ANFM pouch 3C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,1.9,°C,1.9,0.3,NFM hard-case 0.3C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,2.8,°C,2.8,0.4,NFM hard-case 0.4C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,3.4,°C,3.4,0.5,NFM hard-case 0.5C,Sec 3.2
+10-09_Zhao_2026,sd,Liquid / cold plate,0.8,°C,0.8,1.0,ALFP pouch single-sided 1C (below),Sec 3.4
+10-09_Zhao_2026,sd,Liquid / cold plate,2,°C,2.0,2.0,ALFP pouch single-sided 2C (below),Sec 3.4
+10-09_Zhao_2026,sd,Liquid / cold plate,2.3,°C,2.3,1.0,ALFP hard-case single-sided 1C,Sec 3.4
+10-09_Zhao_2026,sd,Liquid / cold plate,6.1,°C,6.1,2.0,ALFP hard-case single-sided 2C,Sec 3.4
+10-09_Zhao_2026,sd,Liquid / cold plate,0.7,°C,0.7,0.5,ALFP hard-case double-sided CCL 0.5C,Sec 3.4
+10-09_Zhao_2026,sd,Liquid / cold plate,1.7,°C,1.7,1.0,ALFP hard-case double-sided CCL 1C,Sec 3.4
+10-09_Zhao_2026,sd,Liquid / cold plate,4.4,°C,4.4,2.0,ALFP hard-case double-sided CCL 2C,Sec 3.4
+10-09_Zhao_2026,sd,Liquid / cold plate,4,°C,4.0,2.0,ALFP hard-case double-sided TEC 2C (below),Sec 3.4
+10-09_Zhao_2026,sd,Liquid / cold plate,1.4,°C,1.4,0.5,NNFM hard-case double-sided CCL 0.5C,Sec 3.4
+10-09_Zhao_2026,sd,Liquid / cold plate,1.6,°C,1.6,0.5,NNFM hard-case TEC 0.5C stabilised after 20% DOD,Sec 3.4
+10-10_Wu_2025,sd,Hybrid PCM,6.57,K,6.57,,EG 3%,Sec 4.4
+10-10_Wu_2025,sd,Hybrid PCM,5.59,K,5.59,,EG 6%,Sec 4.4
+10-10_Wu_2025,sd,Hybrid PCM,4.07,K,4.07,,EG 9%,Sec 4.4
+10-10_Wu_2025,sd,Hybrid PCM,3.46,K,3.46,,EG 12%,Sec 4.4
+11-01_Mehedi_2026,sd2,PCM,8.07,°C,8.07,,"mean T reduction vs PCM-only, longitudinal fins",Sec 4.2
+11-01_Mehedi_2026,sd2,PCM,10.52,°C,10.52,,"mean T reduction vs PCM-only, radial/circular fins",Sec 4.2
+11-01_Mehedi_2026,sd2,PCM,11.49,°C,11.49,,"mean T reduction vs PCM-only, 136 pin fins",Sec 4.2
+11-01_Mehedi_2026,sd2,PCM,11.81,°C,11.81,,circular-pin hybrid mean T reduction vs PCM-only; 3.74 °C vs longitudinal plate,Sec 4.3
+11-02_Jafarmadar_2026,sd2,Hybrid PCM,8.3,K,8.3,4.0,porous foam reduction vs baseline (abstract/conclusion ~9 K),Sec 3.1
+11-03_Wenping_2025,sd2,PCM,4.46,K,4.46,5.0,Tmax decrease at 40° inner arc vs original fin,Abstract
+11-05_Fong_2026,sd2,PCM,6.95,°C,6.95,8.0,"smooth, 8C, end of discharge",Sec 4.4
+11-05_Fong_2026,sd2,PCM,1.09,°C,1.09,8.0,"proposed design, 8C (84.31% reduction)",Sec 4.4
+11-05_Fong_2026,sd2,PCM,13.75,°C,13.75,10.0,"smooth, 10C",Sec 4.4
+11-05_Fong_2026,sd2,PCM,1.29,°C,1.29,10.0,"proposed design, 10C (90.61% reduction)",Sec 4.4
+11-06_Kursuncu_2025,sd2,Hybrid PCM,±0.6,°C,0.6,,"top-bottom difference, all tests",Sec 3.2
+11-09_Zeinali_2026,sd2,Hybrid PCM,0.332,K,0.332,5.0,"pure PCM, 720 s",Fig 8

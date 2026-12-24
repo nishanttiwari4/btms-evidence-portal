@@ -1,0 +1,176 @@
+{
+ "Tmax": {
+  "all": {
+   "points": 705,
+   "studies": 97,
+   "MAE": 9.76,
+   "RMSE": 13.19,
+   "R2": -0.201,
+   "MAE_baseline": 8.21,
+   "bias": -1.82,
+   "in_band": 0.586,
+   "study_MAE_median": 7.64
+  },
+  "experiment": {
+   "points": 463,
+   "studies": 54,
+   "MAE": 9.44,
+   "RMSE": 13.0,
+   "R2": -0.442,
+   "MAE_baseline": 7.92,
+   "bias": -2.87,
+   "in_band": 0.661,
+   "study_MAE_median": 7.07
+  },
+  "by_type": {
+   "Air": {
+    "points": 27,
+    "studies": 3,
+    "MAE": 11.33,
+    "RMSE": 12.98,
+    "R2": -0.95,
+    "MAE_baseline": 7.59,
+    "bias": -1.72,
+    "in_band": 0.185,
+    "study_MAE_median": 14.07
+   },
+   "Hybrid PCM": {
+    "points": 109,
+    "studies": 23,
+    "MAE": 8.65,
+    "RMSE": 11.91,
+    "R2": 0.006,
+    "MAE_baseline": 10.28,
+    "bias": -1.73,
+    "in_band": 0.569,
+    "study_MAE_median": 7.3
+   },
+   "Immersion": {
+    "points": 105,
+    "studies": 11,
+    "MAE": 10.59,
+    "RMSE": 13.36,
+    "R2": -1.122,
+    "MAE_baseline": 6.69,
+    "bias": 1.54,
+    "in_band": 0.743,
+    "study_MAE_median": 9.99
+   },
+   "Liquid cold plate": {
+    "points": 411,
+    "studies": 46,
+    "MAE": 9.6,
+    "RMSE": 13.42,
+    "R2": -0.377,
+    "MAE_baseline": 7.84,
+    "bias": -2.62,
+    "in_band": 0.552,
+    "study_MAE_median": 6.69
+   },
+   "PCM": {
+    "points": 53,
+    "studies": 14,
+    "MAE": 10.88,
+    "RMSE": 13.69,
+    "R2": -0.185,
+    "MAE_baseline": 10.14,
+    "bias": -2.5,
+    "in_band": 0.774,
+    "study_MAE_median": 11.05
+   }
+  }
+ },
+ "dTmax": {
+  "all": {
+   "points": 264,
+   "studies": 59,
+   "MAE": 5.48,
+   "RMSE": 9.03,
+   "R2": -0.818,
+   "MAE_baseline": 4.43,
+   "bias": -1.09,
+   "in_band": 0.564,
+   "study_MAE_median": 3.58
+  },
+  "experiment": {
+   "points": 179,
+   "studies": 33,
+   "MAE": 4.02,
+   "RMSE": 6.92,
+   "R2": -0.334,
+   "MAE_baseline": 3.82,
+   "bias": -2.15,
+   "in_band": 0.67,
+   "study_MAE_median": 2.6
+  },
+  "by_type": {
+   "Air": {
+    "points": 19,
+    "studies": 3,
+    "MAE": 19.89,
+    "RMSE": 22.24,
+    "R2": -2.947,
+    "MAE_baseline": 11.98,
+    "bias": 2.38,
+    "in_band": 0.368,
+    "study_MAE_median": 26.24
+   },
+   "Hybrid PCM": {
+    "points": 35,
+    "studies": 15,
+    "MAE": 3.31,
+    "RMSE": 4.21,
+    "R2": -0.561,
+    "MAE_baseline": 2.53,
+    "bias": 0.43,
+    "in_band": 0.457,
+    "study_MAE_median": 3.58
+   },
+   "Immersion": {
+    "points": 61,
+    "studies": 10,
+    "MAE": 2.98,
+    "RMSE": 4.79,
+    "R2": -0.183,
+    "MAE_baseline": 2.77,
+    "bias": -1.16,
+    "in_band": 0.639,
+    "study_MAE_median": 2.0
+   },
+   "Liquid cold plate": {
+    "points": 137,
+    "studies": 26,
+    "MAE": 5.4,
+    "RMSE": 8.51,
+    "R2": -0.432,
+    "MAE_baseline": 4.8,
+    "bias": -1.94,
+    "in_band": 0.584,
+    "study_MAE_median": 4.34
+   },
+   "PCM": {
+    "points": 12,
+    "studies": 5,
+    "MAE": 2.55,
+    "RMSE": 4.01,
+    "R2": -0.25,
+    "MAE_baseline": 2.24,
+    "bias": -0.94,
+    "in_band": 0.583,
+    "study_MAE_median": 2.01
+   }
+  }
+ },
+ "wang_check": [
+  {
+   "T": 45,
+   "reported": 1707,
+   "predicted": 2169
+  },
+  {
+   "T": 60,
+   "reported": 754,
+   "predicted": 818
+  }
+ ]
+}

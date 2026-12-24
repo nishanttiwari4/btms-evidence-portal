@@ -1,0 +1,256 @@
+paper,folder,group
+01-01_He_2025,cold_plate,Cold plate
+01-02_HFan_2023,cold_plate,Cold plate
+01-03_Panchal_2017,cold_plate,Cold plate
+01-04_Panchal_2017,cold_plate,Cold plate
+01-05_Qian_2016,cold_plate,Cold plate
+01-06_Sheng_2019,cold_plate,Cold plate
+01-07_Lan_2016,cold_plate,Cold plate
+01-08_Akbarzadeh_2021,cold_plate,Cold plate
+01-09_Akbarzadeh_2021,cold_plate,Cold plate
+01-09_huang_2019,cold_plate,Cold plate
+01-10_Patil_2020,cold_plate,Cold plate
+01-11_Chen_2019,cold_plate,Cold plate
+01-12_Chen_2022,cold_plate,Cold plate
+01-13_Wang_2021,cold_plate,Cold plate
+01-14_Li_2022,cold_plate,Cold plate
+01-15_Amalesh_2020,cold_plate,Cold plate
+01-16_Monika_2020,cold_plate,Cold plate
+01-17_Monika_2021,cold_plate,Cold plate
+01-18_Wang_2021,cold_plate,Cold plate
+01-19_Fan_2022,cold_plate,Cold plate
+01-20_liu_2023,cold_plate,Cold plate
+01-21_Guo_2022,cold_plate,Cold plate
+01-22_bulut_2021,cold_plate,Cold plate
+01-23_Deb_2023,cold_plate,Cold plate
+01-23_Deng_2019,cold_plate,Cold plate
+01-24_Fu_2025,cold_plate,Cold plate
+01-24_Xu_2023,cold_plate,Cold plate
+01-25_Zhang_2022,cold_plate,Cold plate
+01-26_Li_2024,cold_plate,Cold plate
+01-27_Li_2025,cold_plate,Cold plate
+01-28_Malik_2018,cold_plate,Cold plate
+01-29_An_2017,cold_plate,Cold plate
+01-30_Chen_2022,cold_plate,Cold plate
+01-31_Kalkan_2022,cold_plate,Cold plate
+01-32_Tong_2026,cold_plate,Cold plate
+01-33_Khoharo_2026,cold_plate,Cold plate
+01-34_Wiriyasart_2020,cold_plate,Cold plate
+01-36_Dubey_2021,cold_plate,Cold plate
+01-37_Liu_2026,cold_plate,Cold plate
+01-38_Ahmed_2026,cold_plate,Cold plate
+01-39_Dagnaw_2026,cold_plate,Cold plate
+01-40_Kwon_2026,cold_plate,Cold plate
+02-01_Xie_2017,pcm,PCM
+02-02_Kiani_2020,pcm,PCM
+02-03_Heyhat_2020,pcm,PCM
+02-04_Zao_2018,pcm,PCM
+02-05_kong_2020,pcm,PCM
+02-06_Jiang_2019,pcm,PCM
+02-07_Samimi_2016,pcm,PCM
+02-08_Chen_2020,pcm,PCM
+02-09_Bai_2017,pcm,PCM
+02-10_Sun_2019,pcm,PCM
+02-11_Hussain_2018,pcm,PCM
+02-12_Huang_2018,pcm,PCM
+02-13_Lv_2016,pcm,PCM
+02-14_Alipanah_2016,pcm,PCM
+02-15_Azizi_2016,pcm,PCM
+02-16_Huang_2021,pcm,PCM
+02-17_Mehrabi-Kermani_2019,pcm,PCM
+02-17x_Hussain_2016,pcm,PCM
+02-18_Huang_2020,pcm,PCM
+02-19_Karimi_2016,pcm,PCM
+02-20_Mousavi_2021,pcm,PCM
+02-21_wang_2022,pcm,PCM
+02-22_Yang_2023,pcm,PCM
+02-23_Najafi Khaboshan_2023,pcm,PCM
+02-24_Najafi Khaboshan_2024,pcm,PCM
+02-25_Zhu_2025,pcm,PCM
+02-26_Yousefi_2025,pcm,PCM
+02-27_Peng_2022,pcm,PCM
+02-28_Bai_2019,pcm,PCM
+02-29_Wu_2026,pcm,PCM
+02-30_Saudi_2025,pcm,PCM
+02-31_Chen_2020,pcm,PCM
+Lokhande 2023,pcm,PCM
+Lokhande 2024,pcm,PCM
+Lokhande 2025 ATE,pcm,PCM
+Lokhande 2025 ICHMT,pcm,PCM
+Lokhande 2025 JPS,pcm,PCM
+03-01_Jiang_2025,ml,ML thermal
+03-02_Li_2022,ml,ML thermal
+03-04_Wang_2023,ml,ML thermal
+03-05_Zhang_2021,ml,ML thermal
+03-06_Pang_2023,ml,ML thermal
+03-07_Yalçın_2022,ml,ML thermal
+03-08_Fan_2021,ml,ML thermal
+03-09_Su_2021,ml,ML thermal
+03-11_Cheng_2020,ml,ML thermal
+03-11_Li_2019.,ml,ML thermal
+03-12_Wang_2017,ml,ML thermal
+03-14_Chen_2020,ml,ML thermal
+03-16_Cho_2022,ml,ML thermal
+03-17_Yi_2021,ml,ML thermal
+03-19_Liu_2018,ml,ML thermal
+03-20_Zhu_2020,ml,ML thermal
+03-21_Zhou_2026,ml,ML thermal
+03-22_Xue_2026,ml,ML thermal
+03-23_Liu_2026,ml,ML thermal
+04-01_Wang_2011,ageing,Ageing
+04-02_Severson_2019,ageing,Ageing
+04-03_Attia_2019,ageing,Ageing
+04-04_Preger_2020,ageing,Ageing
+04-05_Mathieu_2021,ageing,Ageing
+04-06_Zhang_2020,ageing,Ageing
+04-07_Naumann_2018,ageing,Ageing
+04-08_Liu_2019,ageing,Ageing
+04-09_Liu_2019,ageing,Ageing
+04-10_Xiong_2020,ageing,Ageing
+04-11_Zhou_2019,ageing,Ageing
+04-12_Yang_2018,ageing,Ageing
+04-13_Tomaszewska_2019,ageing,Ageing
+04-14_Zheng_2023,ageing,Ageing
+04-15_Zheng_2023,ageing,Ageing
+batteries-12-00135,ageing,Ageing
+05-01_Feng_2017,tr,Thermal runaway
+05-02_Feng_2020,tr,Thermal runaway
+05-03_Ren_2020,tr,Thermal runaway
+05-04_Ren_2028,tr,Thermal runaway
+05-05_Feng_2016,tr,Thermal runaway
+05-06_Wilke_2016,tr,Thermal runaway
+05-07_Kshetrimayum_2019,tr,Thermal runaway
+05-08_Xu_2017,tr,Thermal runaway
+05-09_Zhang_2020,tr,Thermal runaway
+05-10_Huang_2019,tr,Thermal runaway
+05-11_Huang_2016,tr,Thermal runaway
+05-12_Abada_2018,tr,Thermal runaway
+05-13_Li_2019,tr,Thermal runaway
+05-14_Zhang_2022,tr,Thermal runaway
+05-15_Kim_2023,tr,Thermal runaway
+05-16_Jeong_2024,tr,Thermal runaway
+05-17_Das Goswami_2024,tr,Thermal runaway
+05-18_Wang_2024,tr,Thermal runaway
+05-19_Sharp_2022,tr,Thermal runaway
+05-20_Hu_2024,tr,Thermal runaway
+05-21_Mallick_2023,tr,Thermal runaway
+05-22_Kong_2022,tr,Thermal runaway
+05-23_Fang_2025,tr,Thermal runaway
+05-25_Jiang_2026,tr,Thermal runaway
+05-26_Hu_2026,tr,Thermal runaway
+05.24_Graichen_2023,tr,Thermal runaway
+08-01_kUMAR_2026,mlb,ML-BTMS
+1-s2.0-S0017931023001771-main,mlb,ML-BTMS
+1-s2.0-S0017931023008578-main,mlb,ML-BTMS
+1-s2.0-S0142727X26002432-main,mlb,ML-BTMS
+1-s2.0-S0360544226010686-main,mlb,ML-BTMS
+1-s2.0-S0378775321002688-main,mlb,ML-BTMS
+1-s2.0-S0378775321004298-main,mlb,ML-BTMS
+1-s2.0-S0378775326000078-main,mlb,ML-BTMS
+1-s2.0-S0735193322003311-main,mlb,ML-BTMS
+1-s2.0-S0735193324005979-main,mlb,ML-BTMS
+1-s2.0-S073519332500925X-main,mlb,ML-BTMS
+1-s2.0-S0735193325018949-main,mlb,ML-BTMS
+1-s2.0-S0735193326026692-main,mlb,ML-BTMS
+1-s2.0-S0955799722001333-main,mlb,ML-BTMS
+1-s2.0-S1290072926008719-main,mlb,ML-BTMS
+1-s2.0-S135943112301788X-main,mlb,ML-BTMS
+1-s2.0-S1359431124012675-main,mlb,ML-BTMS
+1-s2.0-S1359431124014947-main,mlb,ML-BTMS
+1-s2.0-S1359431124021422-main,mlb,ML-BTMS
+1-s2.0-S1359431125019015-main,mlb,ML-BTMS
+1-s2.0-S1359431126010835-main,mlb,ML-BTMS
+1-s2.0-S135943112601985X-main,mlb,ML-BTMS
+1-s2.0-S1359431126027730-main,mlb,ML-BTMS
+1-s2.0-S1364032126008440-main,mlb,ML-BTMS
+1-s2.0-S2352152X23000853-main,mlb,ML-BTMS
+1-s2.0-S2352152X24020206-main,mlb,ML-BTMS
+1-s2.0-S2352152X24027981-main,mlb,ML-BTMS
+1-s2.0-S2352152X24030652-main,mlb,ML-BTMS
+1-s2.0-S2352152X24031992-main,mlb,ML-BTMS
+1-s2.0-S2352152X25002981-main,mlb,ML-BTMS
+1-s2.0-S2352152X25049904-main,mlb,ML-BTMS
+1-s2.0-S2352152X26039770-main,mlb,ML-BTMS
+1-s2.0-S2451904923004225-main,mlb,ML-BTMS
+1-s2.0-S2451904925008959-main,mlb,ML-BTMS
+1-s2.0-S2451904926003008-main,mlb,ML-BTMS
+ANN-Based_Fast_Charging_Control_Strategy_for_Electric_Vehicles_With_Intelligent_Battery_Thermal_Management_Using_Renewable_Energy_Resources,mlb,ML-BTMS
+A_Comparative_Study_of_Intelligents_Algorithms_for_Optimizing_Lithium-ion_Battery_Thermal_Management_Systems,mlb,ML-BTMS
+Applications_of_artificial_intelligence_and_machine_learning_in_battery_thermal_management_systems_for_electric_vehicles_A_review,mlb,ML-BTMS
+CNNGRU_Hybrid_Model_for_Battery_Health_Prognostics_and_Thermal_Management_in_EV_Systems,mlb,ML-BTMS
+Comparative_Analysis_of_Estimation_of_SoC_Using_Various_Machine_Learning_Models_for_Electric_Vehicles,mlb,ML-BTMS
+Deep-Learning-Based_Temperature-Field_Prediction_and_Optimization_for_Power_Battery_Thermal_Management_Systems,mlb,ML-BTMS
+Deep_Learning_Based_Predictive_Analysis_of_Immersion_Cooled_Lithium-Ion_Batteries,mlb,ML-BTMS
+Improving_Operation_Reliability_and_Payback_Period_of_Battery_Energy_Storage_Systems_Using_Machine_Learning,mlb,ML-BTMS
+Machine_Learning-Assisted_Climate-Dependent_Assessment_of_Heat-Pump_Battery_Thermal_Management_for_Electric_Vehicles,mlb,ML-BTMS
+Machine_Learning_Based_Capacity_Estimation_of_Behind-the-Meter_Battery_Energy_Storage_Systems,mlb,ML-BTMS
+Temperature_Prediction_of_Lithium-Ion_Batteries_for_Thermal_Management_Systems_Using_Graph_Convolutional_Networks,mlb,ML-BTMS
+Thermal_Behavior_Forecasting_for_Battery_Management_Systems_Using_iTransformer_and_KolmogorovArnold_Network,mlb,ML-BTMS
+s10765-026-03719-5,mlb,ML-BTMS
+s10973-023-12426-4,mlb,ML-BTMS
+s10973-026-16096-w,mlb,ML-BTMS
+s10973-026-16179-8,mlb,ML-BTMS
+s11581-025-06785-1,mlb,ML-BTMS
+s11581-026-07180-0,mlb,ML-BTMS
+s40998-026-01032-3,mlb,ML-BTMS
+07-01_CFD-and-ANN-based-optimization-of-perforated-baff_2026_Inter,imm,Immersion
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,imm,Immersion
+07-03_Effects-of-working-fluids--properties-and-battery-spaci_2026,imm,Immersion
+07-04_Enhanced-heat-transfer-in-battery-thermal-management-_2026_R,imm,Immersion
+07-05_Enhancing-energy-and-thermal-efficiency-of-single-phase-liqu,imm,Immersion
+07-06_Enhancing-high-density-battery-performance-through-innovati_,imm,Immersion
+07-07_Experimental-and-numerical-investigation-of-stable-boron-nit,imm,Immersion
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,imm,Immersion
+07-09_Experimental-investigation-of-a-localized-flow-control-strat,imm,Immersion
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,imm,Immersion
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,imm,Immersion
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,imm,Immersion
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,imm,Immersion
+07-14_Experimental-study-of-serpentine-channels-immersion-cooling-,imm,Immersion
+07-15_Experimental-study-on-the-effect-of-discharge-modes-and-cool,imm,Immersion
+07-16_Experiments-on-the-effects-of-immersion-cooling-on-lithium_2,imm,Immersion
+07-17_Thermal-performance-and-temperature-uniformity-of-battery-m_,imm,Immersion
+09-01_Xiang_2025,cp2,Cold plate
+09-02_Wu_2026,cp2,Cold plate
+09-03_Fan_2026,cp2,Cold plate
+09-04_Gong_2026,cp2,Cold plate
+09-05_Tekin_2026,cp2,Cold plate
+09-06_Yang_2026,cp2,Cold plate
+09-07_Jishnu_2026,cp2,Cold plate
+09-08_Khan_2026,cp2,Cold plate
+09-09_Yang_2026,cp2,Cold plate
+09-10_Bianco_2026,cp2,Cold plate
+09-11_Li_2025,cp2,Cold plate
+09-12_Zhang_2026,cp2,Cold plate
+09-13_Ba_2026,cp2,Cold plate
+09-14_Zhang_2026,cp2,Cold plate
+09-15_Huang_2026,cp2,Cold plate
+09-16_Mahmood_2025,cp2,Cold plate
+09-17_Kong_2025,cp2,Cold plate
+09-18_Duan_2026,cp2,Cold plate
+09-19_Tahiragaoglu_2026,cp2,Cold plate
+09-20_Kang_2026,cp2,Cold plate
+09-21_Hmidi_2026,cp2,Cold plate
+09-22_Wang_2025,cp2,Cold plate
+10-01_Bhattacharyya_2026,sd,Cold plate
+10-02_Gu_2026,sd,PCM
+10-03_Afass_2025,sd,PCM
+10-04_Kwon_2026,sd,Cold plate
+10-05_Sharma_2023,sd,PCM
+10-06_Osaimi_2026,sd,PCM
+10-07_Wu_2024,sd,PCM
+10-08_Wu_2026,sd,PCM
+10-09_Zhao_2026,sd,Ageing
+10-10_Wu_2025,sd,PCM
+10-11_Singh_2026,sd,PCM
+10-12_Mohammed_2026,sd,Review
+10-13_Carvalho_2026,sd,Cold plate
+11-01_Mehedi_2026,sd2,PCM
+11-02_Jafarmadar_2026,sd2,PCM
+11-03_Wenping_2025,sd2,PCM
+11-04_Hu_2026,sd2,PCM
+11-05_Fong_2026,sd2,PCM
+11-06_Kursuncu_2025,sd2,PCM
+11-07_Rana_2025,sd2,PCM
+11-08_Xu_2025,sd2,PCM
+11-09_Zeinali_2026,sd2,PCM

@@ -1,0 +1,562 @@
+[
+ {
+  "id":"cp2:09-01_Xiang_2025",
+  "geo":"",
+  "dims":[
+   "inlet_T | 293.15 | K | water inlet",
+   "inlet_velocity | 0.01 | m\/s | water inlet, base case",
+   "inlet_velocity | 0.01-0.03 | m\/s | inlet velocity variation study",
+   "channel_number | 5 channels, 14.08 | mm | TO(3C) channel count and average width",
+   "channel_number | 8 channels, 6.65 | mm | TO(9C) channel count and average width"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-02_Wu_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 2 | C | discharge",
+   "ambient_T | 25 | \u00b0C | natural convection h 5 W\/m2K",
+   "inlet_T | 20 | \u00b0C | baseline coolant",
+   "inlet_velocity | 0.2 | m\/s | baseline inlet, laminar",
+   "plate_thickness | 6 | mm | cold plate thickness; channel thickness 5 mm",
+   "channel_width | 4 | mm | inlet\/outlet channel width",
+   "fin_pitch | 6 | mm | horizontal fin spacing, aligned and cross",
+   "fin_pitch | 6.6 to 2 | mm | horizontal fin spacing, gradient arrangement first to last row",
+   "channel_width | 6 | mm | channel width, SLC\/RLC\/fin comparison"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-03_Fan_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 0.4 | C | ARC charge CC-CV 3.6 V\/0.02C, discharge CC to 2.5 V (~125.6 A)",
+   "inlet_T | 298.15 | K | all cases",
+   "Re | 600 | - | mass fraction study and baseline",
+   "flow_rate | 2.4 | g\/s | constant mass flow comparison",
+   "channel_width | 4, 6, 8, 10 | mm | channel widths studied"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-04_Gong_2026",
+  "geo":"",
+  "dims":[
+   "channel_height | 3 | mm | channel height",
+   "flow_rate | 23 | L\/min | 2C; Tin 15 \u00b0C; T0 35 \u00b0C; Qgen 44.5 kW\/m3",
+   "flow_rate | 35 | L\/min | 3C; Tin 10 \u00b0C; T0 35 \u00b0C; Qgen 113.5 kW\/m3",
+   "inlet_T | 15 | \u00b0C | 2C",
+   "inlet_T | 10 | \u00b0C | 3C",
+   "flow_rate | 1000-1800 | mL\/min | exp validation range, DI water",
+   "channel_width | 23.8 | mm | straight channel width, spacing 23.8 mm, height 3 mm"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-05_Tekin_2026",
+  "geo":"",
+  "dims":[
+   "ambient_T | 298.15 | K | model input; h 5 W\/m2K natural convection; cell capacity 30.5 Ah",
+   "flow_rate | 0.006 | kg\/s | cold plate model mass flow; velocity 0.25 m\/s",
+   "inlet_velocity | 0.25 | m\/s | cold plate model",
+   "flow_rate | 10 | g\/s | exp, water, Tin 10 \u00b0C",
+   "Re | 63-315 | - | exp, 8-40 g\/s water, laminar",
+   "inlet_T | 10 | \u00b0C | exp coolant water",
+   "ambient_T | 0, 10, 20, 30, 40 | \u00b0C | exp ambient temperatures, 0.5C",
+   "fin_height | 7 | - | fin count; fin width 10 mm; fin length 180 mm",
+   "channel_width | 17.5 | mm | channel width; depth 8 mm",
+   "port_diameter | 210 x 260 | mm | cold plate width x length; inlet\/outlet port diameter 5 mm"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-06_Yang_2026",
+  "geo":"",
+  "dims":[
+   "channel_width | 3 | mm | channel width A, baseline",
+   "channel_height | 2 | mm | channel depth C, baseline",
+   "Re | <2300 | - | coolant channel Re well below critical; laminar model",
+   "inlet_T | 25 | \u00b0C | initial temperature of all parts and coolant",
+   "flow_rate | 0.2 | g\/s | coolant mass flow inlet, selected operating point",
+   "C_rate | 0.5, 1, 1.5, 2 | C | single-cell validation discharge rates, exp",
+   "C_rate | 2 | C | flow rate and inlet T comparison studies, Tamb 25 \u00b0C",
+   "inlet_T | 10, 15, 20, 25, 30 | \u00b0C | inlet temperature study, 2C, 0.2 g\/s",
+   "channel_height | 1-4 | mm | channel depth range studied (width 3, wall 2 mm)",
+   "channel_width | 2-5 | mm | channel width range studied (depth and wall 2 mm)",
+   "channel_width | 2.3 \/ 4 \/ 3.6 | mm | optimal plate thickness \/ channel width \/ channel depth (Section 6.2.6 wording)",
+   "channel_width | 2.3 \/ 4.0 \/ 3.6 | mm | optimal channel width A \/ wall thickness B \/ depth C (Conclusions wording, conflicts with 6.2.6)",
+   "ambient_T | 30 | \u00b0C | C-rate study 0.5C, 1C, 1.5C, 2C",
+   "ambient_T | 10, 20, 30, 40 | \u00b0C | ambient study at 1.5C"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-07_Jishnu_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 5 | C | equivalent discharge condition",
+   "inlet_T | 25 | \u00b0C | coolant inlet = ambient, 101,325 Pa",
+   "flow_rate | 0.5 | g\/s | total, 0.25 g\/s at each of two inlets, symmetric comparison case",
+   "flow_rate | 0.5-2.75 | g\/s | total mass flow range in 0.25 g\/s steps, asymmetric LVP study",
+   "inlet_velocity | 0.2 | m\/s | peak velocity, both diamond and LVP channels"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-08_Khan_2026",
+  "geo":"",
+  "dims":[
+   "plate_thickness | 8 | mm | cold plate thickness (text; Table 3 gives 9)",
+   "plate_thickness | 9 | mm | cold plate thickness",
+   "fin_thickness | 1.5 | mm | wavy fin thickness",
+   "inlet_T | 15 | \u00b0C | refrigerant inlet\/saturation temperature, all cases",
+   "ambient_T | 25\u201335 | \u00b0C | ambient range studied",
+   "Re | 1263.13 | - | 5 kg\/h",
+   "Re | 8841.94 | - | 35 kg\/h",
+   "Re | 11368.21 | - | 45 kg\/h",
+   "Re | 13,894.48 | - | 55 kg\/h"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-09_Yang_2026",
+  "geo":"",
+  "dims":[
+   "Re | 89 | - | cold plate inlet, laminar",
+   "inlet_T | 300 | K | water inlet (sim)",
+   "plate_thickness | 7 | mm | cold plate thickness \u03b4 (exp)",
+   "channel_width | 16 | mm | channel width; height 2 mm; 3 channels",
+   "inlet_T | 298.15 | K | water, exp",
+   "flow_rate | 80 | mL\/min | water, exp",
+   "ambient_T | 300 | K | performance study, 5C, 1.5 g\/s",
+   "flow_rate | 1.5 | g\/s | baseline water mass flow"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-10_Bianco_2026",
+  "geo":"",
+  "dims":[
+   "ambient_T | 25 | \u00b0C | ambient and initial; coolant inlet 25 \u00b0C",
+   "Re | 193.9 \/ 484.8 \/ 969.5 | - | AC-FC air at 0.2 \/ 0.5 \/ 1 m\/s"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-11_Li_2025",
+  "geo":"",
+  "dims":[
+   "ambient_T | 20, 25, 30, 35, 36 | \u00b0C | initial T same",
+   "inlet_velocity | 0.01, 0.015 | m\/s | inlet velocity (central plates higher than lateral)",
+   "inlet_T | 27 | \u00b0C | water inlet",
+   "Re | <2300 | - | laminar flow in channels"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-12_Zhang_2026",
+  "geo":"",
+  "dims":[
+   "inlet_velocity | 0.077\u20130.154 | m\/s | inlet velocity range",
+   "inlet_T | 18 | \u00b0C | coolant inlet",
+   "channel_height | 1.2\u20131.5 | mm | overflow channel height ho",
+   "channel_width | 16 | mm | overflow channel width wo",
+   "channel_height | 3\u20133.6 | mm | manifold channel height hm",
+   "channel_width | 6.66\u201320 | mm | manifold channel width wm",
+   "Re | <200 | - | overflow channels, laminar"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-13_Ba_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 2C (50 A), 3C (75 A) | - | discharge cases",
+   "channel_height | 2 | mm | channel depth",
+   "inlet_T | 30 | \u00b0C | R134a inlet = saturation temperature, inlet quality 0",
+   "flow_rate | 6.69 | kg m-2 s-1 | inlet mass flux"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-14_Zhang_2026",
+  "geo":"",
+  "dims":[
+   "ambient_T | 40 | \u00b0C | cold plate comparison, 4C discharge",
+   "inlet_T | 25 | \u00b0C | water inlet, cold plate comparison",
+   "inlet_velocity | 1.5 | m\/s | coolant inlet, cold plate comparison",
+   "flow_rate | 0.02 | kg\/s | coolant inlet, LNCP-BTMS driving cycle runs, Tin 25 \u00b0C, Tamb 35 \u00b0C, 1200 s"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-15_Huang_2026",
+  "geo":"",
+  "dims":[
+   "channel_height | Hc=3, W=3, N=8 | mm | initial channel height, width, number (IBSP)",
+   "inlet_T | 25 | \u00b0C | coolant inlet = ambient = initial",
+   "ambient_T | 25 | \u00b0C | all cases",
+   "inlet_velocity | 0.2 | m\/s | initial inlet velocity",
+   "Re | 80.076-415.320 | - | min-max, laminar",
+   "channel_height | 1.67-1.37 | \u00b0C | temperature std dev, Hc 2 to 4 mm"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-16_Mahmood_2025",
+  "geo":"",
+  "dims":[
+   "C_rate | 9 | C | worst-case discharge",
+   "inlet_velocity | 0.3 | m\/s | inlet velocity, laminar",
+   "inlet_T | 30 | \u00b0C | water inlet",
+   "ambient_T | 30 | \u00b0C | ambient, h=5 W\/m2K"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-17_Kong_2025",
+  "geo":"",
+  "dims":[
+   "cell_spacing | 12.5 \/ 21.6 | mm | cell spacing along \/ perpendicular to flow",
+   "fin_thickness | 1 x 70 | mm | arc-fin thickness x height, total arc 180\u00b0",
+   "hydraulic_diameter | 2 | mm | channel hydraulic diameter, all 7 cross-sections",
+   "C_rate | 4 | C | 900 s discharge",
+   "inlet_T | 30 | \u00b0C | coolant inlet; ambient and initial 30 \u00b0C",
+   "inlet_velocity | 0.15 | m\/s | inlet, laminar",
+   "Re | 500 | - | optimal; 14.9% heat transfer gain vs Re 100 with 0.13% power increase"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-18_Duan_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 5 | C | constant discharge, sim",
+   "inlet_T | 303.15 | K | inlet water and ambient",
+   "ambient_T | 303.15 | K | sim",
+   "flow_rate | 5 | g\/s | inlet water, sim",
+   "Re | 891 | - | laminar, cold plate",
+   "channel_width | 12 | mm | divergent and convergent channel width",
+   "channel_height | 0.6 | mm | channel depth",
+   "flow_rate | 60 | mL\/min | validation exp"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-19_Tahiragaoglu_2026",
+  "geo":"",
+  "dims":[
+   "channel_height | 4 | mm | channel height, both plates",
+   "channel_width | 19 | mm | channel width, CP2 dual separated",
+   "flow_rate | 2 | L\/min | all tests",
+   "inlet_T | 5 \/ 15 \/ 25 | \u00b0C | coolant inlet",
+   "ambient_T | 30 \u00b1 1 | \u00b0C | main tests; also 0 C additional tests",
+   "C_rate | 1.3 \/ 0.8 | C | 285 A \/ 175 A, CC-CV charge, CC discharge"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-20_Kang_2026",
+  "geo":"",
+  "dims":[
+   "ambient_T | 308.15 | K | sim",
+   "inlet_T | 293.15 | K | evaporation temperature; superheat 5 K, condensation 333.15 K, subcooling 5 K",
+   "flow_rate | 0.15 | kg\/s | inlet refrigerant mass flow",
+   "channel_width | 40 \/ 30 \/ 20 \/ 14 \/ 10 | mm | channel width for 2\/3\/4\/5\/6 passes",
+   "channel_height | 1-5 | mm | channel height range"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-21_Hmidi_2026",
+  "geo":"",
+  "dims":[
+   "flow_rate | 0.001-0.005 | kg\/s | water, step 0.001",
+   "Re | 181.256-906.281 | - | 0.001-0.005 kg\/s, laminar",
+   "C_rate | 1, 2, 3, 4 | C | discharge",
+   "ambient_T | 25-45 | \u00b0C | ambient study",
+   "inlet_T | 25 | \u00b0C | initial temperature"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"cp2:09-22_Wang_2025",
+  "geo":"",
+  "dims":[
+   "inlet_velocity | 0.025 | m\/s | TO inlet velocity",
+   "Re | 684 | - | TO inlet",
+   "inlet_T | 298.15 | K | TO inlet coolant",
+   "channel_height | 3.7 | mm | TOCP fin\/channel height",
+   "channel_height | 5 | mm | SCP channel height",
+   "channel_width | 5.5 | mm | SCP channel width (uniform)",
+   "plate_thickness | 6 \/ 8 | mm | plate thickness TOCP \/ SCP",
+   "flow_rate | 1.5-6 | L\/min | inlet volumetric flow tested (1.5, 3.0, 4.5, 6.0)",
+   "C_rate | 3 | C | discharge 102 A; charge 1C CC\/CV 34 A to 16.8 V",
+   "ambient_T | 25 | \u00b0C | ambient and coolant inlet"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-01_Bhattacharyya_2026",
+  "geo":"",
+  "dims":[
+   "n_cells | 360 | cells | number of cells in pack",
+   "flow_rate | 450 | l\/h | coolant flow rate, constant",
+   "inlet_T | ambient | - | coolant inlet at ambient temperature"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-02_Gu_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 2.5 | C | discharge rate for parametric study",
+   "inlet_velocity | 0 \/ 0.13 \/ 0.26 \/ 0.39 | m\/s | coolant inlet velocity cases, \u03b4=w=2 mm, Tin 25 \u00b0C",
+   "Re | 0 \/ 500 \/ 1000 \/ 1500 | - | corresponding to 0\/0.13\/0.26\/0.39 m\/s",
+   "inlet_T | 20 \/ 25 | \u00b0C | coolant inlet temperature cases, uin 0.26 m\/s",
+   "channel_width | 1\u20133 | mm | channel width range, Re 10^3 fixed",
+   "pcm_thickness | 1\u20133 | mm | PCM thickness range",
+   "pcm_thickness | 18.71 \/ 12.89 | % | sensitivity of Tmax to PCM thickness \/ inlet velocity",
+   "pcm_thickness | 40 \/ 25.6 | % | sensitivity of dTsingle to PCM thickness \/ inlet velocity",
+   "channel_width | 49.01 \/ 16.57 \/ 15.16 | % | sensitivity of dTpack to inlet velocity \/ channel width \/ PCM thickness"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-03_Afass_2025",
+  "geo":"",
+  "dims":[
+   "C_rate | 3C discharge \/ 1C charge | - | three charge-discharge cycles with 10 min rest, parametric study",
+   "ambient_T | 27 | \u00b0C | ambient in h-variation study",
+   "pcm_thickness | 6 | mm | optimal bPCM thickness (diminishing return beyond)",
+   "pcm_thickness | 4 | mm | sufficient bPCM thickness for 18650\/21700; >6 mm for 4680"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-04_Kwon_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 0.5-2 | C | exp discharge validation, 25 \u00b0C chamber",
+   "C_rate | 1 | C | aging test and module simulation, CC-CV 4.2 V, 0.1 A cutoff, 2.5 V discharge",
+   "ambient_T | 25 | \u00b0C | all experiments",
+   "flow_rate | 3 | L\/s | inlet volumetric air flow, all BTMS",
+   "Re | 4521 | - | inlet, hydraulic diameter, turbulent std k-\u03b5",
+   "channel_width | 20 | mm | inlet\/outlet channel width",
+   "cell_spacing | 1 | mm | cell spacing",
+   "Re | 1596, 2512 | - | manifold 1 and 2, Z-type; dTmax,manifold 1.0 and 0.47"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-05_Sharma_2023",
+  "geo":"",
+  "dims":[
+   "C_rate | 2 | C | discharge, continuous cycles",
+   "C_rate | 1 | C | charge, continuous cycles",
+   "ambient_T | 40 | \u00b0C | all sim",
+   "cell_spacing | 4 | mm | cell spacing",
+   "inlet_velocity | 2 | m\/s | air at HP condenser, exp"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-06_Osaimi_2026",
+  "geo":"",
+  "dims":[
+   "ambient_T | 300 | K | 26.85 \u00b0C, initial and ambient",
+   "fin_height | 65 x 7.5 | mm | straight fin height x length",
+   "fin_thickness | 1, 2, 3 | mm | fin thickness cases; 4, 8, 12, 16 fins"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-07_Wu_2024",
+  "geo":"",
+  "dims":[
+   "C_rate | 5 | C | discharge",
+   "ambient_T | 25 | \u00b0C | validation experiment thermostat",
+   "inlet_velocity | 0.005 | m\/s | peak PCM velocity, 20 g (12x that at 0.05 g)"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-08_Wu_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 2 | C | all cases, 1800 s discharge",
+   "ambient_T | 298.15 | K | ambient and initial temperature"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-09_Zhao_2026",
+  "geo":"",
+  "dims":[
+   "ambient_T | 29 | \u00b0C | LFP natural cooling tests",
+   "ambient_T | 27 | \u00b0C | NFM pouch natural cooling",
+   "ambient_T | 24 | \u00b0C | NFM hard-case natural cooling",
+   "inlet_T | 25 \u00b1 0.5 | \u00b0C | compressor chiller (CW5200), coolant pure water"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-10_Wu_2025",
+  "geo":"",
+  "dims":[
+   "flow_rate | 5 | g\/s | coolant mass flow",
+   "Re | 1051 | - | coolant, laminar",
+   "inlet_T | 293.15 | K | water inlet; ambient 293.15 K, h 5 W\/m2K; initial 303.15 K"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-11_Singh_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 5 | C | discharge, all cases",
+   "ambient_T | 300 | K | initial temperature, h = 8 W\/m2K"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd:10-13_Carvalho_2026",
+  "geo":"",
+  "dims":[
+   "ambient_T | 32 | \u00b0C | model input"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd2:11-01_Mehedi_2026",
+  "geo":"",
+  "dims":[
+   "ambient_T | 25 | \u00b0C | all cases, initial T 25 \u00b0C, chamber"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd2:11-02_Jafarmadar_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 4 | C | single one-shot discharge, main cases (validation at 5C)",
+   "Re | 50, 2000 | - | coolant layer, laminar"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd2:11-03_Wenping_2025",
+  "geo":"",
+  "dims":[
+   "C_rate | 5 | C | all design cases, evaluated at 720 s; validation exp at 3C and 4C",
+   "ambient_T | 298.15 | K | ambient and initial temperature"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd2:11-04_Hu_2026",
+  "geo":"",
+  "dims":[
+   "cell_spacing | 1 | mm | initial inter-cell spacing (baseline)",
+   "inlet_T | 298.15 | K | inlet air and initial temperature",
+   "inlet_velocity | 5 | m\/s | baseline inlet air velocity",
+   "Re | 1240 | - | max, air at 5 m\/s, laminar"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd2:11-05_Fong_2026",
+  "geo":"",
+  "dims":[
+   "ambient_T | 25 | \u00b0C | ambient and initial"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd2:11-06_Kursuncu_2025",
+  "geo":"",
+  "dims":[
+   "C_rate | 1, 1.5, 1.72 | C | charge and discharge; 1C = 2.9 A; 1.72C = 5 A",
+   "ambient_T | 33.5 | \u00b0C | 1C and 1.5C tests, average",
+   "ambient_T | 33 | \u00b0C | 1.72C tests, average"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd2:11-07_Rana_2025",
+  "geo":"",
+  "dims":[
+   "ambient_T | 25 | \u00b0C | all experiments; initial T in sim",
+   "cell_spacing | 20 | mm | cell spacing in experiment; 10 mm from walls"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd2:11-08_Xu_2025",
+  "geo":"",
+  "dims":[
+   "cell_spacing | 8 | mm | cell spacing \/ PCM matrix thickness (base)",
+   "Re | 266.2 | - | 2\u00d74 mm channel, 0.1 m\/s, laminar",
+   "inlet_T | 25 | \u00b0C | coolant inlet; Tamb 25 \u00b0C; h natural 5 W\/m2K",
+   "C_rate | 5 | C | discharge for all parametric runs"
+  ],
+  "quote":null,
+  "status":"read"
+ },
+ {
+  "id":"sd2:11-09_Zeinali_2026",
+  "geo":"",
+  "dims":[
+   "C_rate | 5 | C | all parametric cases; 0.5C and 1C used only for validation",
+   "inlet_T | 298.15 | K | baseline coolant inlet and initial T",
+   "flow_rate | 0.001 | kg\/s | baseline coolant mass flow",
+   "Re | 460.8 | - | flow 0.002 kg\/s, laminar",
+   "Re | 23 \/ 46 \/ 230 \/ 460 | - | flow 0.0001 \/ 0.0002 \/ 0.001 \/ 0.002 kg\/s; thermal entry length ~32 \/ ~64 \/ ~322 \/ ~644 mm, Dh ~4 mm",
+   "hydraulic_diameter | 4 | mm | channel hydraulic diameter (approx.)"
+  ],
+  "quote":null,
+  "status":"read"
+ }
+]

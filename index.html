@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTMS evidence portal</title>
+<meta name="claude:search" content="Includes an LFP capacity-fade prediction over cycles from a published ageing law. A prototype evidence portal for lithium-ion battery cooling. A user picks the cooling type, geometry, cell format, chemistry, battery scale (cell, module or pack) and discharge rate from drop-downs and gets estimated peak and average temperature, temperature difference, pressure drop, pumping power, heat transfer coefficient PCM melt behaviour, and a transient heat-balance chart of heat generated against heat removed with safe, caution, danger and runaway zones; results can be saved as a report with graphs and supporting studies, or as CSV data with a range, a coverage rating, a panel of published dimension ranges such as channel width, fins, PCM thickness, flow rate and Reynolds number with a check of the user's own values, a scatter chart of matching published data, and the closest published studies with DOIs and evidence badges. Clean white bulletin style with a deep teal accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eeef);--mute:light-dark(#5b6168,#9aa8ab);--rule:light-dark(#dfe3e6,#24323a);--acc:light-dark(#0b5d63,#4fb3b9);--soft:light-dark(#eef5f5,#132226);--warn:light-dark(#9a5b00,#f0b45a);--bad:light-dark(#a1261b,#f08a7e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{border-bottom:1px solid var(--rule);padding:28px 0 18px}
+header h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05}
+header p{color:var(--mute);margin:10px 0 0;max-width:70ch}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--acc);color:var(--acc);border-radius:99px;padding:2px 10px;margin-bottom:12px}
+</style>
+<header><div class="wrap">
+<span class="tag">Research prototype</span>
+<h1>Battery cooling evidence portal</h1>
+<p>Choose a cooling system and operating point. The portal estimates peak temperature from published measurements and simulations, shows how well the literature covers your choice, and lists the closest studies so the estimate can be checked at its source.</p>
+</div></header>
+
+<style>
+main{display:grid;grid-template-columns:320px minmax(0,1fr);gap:28px;padding:24px 0 40px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:14px;align-content:start;background:var(--soft);padding:18px;border-radius:10px}
+label{display:grid;gap:5px;font-size:14px;font-weight:500}
+select,input[type=number]{font:16px Inter,sans-serif;padding:10px;border:1px solid var(--rule);border-radius:7px;background:var(--bg);color:var(--ink);min-height:44px}
+input[type=range]{width:100%;accent-color:var(--acc);min-height:30px}
+select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;gap:10px;align-items:center}
+.row input[type=number]{width:90px}
+.hint{font-size:13px;color:var(--mute);font-weight:400}
+</style>
+<div class="wrap"><main>
+<form id="f" aria-label="Inputs">
+<label>Cooling system<select id="ct"></select></label>
+<label>Geometry or enhancement<select id="ge"></select></label>
+<label>Cell format<select id="fm"></select></label>
+<label>Chemistry<select id="ch"></select></label>
+<label>Battery scale<select id="sl"></select></label>
+<label>Discharge rate (C)
+<div class="row"><input id="cr" type="range" min="-1.6" max="2.7" step="0.01"><input id="crn" type="number" min="0.2" max="15" step="0.1"></div></label>
+<label>Evidence used<select id="ev"><option value="all">All studies</option><option value="exp">Experimental studies only</option></select></label>
+<p class="hint">Ambient and coolant inlet temperatures are rarely reported with peak temperature, so the estimate reflects the conditions of the published tests, not a chosen ambient.</p>
+</form>
+
+<section aria-live="polite">
+<style>
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;border-bottom:1px solid var(--rule);padding-bottom:16px}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.k b{display:block;font-family:"Libre Caslon Text",serif;font-size:clamp(26px,3.4vw,38px);font-weight:400;line-height:1.1}
+.k span{font-size:13px;color:var(--mute)}
+.cov{display:inline-block;padding:2px 10px;border-radius:99px;font-size:14px;font-weight:600;color:#fff}
+.good{background:var(--acc)}.lim{background:var(--warn)}.out{background:var(--bad)}
+#msg{margin:12px 0 0;font-size:15px}
+</style>
+<div class="kpis">
+<div class="k"><span>Estimated peak temperature</span><b id="kT">–</b><span id="kTr"></span></div>
+<div class="k"><span>Estimated ΔT<sub>max</sub></span><b id="kD">–</b><span id="kDn"></span></div>
+<div class="k"><span>Estimated pressure drop</span><b id="kP">–</b><span id="kPn"></span></div>
+<div class="k"><span>Literature coverage</span><b id="kC" style="font-size:22px;margin-top:6px">–</b><span id="kCn"></span></div>
+</div>
+<p id="msg"></p>
+<style>
+.save{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 4px;padding:12px 14px;background:var(--soft);border-radius:10px}
+.save b{font-size:14px;margin-right:4px}
+.save button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--acc);background:var(--bg);color:var(--acc);cursor:pointer}
+.save button.pri{background:var(--acc);color:#fff}
+.save button[hidden]{display:none}
+#svmsg{font-size:13px;color:var(--mute);flex-basis:100%}
+</style>
+<div class="save" id="savebar"><b>Save these results</b>
+<button class="pri" id="svRep" type="button" hidden>Report with graphs and studies (HTML)</button>
+<button id="svCsv" type="button" hidden>Heat-balance data (CSV)</button>
+<button id="svSt" type="button" hidden>Supporting studies (CSV)</button>
+<button id="svCopy" type="button">Copy summary</button>
+<span id="svmsg">The report holds your inputs, every estimate, the graphs and the published studies behind them with DOIs, so the result can be checked. Open it in a browser and print to PDF if needed.</span></div>
+
+<style>
+.more h2{font-size:24px;margin:22px 0 6px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.mc{border:1px solid var(--rule);border-radius:10px;padding:12px 14px}
+.mc span{display:block;font-size:13px;color:var(--mute)}
+.mc b{display:block;font-family:"Libre Caslon Text",serif;font-weight:400;font-size:26px;line-height:1.15;margin:4px 0}
+.mc.naa{opacity:.55}.mc.naa b{font-size:17px;font-family:Inter,sans-serif;text-decoration:line-through}
+.few{color:var(--warn)}
+</style>
+<div class="more"><h2>More predicted results</h2><p class="hint">Each is estimated the same way as peak temperature, from the nearest published values for this system, rate and design. Results that do not apply to the chosen system are shown as not applicable. Pressure drop, pumping power and heat transfer coefficient also use your coolant flow rate when you enter one in the design-range panel.</p><div class="mgrid" id="mgrid"></div></div>
+<style>
+.heat h2{font-size:24px;margin:26px 0 6px}
+.hin{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0}
+.hin label{font-size:13px;font-weight:500}
+.hin input{width:100%;font:16px Inter,sans-serif;padding:8px;border:1px solid var(--rule);border-radius:7px;background:var(--bg);color:var(--ink);min-height:44px}
+.hstat{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:12px 0}
+.hs{border-radius:10px;padding:12px 14px;border:1px solid var(--rule)}
+.hs span{display:block;font-size:13px;color:var(--mute)}.hs b{display:block;font-size:20px;font-weight:600;margin-top:2px}
+.z0{border-left:6px solid var(--acc)}.z1{border-left:6px solid var(--warn)}.z2{border-left:6px solid var(--bad)}
+.hc svg{width:100%;height:300px;display:block}
+.hc svg text{font:12px Inter,sans-serif;fill:var(--mute)}
+.hc h3{font-family:Inter,sans-serif;font-size:15px;font-weight:600;margin:16px 0 4px}
+</style>
+<div class="heat"><h2>Heat balance over a discharge</h2>
+<p class="hint">A lumped heat balance of one cell (with its PCM, if any). Heat generation is I²R with resistance rising near empty and in the cold. Terminal voltage is a typical open-circuit curve for the chosen chemistry minus the resistive drop; discharge stops at the chemistry's cut-off voltage. The cooling conductance is tuned so that the peak temperature at the chosen rate matches the literature estimate above, then reused for other rates and for a failure case: pump off, fan off, or for passive PCM a PCM that has already melted. Defaults are typical values for the chosen format and can be edited. This is a screening model, not a safety assessment.</p>
+<div class="hin">
+<label>Capacity (Ah)<input id="hQ" type="number" step="any"></label>
+<label>Internal resistance (mΩ)<input id="hR" type="number" step="any"></label>
+<label>Cell mass (g)<input id="hM" type="number" step="any"></label>
+<label>Coolant / ambient (°C)<input id="hTa" type="number" step="any" value="25"></label>
+<label>Rest after discharge (min)<input id="hRest" type="number" step="any" value="30"></label>
+<label id="hPCMl">PCM mass (g)<input id="hPm" type="number" step="any"></label>
+</div>
+<div class="hstat" id="hstat"></div>
+<div class="hc"><h3>Cell temperature against time</h3><div class="leg" id="hleg1"></div><svg id="hT" role="img" aria-label="Cell temperature against time"></svg></div>
+<div class="hc"><h3>Terminal voltage against time</h3><div class="leg" id="hleg2"></div><svg id="hV" role="img" aria-label="Terminal voltage against time"></svg></div>
+<div class="hc"><h3>Heat generated and heat removed by the cooling system</h3><div class="leg"><span><i style="background:var(--bad)"></i>Heat generation (W)</span><span><i style="background:var(--acc)"></i>Heat removed by coolant (W)</span><span><i style="background:var(--warn)"></i>Stored in cell and PCM (kJ, right axis)</span></div><svg id="hQd" role="img" aria-label="Heat generation and removal against time"></svg></div>
+<p class="hint" id="hsrc"></p>
+</div>
+<div class="heat age"><h2>Capacity fade over cycles</h2>
+<p class="hint" id="agehint">Capacity loss is predicted with the cycle-ageing law fitted by Wang et al. (2011) on LFP/graphite cells, with temperature taken from the heat-balance simulation above: Q<sub>loss</sub> = B(C)·exp[−(31,700 − 370.3·C)/(R·T)]·(Ah)<sup>0.55</sup>, with B = 31,630, 21,681, 12,934 and 15,512 at C/2, 2C, 6C and 10C. Ah throughput is taken per 2 Ah of the original cell, so the result is in equivalent cycles. Charging is assumed at C/2 as in that study.</p>
+<div class="hin"><label>Depth of discharge (%)<input id="aDOD" type="number" step="any" value="100"></label></div>
+<div class="hstat" id="astat"></div>
+<div class="hc"><h3>Remaining capacity against cycle number</h3><div class="leg" id="aleg"></div><svg id="aC" role="img" aria-label="Remaining capacity against cycle number"></svg></div>
+</div>
+
+<style>
+.dims h2{font-size:24px;margin:26px 0 6px}
+.drow{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 120px;gap:10px 14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule)}
+@media(max-width:640px){.drow{grid-template-columns:minmax(0,1fr) 110px}.drow .bar{grid-column:1/-1;order:3}}
+.drow b{font-weight:600;font-size:14px;display:block}.drow small{color:var(--mute);font-size:13px}
+.bar{position:relative;height:44px}
+.bar svg{height:44px}
+.drow input{width:100%;font:16px Inter,sans-serif;padding:8px;border:1px solid var(--rule);border-radius:7px;background:var(--bg);color:var(--ink);min-height:44px}
+.st{font-size:12px;font-weight:600}.in{color:var(--acc)}.outr{color:var(--bad)}
+.nachk{display:flex;gap:6px;align-items:center;font-size:13px;font-weight:400;color:var(--mute);margin-top:4px;min-height:28px}.nachk input{width:18px;height:18px;min-height:0}
+.dis{opacity:.45}.dis .bar{filter:grayscale(1)}
+.off{opacity:.8}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:13px;border:1px dashed var(--mute);color:var(--mute);border-radius:99px;padding:2px 10px;text-decoration:line-through}
+</style>
+<div class="dims"><h2 id="dh">Published design range</h2>
+<p class="hint">Each grey line is one study's tested range; teal lines are studies of the selected geometry. The shaded band covers 10–90 % of the studies. Enter your own value to see whether the literature covers it. Quantities that do not apply to the chosen system, such as coolant flow for passive PCM, are switched off automatically; tick Not applicable to switch off any other.</p>
+<div id="drows"></div></div>
+
+
+<style>
+.chart h2,.list h2,.grid h2{font-size:24px;margin:26px 0 6px}
+svg{width:100%;height:330px;display:block}
+svg text{font:13px Inter,sans-serif;fill:var(--mute)}
+.leg{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--mute)}
+.leg i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+</style>
+<div class="chart">
+<h2>Published peak temperatures for this cooling system</h2>
+<div class="leg"><span><i style="background:var(--rule)"></i>Other studies of this system</span><span><i style="background:var(--acc)"></i>Nearest matches used</span><span><i style="background:var(--bad)"></i>Estimate and range</span></div>
+<svg id="sv" role="img" aria-label="Peak temperature against discharge rate"></svg>
+</div>
+
+<style>
+.cards{display:grid;gap:12px}
+.card{border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+.card h3{font-size:18px;line-height:1.3}
+.meta{font-size:13px;color:var(--mute);margin:4px 0 8px}
+.badge{font-size:12px;font-weight:600;border-radius:99px;padding:2px 9px;margin-right:6px;border:1px solid currentColor}
+.b-exp{color:var(--acc)}.b-val{color:var(--warn)}.b-sim{color:var(--bad)}
+.nums{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
+.nums strong{font-weight:600}
+.sc{font-size:14px;margin:8px 0 0;color:var(--mute)}
+</style>
+<div class="list"><h2>Closest published studies</h2><p class="hint">Ranked by how closely each study matches the selected system, geometry, cell, chemistry and rate. Values are as printed in each paper.</p><div class="cards" id="cards"></div></div>
+
+<style>
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--rule);padding:8px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+td.z{color:var(--bad);font-weight:600}td.l{color:var(--warn);font-weight:600}
+</style>
+<div class="grid"><h2>Where the evidence is thin</h2><p class="hint">Number of studies in the database with peak temperatures at a stated discharge rate, by cooling system and cell format. Cells below five need more papers.</p><div class="scroll"><table id="cov"></table></div><p class="hint" style="margin-top:14px">The same studies by battery scale.</p><div class="scroll"><table id="cov2"></table></div></div>
+</section>
+</main></div>
+
+<style>
+footer{border-top:1px solid var(--rule);padding:20px 0 40px;font-size:14px;color:var(--mute)}
+footer p{max-width:80ch}
+</style>
+<footer><div class="wrap">
+<p><strong>How the estimate is made.</strong> Every peak temperature reported with a discharge rate in the coded database is a data point. Points of the selected cooling system are ranked by distance: one doubling of C-rate counts as one unit, and a different geometry, cell format, chemistry or battery scale (single cell, module of 2–20 cells, pack of more than 20) adds a penalty. The twelve nearest points (at most three per study) give a weighted median and a 10–90 % range; experimental points carry more weight. Coverage is good when at least five studies, two of them experimental, lie within one doubling of the selected rate.</p>
+<p><strong>Design ranges.</strong> Dimensions and operating conditions were extracted from 194 cooling papers (954 numeric values from 163 studies) and converted to common units (mm, L/min, m/s, °C). Mass flow rates were converted assuming water. A few outliers remain from unit ambiguities in the papers, so the typical 10–90 % band is the safer guide.</p>
+<p><strong>Status.</strong> Prototype built from the review database (9,808 values from 252 studies; this view uses the cooling studies that report peak temperature with a C-rate). It is not a design tool: estimates inherit the scatter of the published tests, and no deep-learning contour model is included yet.</p>
+<p id="cnt"></p>
+</div><p>Source code, data and licence: <a href="https://github.com/nishanttiwari4/btms-evidence-portal">github.com/nishanttiwari4/btms-evidence-portal</a>. Code under the MIT licence; data under CC BY 4.0. When you use a result, please cite the review and the original studies listed with each estimate.</p>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D=[],RG={r:{}},UV={},LASTT=null;
+const CTS=['Liquid cold plate','Hybrid PCM','PCM','Air','Immersion'];
+const FMS=['Cylindrical','Pouch','Prismatic'];
+const SLS=['Single cell','Module (2–20 cells)','Pack (more than 20 cells)'];
+function opts(el,list,any){const cur=el.value;el.innerHTML=(any?['Any']:[]).concat(list).map(v=>`<option>${esc(v)}</option>`).join('');if([...el.options].some(o=>o.value===cur))el.value=cur}
+function wmed(v,w,q){const a=v.map((x,i)=>[x,w[i]]).sort((p,r)=>p[0]-r[0]);const t=w.reduce((s,x)=>s+x,0);let c=0;for(const [x,ww] of a){c+=ww;if(c>=q*t)return x}return a.length?a[a.length-1][0]:NaN}
+function setGeo(){const ct=$('ct').value;opts($('ge'),[...new Set(D.filter(s=>s.ct===ct).map(s=>s.ge))].sort(),true)}
+function rate(){return Math.max(0.2,Math.min(15,+$('crn').value||1))}
+const OUT=[['Tavg','Average cell temperature','°C',1],['pump_power','Pumping power','W',2],['h','Heat transfer coefficient','W/m²·K',0],['melt_frac','PCM liquid fraction','%',0],['melt_time','PCM full-melt time','min',1]];
+function outNA(q,ct,ge){
+  const passive=ct==='PCM';
+  if(['dP','pump_power'].includes(q)&&passive)return 'no coolant circulates';
+  if(['melt_frac','melt_time'].includes(q)&&!['PCM','Hybrid PCM'].includes(ct))return 'no PCM in this system';
+  if(q==='h'&&passive)return 'no forced convection';
+  return '';
+}
+function pred(q,ct,ge,fm,ch,sl,ev,C){
+  const F=parseFloat(UV.flow_rate),useF=!isNaN(F)&&F>0&&['dP','pump_power','h'].includes(q);
+  const P=[];
+  for(const s of D){if(s.ct!==ct||(ev!=='all'&&s.ev!=='Experiment')||!s.ox||!s.ox[q])continue;
+    let pen=(ge!=='Any'&&s.ge!==ge?0.6:0)+(fm!=='Any'&&s.fm!==fm?0.8:0)+(ch!=='Any'&&s.ch!==ch?0.4:0)+(sl!=='Any'&&s.sl!==sl?0.7:0);
+    if(useF){const f=s.dm&&s.dm.flow_rate;pen+=f?Math.min(3,Math.abs(Math.log(Math.sqrt(Math.max(f[0],1e-6)*Math.max(f[1],1e-6))/F))/Math.LN2):1.5}
+    for(const [c,v] of s.ox[q]){if(q==='h'&&ct!=='Air'&&v<50)continue;const d=(c?Math.abs(Math.log(c/C))/Math.LN2:1.5)+pen;P.push({s,v,d,w:(s.ev==='Experiment'?1.5:1)/Math.pow(0.15+d,2)})}}
+  P.sort((a,b)=>a.d-b.d);const u=[],per={};for(const x of P){if((per[x.s.id]||0)>=3)continue;per[x.s.id]=(per[x.s.id]||0)+1;u.push(x);if(u.length>=10)break}
+  if(!u.length)return null;
+  const v=u.map(x=>x.v),w=u.map(x=>x.w);
+  return {m:wmed(v,w,.5),lo:wmed(v,w,.1),hi:wmed(v,w,.9),n:new Set(u.map(x=>x.s.id)).size,near:new Set(u.filter(x=>x.d<=1).map(x=>x.s.id)).size};
+}
+const fv=(v,dec)=>Math.abs(v)>=1000?Math.round(v).toLocaleString():(v!==0&&Math.abs(v)<1)?(+v.toPrecision(2)).toString():v.toFixed(dec);
+function more(ct,ge,fm,ch,sl,ev,C){
+  $('mgrid').innerHTML=OUT.map(([q,lab,u,dec])=>{const nr=outNA(q,ct,ge);
+    if(nr)return `<div class="mc naa"><span>${esc(lab)}</span><b>Not applicable</b><span>${esc(nr)}</span></div>`;
+    const r=pred(q,ct,ge,fm,ch,sl,ev,C);
+    if(!r)return `<div class="mc"><span>${esc(lab)}</span><b>–</b><span>no published values for this system yet</span></div>`;
+    return `<div class="mc"><span>${esc(lab)}</span><b>${fv(r.m,dec)} ${esc(u)}</b><span>range ${fv(r.lo,dec)}–${fv(r.hi,dec)} · ${r.n} ${r.n===1?'study':'studies'}${r.near<2?' · <em class="few">few close matches</em>':''}</span></div>`}).join('');
+}
+const FMT={'18650':[3,45,25,0.0042],'21700':[5,70,18,0.0053],'26650':[2.5,76,10,0.0066],'32140':[15,280,3,0.016],'4680':[23,355,2,0.022],Cylindrical:[5,70,18,0.0053],Pouch:[20,430,3,0.06],Prismatic:[50,900,1,0.05],Any:[20,430,3,0.06],'Not stated':[20,430,3,0.06]};
+const VN={LFP:3.2,NMC:3.65,NCA:3.6,LTO:2.3,LCO:3.7,Any:3.5};
+const T1C={LFP:[80,'Abada et al. 2018: self-heating onset 79.7 °C for a fresh LFP cell'],NMC:[72,'Ren et al. 2021: onset 67.8–72.4 °C for a 24 Ah NCM cell at 100 % SOC; Huang et al. 2019: 90.6 °C'],NCA:[72,'taken as for NMC (Ren et al. 2021)'],LCO:[70,'taken as for NMC-class cathodes'],LTO:[100,'Huang et al. 2016: LTO decomposition onset 103 °C'],Any:[72,'Ren et al. 2021, NCM at 100 % SOC (lowest measured onset)']};
+let HK='';
+function hdef(fm,ch,ct){const key=fm+'|'+ch+'|'+ct;if(HK===key)return;HK=key;const d=FMT[fm]||FMT.Any;$('hQ').value=d[0];$('hM').value=d[1];$('hR').value=d[2];$('hPm').value=['PCM','Hybrid PCM'].includes(ct)?Math.round(d[1]*0.6):0}
+const OCV={NMC:[3.0,3.35,3.45,3.55,3.62,3.68,3.75,3.85,3.94,4.02,4.1,4.19],NCA:[2.9,3.3,3.42,3.52,3.6,3.66,3.73,3.82,3.92,4.0,4.08,4.18],LFP:[2.5,3.05,3.18,3.22,3.25,3.27,3.28,3.29,3.3,3.32,3.34,3.45],LTO:[1.6,2.1,2.2,2.25,2.28,2.3,2.32,2.35,2.38,2.42,2.48,2.7],LCO:[3.0,3.5,3.6,3.68,3.73,3.78,3.85,3.92,4.0,4.07,4.13,4.2]};
+const OX=[0,.05,.1,.2,.3,.4,.5,.6,.7,.8,.9,1],VCUT={NMC:2.75,NCA:2.75,LFP:2.5,LTO:1.5,LCO:3.0},VMAX={NMC:4.2,NCA:4.2,LFP:3.65,LTO:2.8,LCO:4.2};
+function ocv(ch,x){const v=OCV[ch]||OCV.NMC;x=Math.max(0,Math.min(1,x));let i=1;while(i<OX.length-1&&OX[i]<x)i++;return v[i-1]+(v[i]-v[i-1])*(x-OX[i-1])/(OX[i]-OX[i-1])}
+function sim(o,UA,C,rest){
+  const cp=1000,m=o.m/1000,I=C*o.Q,tD=3600/C,tEnd=tD+rest*60,dt=Math.max(0.5,Math.min(5,tEnd/3000)),Lh=200e3,Tm=40,band=4,mp=o.pm/1000,cpp=2000,ch=OCV[o.ch]?o.ch:'NMC',vc=VCUT[ch];
+  let T=o.Ta,t=0,run=null,cum=0,cut=null,Ah=0,Wh=0;const out=[];let mf=0;
+  while(t<=tEnd){const soc=Math.max(0,1-Ah/o.Q);let on=t<tD&&cut===null;
+    const R=o.R/1000*(1+1.5*Math.max(0,0.15-soc)/0.15+0.4*Math.max(0,(25-T)/25));
+    let V=ocv(ch,soc)-(on?I*R:0);
+    if(on&&V<=vc){cut=t;on=false;V=ocv(ch,soc)}
+    let q=on?I*I*R:0;
+    if(on){Ah+=I*dt/3600;Wh+=V*I*dt/3600}
+    const sh=T>o.T1-15?m*cp*(0.02/60)*Math.exp(1.35e5/8.314*(1/(o.T1+273.15)-1/(T+273.15))):0;q+=sh;
+    const qo=UA*(T-o.Ta);
+    let Ceff=m*cp+mp*cpp;if(mp>0&&T>Tm-band/2&&T<Tm+band/2&&mf<1)Ceff+=mp*Lh/band;
+    const dT=(q-qo)*dt/Ceff;if(mp>0&&T>Tm-band/2&&T<Tm+band/2)mf=Math.min(1,mf+Math.max(0,dT)/band);
+    T+=dT;cum+=(q-qo)*dt;
+    if(run===null&&T>=o.T1)run=t;
+    if(out.length===0||t-out[out.length-1][0]>=tEnd/400)out.push([t,T,q,qo,cum/1000,mf,V,on?1:0]);
+    if(T>220)break;t+=dt}
+  out.cut=cut;out.Ah=Ah;out.Wh=Wh;out.vc=vc;out.tEnd=cut??Math.min(tD,t);return out}
+function tmaxOf(r){return Math.max(...r.map(x=>x[1]))}
+function heat(ct,ge,fm,ch,C,Tp){
+  hdef(fm==='Cylindrical'?'21700':fm,ch,ct);
+  const isP=['PCM','Hybrid PCM'].includes(ct);$('hPCMl').style.display=isP?'':'none';
+  const o={ch,Q:+$('hQ').value||5,R:+$('hR').value||10,m:+$('hM').value||70,Ta:+$('hTa').value||25,pm:isP?(+$('hPm').value||0):0,T1:(T1C[ch]||T1C.Any)[0]};
+  const rest=Math.max(0,+$('hRest').value||0);
+  const target=o.Ta+Math.max(0.5,(Tp??o.Ta+10)-25);
+  let lo=-4,hi=2.5;for(let i=0;i<34;i++){const mid=(lo+hi)/2,tm=tmaxOf(sim(o,10**mid,C,0));if(tm>target)lo=mid;else hi=mid}
+  const area=(FMT[fm==='Cylindrical'?'21700':fm]||FMT.Any)[3],nat=5*area*(['PCM','Hybrid PCM'].includes(ct)?1.5:1),pas=ct==='PCM';
+  const UA=Math.max(10**((lo+hi)/2),nat),rs=sim(o,UA,C,rest);
+  const UAf=pas?UA:nat,rf=sim(pas?{...o,pm:0}:o,UAf,C,rest);
+  const tmC=tmaxOf(sim(o,UA,C,0)),miss=Tp!=null&&Math.abs(tmC-target)>1;
+  const fl=pas?'PCM already melted':ct==='Air'?'Fan off':'Coolant pump off';
+  const tm=tmaxOf(rs),tf=tmaxOf(rf),tD=3600/C;
+  const above=rs.filter(x=>x[1]>45).length*(rs.length>1?rs[1][0]-rs[0][0]:0);
+  const tE=rs.tEnd,endD=rs.findIndex(x=>x[0]>=tE);let back=null;if(endD>=0){const j=rs.slice(endD).find(x=>x[1]-o.Ta<1);back=j?(j[0]-tE)/60:null}
+  const ron=rf.find(x=>x[1]>=o.T1);
+  const zone=v=>v<45?['Safe','z0']:v<60?['Caution','z1']:v<o.T1?['Danger','z2']:['Runaway onset reached','z2'];
+  const [zn,zc]=zone(tm),[fzn,fzc]=zone(tf);
+  const qg=rs.filter(x=>x[7]).reduce((a,x,i,arr)=>a+x[2]*(i?x[0]-arr[i-1][0]:0),0);
+  $('hstat').innerHTML=[
+    [`Peak with cooling: ${tm.toFixed(1)} °C`,`${zn}${above>0?' · '+Math.round(above/60)+' min above 45 °C':''}`,zc],
+    [`Delivered: ${rs.Ah.toFixed(1)} Ah (${Math.round(rs.Ah/o.Q*100)} %), ${rs.Wh.toFixed(0)} Wh`,rs.cut!=null?`cut-off ${rs.vc} V reached after ${(rs.cut/60).toFixed(0)} min; mean ${(rs.Wh/Math.max(rs.Ah,1e-9)).toFixed(2)} V`:`full discharge in ${(tD/60).toFixed(0)} min; mean ${(rs.Wh/Math.max(rs.Ah,1e-9)).toFixed(2)} V`,rs.Ah/o.Q>0.9?'z0':'z1'],
+    [`Heat generated: ${(qg/1000).toFixed(1)} kJ`,`over ${(rs.tEnd/60).toFixed(0)} min at ${C}C, ${(C*o.Q).toFixed(1)} A, peak ${Math.max(...rs.map(x=>x[2])).toFixed(1)} W`,'z0'],
+    [`Heat cleared ${back!=null?'in '+back.toFixed(0)+' min':'not within rest'}`,`time after discharge to return within 1 K of ${o.Ta} °C`,back!=null&&back<=rest?'z0':'z1'],
+    [`${fl}: ${tf>=o.T1?'runaway onset':tf.toFixed(1)+' °C'}`,ron?`onset (${o.T1} °C) reached after ${(ron[0]/60).toFixed(0)} min`:pas?`${fzn} without the latent-heat buffer`:`${fzn} with the remaining natural convection`,fzc],
+    [`Cooling conductance: ${UA>=1?UA.toFixed(2):UA.toPrecision(2)} W/K`,miss?`could not match the ${Tp.toFixed(1)} °C estimate with these cell inputs; ${o.pm>0?'with natural convection alone the PCM holds the peak lower':'even natural convection keeps the peak lower; check capacity, resistance and mass'}`:`tuned to the ${Tp!=null?Tp.toFixed(1)+' °C literature estimate':'default'}${pas?'':'; '+fl.toLowerCase()+' = '+UAf.toPrecision(2)+' W/K'}`,'z0']
+  ].map(([b,s,c])=>`<div class="hs ${c}"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  $('hsrc').textContent=`Runaway onset ${o.T1} °C — ${(T1C[ch]||T1C.Any)[1]}. Zones: safe below 45 °C, caution 45–60 °C, danger 60 °C to onset. Self-heating above onset follows an Arrhenius rate of 0.02 °C/min at onset (the calorimetry definition), activation energy 135 kJ/mol.`;
+  const rates=[1,2,3,5].filter(r=>Math.abs(r-C)>0.2).map(r=>[r,sim(o,UA,r,rest)]);
+  $('hleg1').innerHTML=`<span><i style="background:var(--acc)"></i>${C}C with cooling</span><span><i style="background:var(--mute)"></i>Other rates (${rates.map(r=>r[0]+'C').join(', ')})</span><span><i style="background:var(--bad)"></i>${C}C, ${ct==='PCM'?'PCM already melted':ct==='Air'?'fan off':'pump off'}</span>`;
+  HS={rs,rf};plotT(rs,rf,rates,o);plotV(rs,rf,rates,o,C);plotQ(rs);ageing(ch,C,rs,rf,o.Ta);
+}
+function axes(W,H,L,R,T,B,xmax,ymin,ymax,xl,yl){
+  const X=t=>L+t/xmax*(W-L-R),Y=v=>T+(1-(v-ymin)/(ymax-ymin))*(H-T-B);
+  let g=`<rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="none" stroke="var(--rule)"/>`;
+  const sx=xmax/60>90?30:xmax/60>40?15:xmax/60>15?5:2;for(let m=0;m<=xmax/60;m+=sx)g+=`<text x="${X(m*60)}" y="${H-B+16}" text-anchor="middle">${m}</text>`;
+  const sy=(ymax-ymin)>120?40:(ymax-ymin)>60?20:10;for(let v=Math.ceil(ymin/sy)*sy;v<=ymax;v+=sy)g+=`<text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+  g+=`<text x="${(W+L)/2}" y="${H-3}" text-anchor="middle">${xl}</text><text transform="translate(12,${(H-B)/2}) rotate(-90)" text-anchor="middle">${yl}</text>`;
+  return {g,X,Y}}
+const path=(r,X,Y,i)=>r.map((x,k)=>(k?'L':'M')+X(x[0]).toFixed(1)+','+Y(x[i]).toFixed(1)).join('');
+function plotT(rs,rf,rates,o){
+  const sv=$('hT'),W=sv.clientWidth||640,H=300,xmax=Math.max(...[rs,rf,...rates.map(r=>r[1])].map(r=>r[r.length-1][0]));
+  const ymax=Math.min(220,Math.max(o.T1+15,...rs.map(x=>x[1]),...rf.map(x=>x[1]))+5),ymin=Math.min(o.Ta-5,15);
+  let {g,X,Y}=axes(W,H,46,10,10,36,xmax,ymin,ymax,'Time (min)','Cell temperature (°C)');
+  const band=(a,b,c,l)=>`<rect x="46" y="${Y(Math.min(b,ymax))}" width="${W-56}" height="${Math.max(0,Y(Math.max(a,ymin))-Y(Math.min(b,ymax)))}" fill="${c}" opacity=".13"/><text x="${W-14}" y="${Y(Math.min(b,ymax))+13}" text-anchor="end">${l}</text>`;
+  g=band(ymin,45,'var(--acc)','Safe')+band(45,60,'var(--warn)','Caution')+band(60,o.T1,'var(--bad)','Danger')+band(o.T1,ymax,'var(--bad)','Runaway')+g;
+  g+=`<line x1="46" x2="${W-10}" y1="${Y(o.T1)}" y2="${Y(o.T1)}" stroke="var(--bad)" stroke-dasharray="5 4"/>`;
+  g+=rates.map(([r,x])=>`<path d="${path(x,X,Y,1)}" fill="none" stroke="var(--mute)" stroke-width="1.3" opacity=".7"/><text x="${X(x[x.length-1][0])-4}" y="${Y(x[x.length-1][1])-5}" text-anchor="end">${r}C</text>`).join('');
+  g+=`<path d="${path(rf,X,Y,1)}" fill="none" stroke="var(--bad)" stroke-width="2" stroke-dasharray="6 3"/><path d="${path(rs,X,Y,1)}" fill="none" stroke="var(--acc)" stroke-width="2.6"/>`;
+  sv.setAttribute('viewBox',`0 0 ${W} ${H}`);sv.innerHTML=g}
+function plotV(rs,rf,rates,o,C){
+  const sv=$('hV'),W=sv.clientWidth||640,H=260,all=[rs,rf,...rates.map(r=>r[1])],xmax=Math.max(...all.map(r=>r[r.length-1][0]));
+  const vs=all.flatMap(r=>r.map(x=>x[6])),ymin=Math.floor((Math.min(...vs,rs.vc)-0.1)*10)/10,ymax=Math.ceil((Math.max(...vs)+0.05)*10)/10;
+  const X=t=>46+t/xmax*(W-56),Y=v=>10+(1-(v-ymin)/(ymax-ymin))*(H-46);
+  let g=`<rect x="46" y="10" width="${W-56}" height="${H-46}" fill="none" stroke="var(--rule)"/>`;
+  const sx=xmax/60>90?30:xmax/60>40?15:xmax/60>15?5:2;for(let m=0;m<=xmax/60;m+=sx)g+=`<text x="${X(m*60)}" y="${H-20}" text-anchor="middle">${m}</text>`;
+  const sy=(ymax-ymin)>1.2?0.5:(ymax-ymin)>0.6?0.2:0.1;for(let v=Math.ceil(ymin/sy)*sy;v<=ymax+1e-9;v+=sy)g+=`<text x="40" y="${Y(v)+4}" text-anchor="end">${v.toFixed(1)}</text>`;
+  g+=`<text x="${(W+46)/2}" y="${H-3}" text-anchor="middle">Time (min)</text><text transform="translate(12,${(H-36)/2}) rotate(-90)" text-anchor="middle">Voltage (V)</text>`;
+  g+=`<line x1="46" x2="${W-10}" y1="${Y(rs.vc)}" y2="${Y(rs.vc)}" stroke="var(--bad)" stroke-dasharray="5 4"/><text x="${W-14}" y="${Y(rs.vc)-5}" text-anchor="end">cut-off ${rs.vc} V</text>`;
+  const pv=r=>r.map((x,k)=>(k?'L':'M')+X(x[0]).toFixed(1)+','+Y(x[6]).toFixed(1)).join('');
+  g+=rates.map(([r,x])=>`<path d="${pv(x)}" fill="none" stroke="var(--mute)" stroke-width="1.3" opacity=".7"/><text x="${X(x.tEnd)+4}" y="${Y(x[Math.max(0,x.findIndex(y=>y[0]>=x.tEnd)-1)][6])}" >${r}C</text>`).join('');
+  g+=`<path d="${pv(rf)}" fill="none" stroke="var(--bad)" stroke-width="2" stroke-dasharray="6 3"/><path d="${pv(rs)}" fill="none" stroke="var(--acc)" stroke-width="2.6"/>`;
+  sv.setAttribute('viewBox',`0 0 ${W} ${H}`);sv.innerHTML=g;
+  $('hleg2').innerHTML=`<span><i style="background:var(--acc)"></i>${C}C with cooling</span><span><i style="background:var(--mute)"></i>Other rates</span><span><i style="background:var(--bad)"></i>${C}C, failure case (hotter cell, lower resistance)</span>`;
+}
+function plotQ(rs){
+  const sv=$('hQd'),W=sv.clientWidth||640,H=300,xmax=rs[rs.length-1][0],qm=Math.max(...rs.map(x=>Math.max(x[2],x[3])))*1.1||1,em=Math.max(...rs.map(x=>x[4]),0.01)*1.1;
+  let {g,X,Y}=axes(W,H,46,46,10,36,xmax,0,qm,'Time (min)','Heat rate (W)');
+  const Y2=v=>10+(1-v/em)*(H-46);
+  g+=`<path d="${path(rs,X,Y,2)}" fill="none" stroke="var(--bad)" stroke-width="2.4"/><path d="${path(rs,X,Y,3)}" fill="none" stroke="var(--acc)" stroke-width="2.4"/>`;
+  g+=`<path d="${rs.map((x,k)=>(k?'L':'M')+X(x[0]).toFixed(1)+','+Y2(Math.max(0,x[4])).toFixed(1)).join('')}" fill="none" stroke="var(--warn)" stroke-width="2" stroke-dasharray="5 3"/>`;
+  g+=`<text x="${W-40}" y="${16}" text-anchor="start">${em.toFixed(em<1?2:1)}</text><text x="${W-40}" y="${H-38}" text-anchor="start">0 kJ</text>`;
+  sv.setAttribute('viewBox',`0 0 ${W} ${H}`);sv.innerHTML=g}
+
+const WB=[[0.5,31630],[2,21681],[6,12934],[10,15512]];
+function Bc(C){if(C<=WB[0][0])return WB[0][1];for(let i=1;i<WB.length;i++)if(C<=WB[i][0]){const [a,ba]=WB[i-1],[b,bb]=WB[i],f=(Math.log(C)-Math.log(a))/(Math.log(b)-Math.log(a));return Math.exp(Math.log(ba)+f*(Math.log(bb)-Math.log(ba)))}return WB[WB.length-1][1]}
+function teff(r,C){const Ea=31700-370.3*C,tD=3600/C,x=r.filter(v=>v[0]<=tD&&v[6]!=null);if(!x.length)return null;const m=x.reduce((a,v)=>a+Math.exp(-Ea/(8.314*(v[1]+273.15))),0)/x.length;return -Ea/(8.314*Math.log(m))-273.15}
+function qloss(N,C,T,dod){const Ea=31700-370.3*C;return Bc(C)*Math.exp(-Ea/(8.314*(T+273.15)))*Math.pow(N*dod*2,0.55)}
+function eol(C,T,dod){const Ea=31700-370.3*C,k=Bc(C)*Math.exp(-Ea/(8.314*(T+273.15)));return Math.pow(20/k,1/0.55)/(2*dod)}
+function ageing(ch,C,rs,rf,Ta){
+  const dod=Math.max(0.05,Math.min(1,(+$('aDOD').value||100)/100));
+  if(ch!=='LFP'){$('agehint').textContent='The only temperature-resolved cycle-ageing law in the review database was fitted on LFP/graphite cells (Wang et al. 2011). For other chemistries the published cycle life spans a wide range and depends on temperature in opposite directions, so no prediction is drawn. Choose LFP to see the prediction.';
+    $('astat').innerHTML=[['NMC: 200–2,500 cycles','Preger et al. 2020, 15–35 °C; fade fell with temperature'],['NMC811/Si-graphite: 92–899 cycles','Mathieu et al. 2021, fast charge; 92 at 5 °C, 899 at 45 °C'],['NCA: 250–1,500 cycles','Preger et al. 2020; Mathieu et al. 2021: 426–838, best at 5 °C'],['LFP: 2,500–9,000 cycles','Preger et al. 2020; Mathieu et al. 2021: 1,746–2,638, best at 25 °C']].map(([b,s])=>`<div class="hs z1"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+    $('aC').innerHTML='';$('aleg').innerHTML='';AG=null;return}
+  $('agehint').innerHTML='Capacity loss is predicted with the cycle-ageing law fitted by Wang et al. (2011) on LFP/graphite cells, with temperature taken from the heat-balance simulation above: Q<sub>loss</sub> = B(C)·exp[−(31,700 − 370.3·C)/(R·T)]·(Ah)<sup>0.55</sup>, with B = 31,630, 21,681, 12,934 and 15,512 at C/2, 2C, 6C and 10C. Ah throughput is taken per 2 Ah of the original cell, so the result is in equivalent cycles. Charging is assumed at C/2 as in that study, and the law was fitted between 15 and 60 °C.';
+  const Tc=teff(rs,C),Tf=teff(rf,C),cases=[['At coolant temperature',Ta,'var(--mute)','4 3'],['With this cooling',Tc,'var(--acc)',''],['Failure case',Tf,'var(--bad)','6 3']].filter(c=>c[1]!=null);
+  const e=cases.map(c=>eol(C,c[1],dod)),Nmax=Math.min(30000,Math.max(...e)*1.15);
+  AG={dod,cases:cases.map((c,i)=>[c[0],c[1],e[i]])};
+  $('astat').innerHTML=cases.map((c,i)=>`<div class="hs ${i===0?'z0':c[1]>45?'z2':c[1]>35?'z1':'z0'}"><b>${esc(c[0])}: ${Math.round(e[i]).toLocaleString()} cycles</b><span>to 80 % capacity · effective cell temperature ${c[1].toFixed(1)} °C${i>0?' · '+(e[0]/e[i]).toFixed(2)+'× faster fade than at coolant temperature':''}</span></div>`).join('')+(Tc!=null&&(Tc<15||Tc>60)?`<div class="hs z1"><b>Outside fitted range</b><span>the law was fitted at 15–60 °C</span></div>`:'');
+  const sv=$('aC'),W=sv.clientWidth||640,H=280,L=46,R=12,T=10,B=36,X=n=>L+n/Nmax*(W-L-R),Y=v=>T+(1-(v-60)/40)*(H-T-B);
+  let g=`<rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="none" stroke="var(--rule)"/><line x1="${L}" x2="${W-R}" y1="${Y(80)}" y2="${Y(80)}" stroke="var(--bad)" stroke-dasharray="5 4"/><text x="${W-R-4}" y="${Y(80)-5}" text-anchor="end">80 % end of life</text>`;
+  const st=Nmax>8000?2000:Nmax>3000?1000:Nmax>1200?250:100;for(let n=0;n<=Nmax;n+=st)g+=`<text x="${X(n)}" y="${H-B+16}" text-anchor="middle">${n.toLocaleString()}</text>`;
+  for(let v=60;v<=100;v+=10)g+=`<text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+  g+=`<text x="${(W+L)/2}" y="${H-3}" text-anchor="middle">Equivalent full cycles at ${Math.round(dod*100)} % depth of discharge</text><text transform="translate(12,${(H-B)/2}) rotate(-90)" text-anchor="middle">Remaining capacity (%)</text>`;
+  for(const c of cases){let d='';for(let k=0;k<=120;k++){const n=Nmax*k/120,q=Math.max(60,100-qloss(n,C,c[1],dod));d+=(k?'L':'M')+X(n).toFixed(1)+','+Y(q).toFixed(1)}g+=`<path d="${d}" fill="none" stroke="${c[2]}" stroke-width="2.4" ${c[3]?`stroke-dasharray="${c[3]}"`:''}/>`}
+  $('aleg').innerHTML=cases.map(c=>`<span><i style="background:${c[2]}"></i>${esc(c[0])} (${c[1].toFixed(1)} °C)</span>`).join('');
+  sv.setAttribute('viewBox',`0 0 ${W} ${H}`);sv.innerHTML=g;
+}
+
+function run(){
+  const ct=$('ct').value,ge=$('ge').value,fm=$('fm').value,ch=$('ch').value,sl=$('sl').value,ev=$('ev').value,C=rate();
+  let S=D.filter(s=>s.ct===ct&&(ev==='all'||s.ev==='Experiment'));
+  const P=[];
+  for(const s of S){const pen=(ge!=='Any'&&s.ge!==ge?0.6:0)+(fm!=='Any'&&s.fm!==fm?0.8:0)+(ch!=='Any'&&s.ch!==ch?0.4:0)+(sl!=='Any'&&s.sl!==sl?0.7:0);
+    for(const p of s.pts){const d=Math.abs(Math.log(p[0]/C))/Math.LN2+pen;P.push({s,p,d,w:(s.ev==='Experiment'?1.5:1)/Math.pow(0.15+d,2)})}}
+  dims(ct,ge);more(ct,ge,fm,ch,sl,ev,C);
+  P.sort((a,b)=>a.d-b.d);
+  const used=[],per={};for(const q of P){if((per[q.s.id]||0)>=3)continue;per[q.s.id]=(per[q.s.id]||0)+1;used.push(q);if(used.length>=12)break}
+  const near=[...new Set(used.filter(q=>Math.abs(Math.log(q.p[0]/C))/Math.LN2<=1).map(q=>q.s))];
+  const nExp=near.filter(s=>s.ev==='Experiment').length;
+  let cov,cls;if(near.length>=5&&nExp>=2){cov='Good';cls='good'}else if(near.length>=2){cov='Limited';cls='lim'}else{cov='Outside';cls='out'}
+  if(!used.length){['kT','kD','kP'].forEach(k=>$(k).textContent='–');$('kTr').textContent='';$('kC').innerHTML='<span class="cov out">No data</span>';$('msg').textContent='No study in the database reports this cooling system with the selected evidence filter.';draw([],[],C,null);$('cards').innerHTML='';return}
+  const v=used.map(q=>q.p[1]),w=used.map(q=>q.w);
+  const m=wmed(v,w,.5),lo=wmed(v,w,.1),hi=wmed(v,w,.9);
+  $('kT').textContent=m.toFixed(1)+' °C';LASTT=m;$('kTr').textContent=`range ${lo.toFixed(1)}–${hi.toFixed(1)} °C`;
+  const st=[...new Set(used.map(q=>q.s))];
+  const rD=pred('dTmax',ct,ge,fm,ch,sl,ev,C),rP=outNA('dP',ct,ge)?null:pred('dP',ct,ge,fm,ch,sl,ev,C);
+  $('kD').textContent=rD?rD.m.toFixed(1)+' K':'not reported';$('kDn').textContent=rD?`range ${rD.lo.toFixed(1)}–${rD.hi.toFixed(1)} K · ${rD.n} studies`:'';
+  const pf=v=>v>=1000?(v/1000).toFixed(1)+' kPa':Math.round(v)+' Pa';
+  $('kP').textContent=outNA('dP',ct,ge)?'Not applicable':rP?pf(rP.m):'not reported';$('kPn').textContent=outNA('dP',ct,ge)?'no coolant circulates':rP?`range ${pf(rP.lo)}–${pf(rP.hi)} · ${rP.n} studies`:'';
+  $('kC').innerHTML=`<span class="cov ${cls}">${cov}</span>`;$('kCn').textContent=`${near.length} studies within one doubling of ${C.toFixed(1)}C, ${nExp} experimental`;
+  $('msg').textContent=cov==='Outside'?'Few published studies sit near this choice. Treat the estimate as an extrapolation and check the studies below.':cov==='Limited'?'Only a few studies sit near this choice, so the range is wide and the estimate is uncertain.':'Several studies, including experiments, sit near this choice.';
+  draw(D.filter(s=>s.ct===ct).flatMap(s=>s.pts),used.map(q=>q.p),C,[m,lo,hi]);
+  heat(ct,ge,fm,ch,C,m);
+  const best={};for(const q of P){if(!best[q.s.id]||q.d<best[q.s.id].d)best[q.s.id]=q}
+  const top=Object.values(best).sort((a,b)=>a.d-b.d).slice(0,6);TOP=top;
+  $('cards').innerHTML=top.map(q=>{const s=q.s,b=s.ev==='Experiment'?'b-exp':s.ev.includes('validated')?'b-val':'b-sim';
+    const doi=s.doi?`<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">doi:${esc(s.doi)}</a>`:'';
+    return `<article class="card"><h3>${esc(s.a)} ${esc(s.y)}${s.j?', '+esc(s.j):''}</h3>
+    <div class="meta"><span class="badge ${b}">${esc(s.ev)}</span>${esc(s.ge)} · ${esc(s.fm)}${s.sz?' '+esc(s.sz):''} · ${esc(s.ch)} · ${esc(s.sl)}${s.nc?' ('+esc(s.nc)+' cells)':''} ${s.ok?'':'· extraction unverified'}</div>
+    <div class="nums"><span>Nearest point: <strong>${q.p[1].toFixed(1)} °C at ${q.p[0]}C</strong></span>${s.dT!=null?`<span>ΔT<sub>max</sub> <strong>${s.dT} K</strong></span>`:''}${s.dp!=null?`<span>Δp <strong>${s.dp>=1000?(s.dp/1000).toFixed(1)+' kPa':Math.round(s.dp)+' Pa'}</strong></span>`:''}<span>${s.pts.length} peak-temperature values</span></div>
+    ${dimText(s)?`<p class="sc"><strong>Tested dimensions:</strong> ${esc(dimText(s))}</p>`:''}<p class="sc">${esc(s.sc)}${q.p[2]?' — case: '+esc(q.p[2]):''}${q.p[3]?' ('+esc(q.p[3])+')':''}</p><p class="sc">${doi}</p></article>`}).join('');
+}
+const ORDER=['channel_width','channel_height','channel_number','hydraulic_diameter','plate_thickness','port_diameter','fin_number','fin_thickness','fin_height','pcm_thickness','foam_porosity','foam_ppi','additive_fraction','cell_spacing','n_cells','flow_rate','inlet_velocity','Re','inlet_T','ambient_T','C_rate'];
+const fmt=v=>Math.abs(v)>=100?Math.round(v).toLocaleString():Math.abs(v)>=10?(+v.toFixed(1)).toString():(+v.toPrecision(2)).toString();
+const FLOW=['flow_rate','inlet_velocity','Re','inlet_T','port_diameter'],CHAN=['channel_width','channel_height','channel_number','hydraulic_diameter','plate_thickness'],PCMK=['pcm_thickness','foam_porosity','foam_ppi'],FIN=['fin_number','fin_thickness','fin_height'];
+const LBL={channel_width:'channel width',channel_height:'channel height',channel_number:'number of channels',hydraulic_diameter:'hydraulic diameter',plate_thickness:'plate thickness',port_diameter:'inlet/outlet diameter',fin_number:'fins',fin_thickness:'fin thickness',fin_height:'fin height',pcm_thickness:'PCM thickness',foam_porosity:'foam porosity',foam_ppi:'foam PPI',additive_fraction:'additive fraction',flow_rate:'coolant flow rate',inlet_velocity:'inlet velocity',Re:'Reynolds number',inlet_T:'coolant inlet temperature'};
+function na(ct,ge,k){
+  if(ct==='PCM'){if(FLOW.includes(k)||CHAN.includes(k))return 'no coolant circulates in passive PCM cooling';
+    if(['foam_porosity','foam_ppi'].includes(k)&&ge!=='Any'&&ge!=='Metal foam')return 'applies only to metal-foam PCM';
+    if(k==='additive_fraction'&&ge!=='Any'&&!['Expanded graphite','Nano-additive'].includes(ge))return 'applies only to PCM with additives';
+    if(FIN.includes(k)&&ge!=='Any'&&ge!=='Fins')return 'applies only to finned PCM';}
+  if(ct==='Air'){if(CHAN.includes(k))return 'air cooling has no liquid channels';if(PCMK.includes(k)||k==='additive_fraction')return 'no PCM in air cooling';}
+  if(ct==='Immersion'){if(CHAN.includes(k))return 'cells are immersed, no cold-plate channels';if(PCMK.includes(k))return 'no PCM in immersion cooling';}
+  if(ct==='Liquid cold plate'&&PCMK.includes(k))return 'no PCM in a liquid cold plate';
+  if(ct==='Hybrid PCM'&&ge==='PCM + air'&&CHAN.includes(k))return 'the PCM is cooled by air, not liquid channels';
+  return '';
+}
+function dims(ct,ge){
+  $('dh').textContent='Published design range: '+ct+(ge!=='Any'?' ('+ge+')':'');
+  const R=RG.r[ct]||{};
+  const keys=ORDER.filter(k=>R[k]&&R[k].n>=2&&!na(ct,ge,k));
+  const off=ORDER.filter(k=>LBL[k]&&na(ct,ge,k));
+  const offHtml=off.length?`<div class="drow off"><div><b>Not applicable</b><small>for ${esc(ct)}${ge!=='Any'?' ('+esc(ge)+')':''}</small></div><div class="chips">${off.map(k=>`<span class="chip" title="${esc(na(ct,ge,k))}">${esc(LBL[k])}</span>`).join('')}</div><div><small>${esc([...new Set(off.map(k=>na(ct,ge,k)))].join('; '))}</small></div></div>`:'';
+  if(!keys.length){$('drows').innerHTML='<p class="hint">No dimensions extracted for this system yet.</p>'+offHtml;return}
+  $('drows').innerHTML=keys.map(k=>{const r=R[k],sel=ge==='Any'?r.s:r.s.filter(x=>x[3]===ge),dis=UV['na_'+k];
+    return `<div class="drow${dis?' dis':''}" id="row-${k}"><div><b>${esc(r.l)}${r.u!=='-'?' ('+esc(r.u)+')':''}</b><small>${fmt(r.p10)}–${fmt(r.p90)} typical · ${fmt(r.lo)}–${fmt(r.hi)} all · ${r.n} studies${ge!=='Any'?' · '+sel.length+' of this geometry':''}</small></div><div class="bar"><svg data-k="${k}"></svg></div><div><input type="number" inputmode="decimal" step="any" data-k="${k}" placeholder="${dis?'Not applicable':'Your value'}" aria-label="Your ${esc(r.l)}" value="${dis?'':esc(UV[k]??'')}" ${dis?'disabled':''}><label class="nachk"><input type="checkbox" data-na="${k}" ${dis?'checked':''}> Not applicable</label><span class="st" id="st-${k}"></span></div></div>`}).join('')+offHtml;
+  for(const i of $('drows').querySelectorAll('input[type=number]'))i.addEventListener('input',()=>{UV[i.dataset.k]=i.value;bar(ct,ge,i.dataset.k);if(i.dataset.k==='flow_rate')runLight()});
+  for(const c of $('drows').querySelectorAll('input[data-na]'))c.addEventListener('change',()=>{const k=c.dataset.na;UV['na_'+k]=c.checked;if(c.checked)UV[k]='';dims(ct,ge)});
+  keys.forEach(k=>bar(ct,ge,k));
+}
+function bar(ct,ge,k){
+  const r=RG.r[ct][k],sv=$('drows').querySelector(`svg[data-k="${k}"]`),W=sv.clientWidth||300,H=44,pad=6;
+  const pos=r.s.flatMap(x=>[x[0],x[1]]).filter(v=>v>0),lg=pos.length>0&&r.hi/Math.max(Math.min(...pos),1e-9)>50;
+  const lo=lg?Math.min(...pos):Math.min(r.lo,0),hi=r.hi*(lg?1.3:1.05)||1;
+  const X=v=>pad+(lg?(Math.log10(Math.max(v,lo))-Math.log10(lo))/(Math.log10(hi)-Math.log10(lo)):(v-lo)/((hi-lo)||1))*(W-2*pad);
+  const n=r.s.length,step=Math.min(4,(H-14)/Math.max(n,1));
+  let g=`<rect x="${X(r.p10)}" y="0" width="${Math.max(2,X(r.p90)-X(r.p10))}" height="${H-12}" fill="var(--soft)"/>`;
+  g+=r.s.map((x,i)=>{const on=ge!=='Any'&&x[3]===ge,y=3+i*step;return `<line x1="${X(x[0])}" x2="${Math.max(X(x[1]),X(x[0])+2)}" y1="${y}" y2="${y}" stroke="${on?'var(--acc)':'var(--mute)'}" stroke-opacity="${on?1:.45}" stroke-width="${on?2.4:1.4}"/>`}).join('');
+  g+=`<text x="${pad}" y="${H-1}" font-size="11">${fmt(lg?lo:r.lo)}</text><text x="${W-pad}" y="${H-1}" font-size="11" text-anchor="end">${fmt(r.hi)}${lg?' (log)':''}</text>`;
+  const uv=parseFloat(UV[k]),st=$('st-'+k);
+  if(!isNaN(uv)){const inr=uv>=r.lo&&uv<=r.hi,typ=uv>=r.p10&&uv<=r.p90;g+=`<line x1="${X(uv)}" x2="${X(uv)}" y1="0" y2="${H-12}" stroke="var(--bad)" stroke-width="2.5"/>`;st.textContent=typ?'Within typical range':inr?'Covered by few studies':'Outside published range';st.className='st '+(inr?'in':'outr')}else st.textContent='';
+  sv.setAttribute('viewBox',`0 0 ${W} ${H}`);sv.innerHTML=g;
+}
+const PL={channel_width:'channel width',channel_height:'channel height',channel_number:'channels',hydraulic_diameter:'Dh',fin_number:'fins',fin_thickness:'fin thickness',pcm_thickness:'PCM thickness',foam_porosity:'porosity',cell_spacing:'cell spacing',flow_rate:'flow',inlet_velocity:'inlet velocity',Re:'Re',inlet_T:'inlet T'};
+const UN={channel_width:'mm',channel_height:'mm',hydraulic_diameter:'mm',fin_thickness:'mm',pcm_thickness:'mm',foam_porosity:'%',cell_spacing:'mm',flow_rate:'L/min',inlet_velocity:'m/s',inlet_T:'°C'};
+function dimText(s){return Object.keys(PL).filter(k=>s.dm&&s.dm[k]).map(k=>{const [a,b]=s.dm[k];return `${PL[k]} ${fmt(a)}${b!==a?'–'+fmt(b):''}${UN[k]?' '+UN[k]:''}`}).join(' · ')}
+function draw(all,used,C,est){
+  const sv=$('sv'),W=sv.clientWidth||600,H=330,L=48,R=14,T=12,B=40;
+  const xs=c=>L+(Math.log10(c)-Math.log10(0.2))/(Math.log10(15)-Math.log10(0.2))*(W-L-R);
+  const ys=t=>T+(1-(t-15)/(105))*(H-T-B);
+  let g=`<rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="none" stroke="var(--rule)"/>`;
+  for(const c of [0.2,0.5,1,2,5,10])g+=`<text x="${xs(c)}" y="${H-B+18}" text-anchor="middle">${c}</text>`;
+  for(const t of [20,40,60,80,100,120])g+=`<text x="${L-8}" y="${ys(t)+4}" text-anchor="end">${t}</text>`;
+  g+=`<text x="${(W+L)/2}" y="${H-4}" text-anchor="middle">Discharge rate (C, log scale)</text><text transform="translate(13,${(H-B)/2}) rotate(-90)" text-anchor="middle">Peak temperature (°C)</text>`;
+  g+=all.map(p=>`<circle cx="${xs(p[0])}" cy="${ys(Math.min(p[1],120))}" r="3.6" fill="var(--rule)"/>`).join('');
+  g+=used.map(p=>`<circle cx="${xs(p[0])}" cy="${ys(Math.min(p[1],120))}" r="5" fill="var(--acc)" stroke="var(--bg)" stroke-width="1"/>`).join('');
+  g+=`<line x1="${xs(C)}" x2="${xs(C)}" y1="${T}" y2="${H-B}" stroke="var(--mute)" stroke-dasharray="4 4"/>`;
+  if(est){const x=xs(C);g+=`<line x1="${x}" x2="${x}" y1="${ys(est[2])}" y2="${ys(est[1])}" stroke="var(--bad)" stroke-width="3"/><rect x="${x-7}" y="${ys(est[0])-7}" width="14" height="14" fill="var(--bad)" transform="rotate(45 ${x} ${ys(est[0])})"/>`}
+  sv.setAttribute('viewBox',`0 0 ${W} ${H}`);sv.innerHTML=g;
+}
+function covTable(){
+  const rows=CTS.map(ct=>{const c=FMS.map(f=>D.filter(s=>s.ct===ct&&s.fm===f).length);return `<tr><td>${esc(ct)}</td>${c.map(n=>`<td class="${n===0?'z':n<5?'l':''}">${n}</td>`).join('')}<td>${D.filter(s=>s.ct===ct).length}</td></tr>`});
+  const r2=CTS.map(ct=>{const c=SLS.map(f=>D.filter(s=>s.ct===ct&&s.sl===f).length);return `<tr><td>${esc(ct)}</td>${c.map(n=>`<td class="${n===0?'z':n<5?'l':''}">${n}</td>`).join('')}</tr>`});
+  $('cov2').innerHTML=`<thead><tr><th>Cooling system</th>${SLS.map(f=>`<th>${esc(f)}</th>`).join('')}</tr></thead><tbody>${r2.join('')}</tbody>`;
+  $('cov').innerHTML=`<thead><tr><th>Cooling system</th>${FMS.map(f=>`<th>${f}</th>`).join('')}<th>All</th></tr></thead><tbody>${rows.join('')}</tbody>`;
+}
+function runLight(){const C=rate();const g=k=>$(k).value;more(g('ct'),g('ge'),g('fm'),g('ch'),g('sl'),g('ev'),C);const ct=g('ct'),ge=g('ge');if(!outNA('dP',ct,ge)){const r=pred('dP',ct,ge,g('fm'),g('ch'),g('sl'),g('ev'),C),pf=v=>v>=1000?(v/1000).toFixed(1)+' kPa':Math.round(v)+' Pa';$('kP').textContent=r?pf(r.m):'not reported';$('kPn').textContent=r?`range ${pf(r.lo)}–${pf(r.hi)} · ${r.n} studies`:''}}
+function syncR(){$('crn').value=Math.pow(10,+$('cr').value).toFixed(1);run()}
+function syncN(){$('cr').value=Math.log10(rate());run()}
+Promise.all([fetch('studies.json').then(r=>r.json()),fetch('ranges.json').then(r=>r.json())]).then(([j,rg])=>{
+  D=j;RG=rg;opts($('ct'),CTS.filter(c=>D.some(s=>s.ct===c)));opts($('fm'),FMS,true);opts($('ch'),['LFP','NMC','NCA','LTO','LCO'],true);opts($('sl'),SLS,true);
+  setGeo();$('crn').value='3.0';$('cr').value=Math.log10(3);covTable();
+  $('cnt').textContent=`${D.length} studies and ${D.reduce((a,s)=>a+s.pts.length,0)} peak-temperature values are used in this view.`;run();
+}).catch(()=>{$('msg').textContent='The study data could not be loaded.'});
+$('ct').addEventListener('change',()=>{setGeo();run()});
+['ge','fm','ch','sl','ev'].forEach(k=>$(k).addEventListener('change',run));
+$('cr').addEventListener('input',syncR);
+['hQ','hR','hM','hTa','hRest','hPm','aDOD'].forEach(k=>$(k).addEventListener('change',()=>{const g=k=>$(k).value;heat(g('ct'),g('ge'),g('fm'),g('ch'),rate(),LASTT)}));$('crn').addEventListener('change',syncN);
+const ro=new ResizeObserver(()=>{if(D.length)run()});ro.observe($('sv'));
+let TOP=[],HS=null,DL=null,AG=null;
+const HEX={bg:'#ffffff',ink:'#14161a',mute:'#5b6168',rule:'#dfe3e6',acc:'#0b5d63',soft:'#eef5f5',warn:'#9a5b00',bad:'#a1261b'};
+const svgOut=id=>{const e=$(id);if(!e)return '';return e.outerHTML.replace(/var\(--(\w+)\)/g,(m,k)=>HEX[k]||'#888').replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"')};
+const csvq=v=>{const s=String(v??'');return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
+const txt=id=>($(id)?.textContent||'').replace(/\s+/g,' ').trim();
+function inputs(){const g=k=>$(k).value;return [['Cooling system',g('ct')],['Geometry or enhancement',g('ge')],['Cell format',g('fm')],['Chemistry',g('ch')],['Battery scale',g('sl')],['Discharge rate (C)',rate()],['Evidence used',$('ev').selectedOptions[0].textContent],['Capacity (Ah)',g('hQ')],['Internal resistance (mΩ)',g('hR')],['Cell mass (g)',g('hM')],['Coolant / ambient (°C)',g('hTa')],['Rest after discharge (min)',g('hRest')]].concat(['PCM','Hybrid PCM'].includes(g('ct'))?[['PCM mass (g)',g('hPm')]]:[]).concat(Object.keys(UV).filter(k=>!k.startsWith('na_')&&UV[k]!==''&&UV[k]!=null&&RG.r[g('ct')]?.[k]).map(k=>{const r=RG.r[g('ct')][k];return [r.l+(r.u!=='-'?' ('+r.u+')':''),UV[k]+' — '+txt('st-'+k)]}))}
+function studyRows(){return TOP.map((q,i)=>{const s=q.s;return [i+1,`${s.a} ${s.y}`,s.j,s.ev,s.ge,`${s.fm}${s.sz?' '+s.sz:''}`,s.ch,s.sl,`${q.p[1].toFixed(1)} °C at ${q.p[0]}C`,q.p[2]||'',q.p[3]||'',dimText(s),s.doi?'https://doi.org/'+s.doi:'']})}
+function report(){
+  const now=new Date(),stamp=now.toLocaleString();
+  const kp=['kT','kD','kP','kC'].map(id=>[$(id).previousElementSibling.textContent,txt(id),txt(id+(id==='kT'?'r':'n'))]);
+  const more=[...$('mgrid').children].map(c=>[...c.querySelectorAll('span,b')].map(e=>e.textContent));
+  const hs=[...$('hstat').children].map(c=>[c.querySelector('b').textContent,c.querySelector('span').textContent]);
+  const tr=r=>'<tr>'+r.map(c=>`<td>${esc(c)}</td>`).join('')+'</tr>';
+  const st=studyRows().map(r=>'<tr>'+r.map((c,i)=>i===12&&c?`<td><a href="${esc(c)}">${esc(c.replace('https://doi.org/',''))}</a></td>`:`<td>${esc(c)}</td>`).join('')+'</tr>').join('');
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BTMS evidence portal report</title>
+<style>body{font:15px/1.5 Inter,Arial,sans-serif;color:#14161a;max-width:1000px;margin:24px auto;padding:0 18px}h1{font:400 30px Georgia,serif;margin:0}h2{font:400 21px Georgia,serif;margin:26px 0 8px;border-bottom:1px solid #dfe3e6;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #dfe3e6;padding:6px;text-align:left;vertical-align:top}th{background:#eef5f5}.m{color:#5b6168;font-size:13px}svg{width:100%;height:auto;border:1px solid #dfe3e6;margin:6px 0}svg text{font:12px Inter,Arial,sans-serif;fill:#5b6168}a{color:#0b5d63}@media print{h2{break-after:avoid}svg,tr{break-inside:avoid}}</style></head><body>
+<h1>Battery cooling evidence portal — result report</h1><p class="m">Generated ${esc(stamp)} · research prototype · estimates are drawn from published studies in the review database (252 studies, 9,808 values) and must be checked against the studies listed below.</p>
+<h2>1. Inputs</h2><table>${inputs().map(tr).join('')}</table>
+<h2>2. Estimated results</h2><table><tr><th>Result</th><th>Estimate</th><th>Basis</th></tr>${kp.map(tr).join('')}${more.map(m=>tr([m[0],m[1],m.slice(2).join(' ')])).join('')}</table><p class="m">${esc(txt('msg'))}</p>
+<h2>3. Peak temperature against discharge rate</h2><p class="m">Grey: published values for this cooling system. Teal: nearest matches used. Red: estimate and 10–90 % range at the chosen rate.</p>${svgOut('sv')}
+<h2>4. Heat balance over the discharge</h2><table>${hs.map(tr).join('')}</table>
+<p class="m">${esc(txt('hleg1'))}</p>${svgOut('hT')}
+${svgOut('hV')}<p class="m">Terminal voltage: teal with cooling, grey other rates, red dashed failure case; dashed line = cut-off voltage.</p>
+<p class="m">Red: heat generation (W). Teal: heat removed by the coolant (W). Amber dashed: heat stored in cell and PCM (kJ, right axis).</p>${svgOut('hQd')}
+<p class="m">${esc(txt('hsrc'))}</p>
+<h2>4b. Capacity fade over cycles</h2><table>${[...$('astat').children].map(c=>tr([c.querySelector('b').textContent,c.querySelector('span').textContent])).join('')}</table><p class="m">${esc(txt('agehint'))}</p>${svgOut('aC')}
+<h2>5. Published studies supporting this result</h2><table><tr><th>#</th><th>Study</th><th>Journal</th><th>Evidence</th><th>Geometry</th><th>Cell</th><th>Chemistry</th><th>Scale</th><th>Nearest value</th><th>Case</th><th>Where in paper</th><th>Tested dimensions</th><th>DOI</th></tr>${st}</table>
+<h2>6. Method and limits</h2>${[...document.querySelectorAll('footer p')].map(p=>`<p class="m">${esc(p.textContent)}</p>`).join('')}
+</body></html>`}
+function heatCsv(){if(!HS)return '';const f=HS.rf;const rows=[['time_min','T_cell_cooled_C','T_cell_failure_case_C','heat_generation_W','heat_removed_W','heat_stored_kJ','voltage_V','current_on']];
+  HS.rs.forEach((x,i)=>{const y=f[Math.min(i,f.length-1)];rows.push([(x[0]/60).toFixed(3),x[1].toFixed(3),y?y[1].toFixed(3):'',x[2].toFixed(4),x[3].toFixed(4),x[4].toFixed(4),x[6].toFixed(4),x[7]])});
+  return '# '+inputs().map(r=>r.join(': ')).join(' | ')+'\n'+rows.map(r=>r.map(csvq).join(',')).join('\n')}
+function studiesCsv(){return [['rank','study','journal','evidence','geometry','cell','chemistry','scale','nearest_value','case','where_in_paper','tested_dimensions','doi_url']].concat(studyRows()).map(r=>r.map(csvq).join(',')).join('\n')}
+function stamp(){const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}`}
+async function save(name,data){if(!DL)return;try{const r=await DL.save({filename:name,data});$('svmsg').textContent=r.status==='saved'?`Saved ${name}.`:`Sent ${name}.`}catch(e){$('svmsg').textContent=e&&e.code==='declined'?'Save cancelled.':e&&e.code==='rate_limited'?'A save is already open; try again in a moment.':'This view cannot save files; use Copy summary instead.'}}
+$('svRep').addEventListener('click',()=>save(`btms-portal-report-${stamp()}.html`,report()));
+$('svCsv').addEventListener('click',()=>save(`btms-heat-balance-${stamp()}.csv`,heatCsv()));
+$('svSt').addEventListener('click',()=>save(`btms-supporting-studies-${stamp()}.csv`,studiesCsv()));
+$('svCopy').addEventListener('click',async()=>{const t=['BTMS evidence portal result ('+new Date().toLocaleString()+')',...inputs().map(r=>r.join(': ')),'',...['kT','kD','kP','kC'].map(id=>$(id).previousElementSibling.textContent+': '+txt(id)+' ('+txt(id+(id==='kT'?'r':'n'))+')'),...[...$('hstat').children].map(c=>c.textContent.replace(/\s+/g,' ')),...[...$('astat').children].map(c=>c.textContent.replace(/\s+/g,' ')),'','Supporting studies:',...studyRows().map(r=>`${r[0]}. ${r[1]}, ${r[2]} — ${r[3]}; ${r[8]}; ${r[12]}`)].join('\n');
+  try{await navigator.clipboard.writeText(t);$('svmsg').textContent='Summary copied.'}catch(e){$('svmsg').textContent='Copy was blocked by this view.'}});
+(async()=>{try{DL=window.claude&&await window.claude.use('downloads')}catch(e){DL=null}if(!DL){DL={save:async({filename,data})=>{const type=filename.endsWith('.csv')?'text/csv':'text/html';const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=filename;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);return {status:'saved'}}}}['svRep','svCsv','svSt'].forEach(k=>$(k).hidden=false)})();
+
+}
+</script>
+</body>
+</html>
