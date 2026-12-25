@@ -1,0 +1,300 @@
+paper,row,orig_value,orig_unit,orig_conditions,where,verdict,C,T,ev,note
+01-02_HFan_2023,5,31.2,°C,"cold plate surface, µc 0.135, Re 300 (also G 11.7 mm)","Section 3.1, 3.2",drop,4,31.2,sim,"cold plate surface temperature, not battery"
+01-02_HFan_2023,9,33.3,°C,"serpentine channel internal, 2.77 L/min",Section 5.2.2,drop,4,33.3,sim,"internal channel temperature, not battery"
+01-05_Qian_2016,4,<45,°C,inlet flow >5 x 10^-4 kg/s,Section 3.2,drop,5,45,sim,"threshold bound, not a reported peak value"
+01-05_Qian_2016,5,<40,°C,inlet flow >1.5 x 10^-3 kg/s,Section 3.2,drop,5,40,sim,"threshold bound, not a reported peak value"
+01-06_Sheng_2019,2,40.4,°C,"Case 4.1, 9C, end of discharge contour max",Fig 7,drop,9,40.4,sim,"figure contour label only, not in text"
+01-06_Sheng_2019,3,41.2,°C,"Case 1, 9C contour max",Fig 7,drop,9,41.2,sim,"figure contour label (Case 1.1), not in text"
+01-06_Sheng_2019,4,40.6,°C,Case 5 contour max,Fig 7,drop,9,40.6,sim,"figure contour label only, not in text"
+01-06_Sheng_2019,5,<37,°C,"channel widths 4-12 mm, 9C, 1.0e-3 L/s; max spread 0.5 °C",Sec 3.3,drop,9,37,sim,"upper bound only, not a peak value"
+01-06_Sheng_2019,6,36.2 / 36.3 / 36.7 / 36.4 / 36.3,°C,widths 4/6/8/10/12 mm contour max,Fig 11,drop,9,36.2,sim,"figure contour labels only, not in text"
+01-06_Sheng_2019,7,<36,°C,"12 mm width; 7C 0.5e-3, 5C 0.2e-3, 3C 0.05e-3 L/s",Sec 3.4,drop,7,36,sim,"upper bound only, not a peak value"
+01-07_Lan_2016,5,28.27,°C,"2C, stated as 1.00 L/min, dTmax 1.26, 5.27e-3 W (conflicts with Table 6, where these belong to 2.00 L/min)",Conclusion,fix,2,28.27,sim,"Table 6 and Sec 3.3 give 2.00 L/min, not 1.00"
+01-10_Patil_2020,8,1.88 / 0.95,°C,"highest/lowest decrease when DH 1.47 to 1.54, 3C",Section 4.3.1,drop,3,1.88,sim,"temperature decrease, not a peak temperature"
+01-10_Patil_2020,13,32.2,%,"decrease, pattern IV vs pattern I",Abstract,drop,4,NA,sim,"percentage reduction, not a temperature"
+01-10_Patil_2020,16,<40,°C,"50 V pack, 14 cells in series, 3C and 4C, Tin 25 °C",Section 4.5,drop,3,40,sim,"upper bound only for pack, no specific value"
+01-11_Chen_2019,9,1.87,°C,temperature reduction at same input power,Abstract,drop,1,NA,sim,"temperature reduction, not a peak temperature"
+01-19_Fan_2022,1,321.32,K,"A 0.50, B 1/4 (text, vs 314.13 K at A 0.70 B 2/5)",Section 3.1.1,drop,2,48.17,sim,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,2,322.4 / 315.9,K,"max / min over 51 structures, 10 g/s",Section 3.1.3,drop,2,49.25,sim,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,3,315.28,K,"optimum A 0.7, B 7/10, C 0.06; Tσ 1.41 K; dP 98.849 Pa; 10 g/s",Section 3.1.3; Table A1 #33,drop,2,42.13,sim,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,4,315.025,K,A 0.70 B 2/5 C 0.08; Tσ 1.3587 K,Section 3.1.2,drop,2,41.875,sim,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,5,315.6,K,desirability prediction A 0.7 B 0.70 C 0.06; Tσ 1.52 K; dP 111.1 Pa,Section 3.2.2,drop,2,42.45,sim,"Regression prediction of cold-plate Tmax, not battery"
+01-19_Fan_2022,6,329.2 to 301.7,K,mass flow 5 to 25 g/s; Tσ 2.8883 to 0.5005 K,Section 3.3,drop,2,56.05,sim,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,7,310.6,K,selected 15 g/s; Tσ 0.99 K; dP 181.8 Pa,Section 3.3,drop,2,37.45,sim,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,8,322.38,K,#1 A0.50 B0.25 C0.02; dP 8436.44 Pa; Tσ 3.92,Table A1,drop,2,49.23,sim,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,9,320.24,K,#2 A0.60 B0.25 C0.02; dP 3612.86; Tσ 3.11,Table A1,drop,2,47.09,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,10,320.81,K,#3 A0.50 B0.40 C0.02; dP 1650.95; Tσ 3.20,Table A1,drop,2,47.66,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,11,319.78,K,#4 A0.60 B0.40 C0.02; dP 1294.60; Tσ 2.79,Table A1,drop,2,46.63,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,12,316.86,K,#5 A0.70 B0.40 C0.02; dP 3511.99; Tσ 2.42,Table A1,drop,2,43.71,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,13,322.15,K,#6 A0.50 B0.60 C0.02; dP 1114.57; Tσ 3.85,Table A1,drop,2,49.00,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,14,321.44,K,#7 A0.60 B0.60 C0.02; dP 684.38; Tσ 2.91,Table A1,drop,2,48.29,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,15,316.05,K,#8 A0.70 B0.60 C0.02; dP 1255.85; Tσ 1.94,Table A1,drop,2,42.90,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,16,321.34,K,#9 A0.50 B0.70 C0.02; dP 615.83; Tσ 3.30,Table A1,drop,2,48.19,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,17,320.67,K,#10 A0.60 B0.70 C0.02; dP 415.80; Tσ 2.92,Table A1,drop,2,47.52,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,18,315.93,K,#11 A0.70 B0.70 C0.02; dP 1300.30; Tσ 1.89,Table A1,drop,2,42.78,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,19,321.32,K,#12 A0.50 B0.25 C0.04; dP 672.90; Tσ 3.06,Table A1,drop,2,48.17,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,20,318.98,K,#13 A0.60 B0.25 C0.04; dP 550.08; Tσ 2.42,Table A1,drop,2,45.83,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,21,320.63,K,#14 A0.50 B0.40 C0.04; dP 245.35; Tσ 2.95,Table A1,drop,2,47.48,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,22,319.49,K,#15 A0.60 B0.40 C0.04; dP 184.86; Tσ 2.52,Table A1,drop,2,46.34,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,23,315.57,K,#16 A0.70 B0.40 C0.04; dP 498.81; Tσ 1.71,Table A1,drop,2,42.42,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,24,321.90,K,#17 A0.50 B0.60 C0.04; dP 345.22; Tσ 3.14,Table A1,drop,2,48.75,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,25,320.52,K,#18 A0.60 B0.60 C0.04; dP 120.70; Tσ 2.74,Table A1,drop,2,47.37,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,26,315.66,K,#19 A0.70 B0.60 C0.04; dP 366.67; Tσ 1.70,Table A1,drop,2,42.51,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,27,321.34,K,#20 A0.50 B0.70 C0.04; dP 117.62; Tσ 3.17,Table A1,drop,2,48.19,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,28,320.70,K,#21 A0.60 B0.70 C0.04; dP 82.02; Tσ 2.75,Table A1,drop,2,47.55,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,29,315.51,K,#22 A0.70 B0.70 C0.04; dP 241.26; Tσ 1.58,Table A1,drop,2,42.36,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,30,319.83,K,#23 A0.50 B0.25 C0.06; dP 298.07; Tσ 2.76,Table A1,drop,2,46.68,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,31,318.80,K,#24 A0.60 B0.25 C0.06; dP 191.91; Tσ 2.28,Table A1,drop,2,45.65,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,32,320.32,K,#25 A0.50 B0.40 C0.06; dP 88.04; Tσ 2.85,Table A1,drop,2,47.17,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,33,319.57,K,#26 A0.60 B0.40 C0.06; dP 65.46; Tσ 2.46,Table A1,drop,2,46.42,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,34,315.30,K,#27 A0.70 B0.40 C0.06; dP 191.02; Tσ 1.54,Table A1,drop,2,42.15,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,35,321.40,K,#28 A0.50 B0.60 C0.06; dP 46.58; Tσ 3.11,Table A1,drop,2,48.25,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,36,320.73,K,#29 A0.60 B0.60 C0.06; dP 46.76; Tσ 2.70,Table A1,drop,2,47.58,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,37,315.38,K,#30 A0.70 B0.60 C0.06; dP 93.76; Tσ 1.44,Table A1,drop,2,42.23,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,38,321.41,K,#31 A0.50 B0.70 C0.06; dP 52.27; Tσ 3.16,Table A1,drop,2,48.26,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,39,320.91,K,#32 A0.60 B0.70 C0.06; dP 39.23; Tσ 2.75,Table A1,drop,2,47.76,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,40,315.28,K,#33 A0.70 B0.70 C0.06; dP 98.85; Tσ 1.41,Table A1,drop,2,42.13,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,41,319.73,K,#34 A0.50 B0.25 C0.08; dP 140.75; Tσ 2.75,Table A1,drop,2,46.58,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,42,318.85,K,#35 A0.60 B0.25 C0.08; dP 89.32; Tσ 2.21,Table A1,drop,2,45.70,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,43,320.53,K,#36 A0.50 B0.40 C0.08; dP 45.54; Tσ 2.89,Table A1,drop,2,47.38,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,44,319.83,K,#37 A0.60 B0.40 C0.08; dP 34.80; Tσ 2.46,Table A1,drop,2,46.68,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,45,315.03,K,#38 A0.70 B0.40 C0.08; dP 97.49; Tσ 1.36,Table A1,drop,2,41.88,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,46,321.55,K,#39 A0.50 B0.60 C0.08; dP 30.15; Tσ 3.16,Table A1,drop,2,48.40,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,47,320.93,K,#40 A0.60 B0.60 C0.08; dP 24.85; Tσ 2.75,Table A1,drop,2,47.78,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,48,315.30,K,#41 A0.70 B0.60 C0.08; dP 52.65; Tσ 1.36,Table A1,drop,2,42.15,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,49,321.15,K,#42 A0.50 B0.70 C0.08; dP 29.85; Tσ 3.05,Table A1,drop,2,48.00,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,50,315.16,K,#43 A0.70 B0.70 C0.08; dP 54.67; Tσ 1.33,Table A1,drop,2,42.01,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,51,319.76,K,#44 A0.50 B0.25 C0.10; dP 80.18; Tσ 2.72,Table A1,drop,2,46.61,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,52,320.69,K,#45 A0.50 B0.40 C0.10; dP 26.52; Tσ 2.94,Table A1,drop,2,47.54,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,53,319.96,K,#46 A0.60 B0.40 C0.10; dP 21.62; Tσ 2.48,Table A1,drop,2,46.81,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,54,315.20,K,#47 A0.70 B0.40 C0.10; dP 50.19; Tσ 2.52,Table A1,drop,2,42.05,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,55,320.44,K,#48 A0.50 B0.60 C0.10; dP 19.57; Tσ 2.84,Table A1,drop,2,47.29,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,56,319.79,K,#49 A0.60 B0.60 C0.10; dP 17.95; Tσ 2.79,Table A1,drop,2,46.64,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,57,315.28,K,#50 A0.70 B0.60 C0.10; dP 30.11; Tσ 1.32,Table A1,drop,2,42.13,sim,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,58,315.05,K,#51 A0.70 B0.70 C0.10; dP 35.09; Tσ 1.25,Table A1,drop,2,41.90,sim,"Cold-plate Tmax, not battery"
+01-24_Fu_2025,6,28.66,°C,"Exp1 A1B1C1D1, Tσ 2.87, dP 12.20 Pa",Table 7,fix,NA,28.66,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,7,28.43,°C,"Exp2, Tσ 2.21, dP 22.23 Pa",Table 7,fix,NA,28.43,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,8,29.49,°C,"Exp3, Tσ 1.70, dP 31.25 Pa",Table 7,fix,NA,29.49,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,9,31.34,°C,"Exp4, Tσ 1.49, dP 41.43 Pa",Table 7,fix,NA,31.34,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,10,33.43,°C,"Exp5, Tσ 1.20, dP 50.90 Pa",Table 7,fix,NA,33.43,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,11,27.46,°C,"Exp6, Tσ 1.95, dP 12.95 Pa",Table 7,fix,NA,27.46,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,12,29.06,°C,"Exp7, Tσ 1.58, dP 15.38 Pa",Table 7,fix,NA,29.06,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,13,31.10,°C,"Exp8, Tσ 1.41, dP 17.73 Pa",Table 7,fix,NA,31.10,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,14,33.40,°C,"Exp9, Tσ 0.99, dP 2.72 Pa",Table 7,fix,NA,33.40,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,15,26.83,°C,"Exp10, Tσ 2.64, dP 7.11 Pa",Table 7,fix,NA,26.83,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,16,28.60,°C,"Exp11, Tσ 1.43, dP 13.21 Pa",Table 7,fix,NA,28.60,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,17,31.61,°C,"Exp12, Tσ 1.22, dP 2.12 Pa",Table 7,fix,NA,31.61,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,18,33.56,°C,"Exp13, Tσ 1.24, dP 3.73 Pa",Table 7,fix,NA,33.56,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,19,25.22,°C,"Exp14, Tσ 2.09, dP 7.29 Pa",Table 7,fix,NA,25.22,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,20,26.63,°C,"Exp15, Tσ 1.66, dP 8.91 Pa",Table 7,fix,NA,26.63,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,21,33.46,°C,"Exp16, Tσ 2.11, dP 3.23 Pa",Table 7,fix,NA,33.46,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,22,35.39,°C,"Exp17, Tσ 1.96, dP 4.34 Pa",Table 7,fix,NA,35.39,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,23,25.98,°C,"Exp18, Tσ 2.32, dP 7.22 Pa",Table 7,fix,NA,25.98,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,24,27.85,°C,"Exp19, Tσ 2.06, dP 8.43 Pa",Table 7,fix,NA,27.85,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,25,32.54,°C,"Exp20, Tσ 2.47, dP 1.40 Pa",Table 7,fix,NA,32.54,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,26,34.12,°C,"Exp21, Tσ 1.61, dP 4.70 Pa",Table 7,fix,NA,34.12,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,27,24.53,°C,"Exp22, Tσ 1.84, dP 7.52 Pa",Table 7,fix,NA,24.53,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,28,30.28,°C,"Exp23, Tσ 2.64, dP 1.28 Pa",Table 7,fix,NA,30.28,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,29,30.75,°C,"Exp24, Tσ 2.18, dP 2.36 Pa",Table 7,fix,NA,30.75,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,30,32.24,°C,"Exp25, Tσ 1.86, dP 3.21 Pa",Table 7,fix,NA,32.24,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,31,23.56,°C,"single-objective best Tmax (No.26 A3B4C1D5), dP 12.69 Pa",Sec 3.4 / Fig 11,fix,NA,23.56,sim,C-rate for orthogonal runs not stated
+01-24_Fu_2025,32,27.29,°C,"optimum No.30 A5B2C2D3, Tσ 1.87 °C",Sec 3.4 / Abstract,fix,NA,27.29,sim,C-rate for orthogonal runs not stated
+01-27_Li_2025,12,5.32,K,reduction vs serpentine cold plate,Abstract,drop,3,NA,sim,"a temperature reduction, not a peak temperature"
+01-28_Malik_2018,5,43.3,°C,"4C; conclusions say coolant 20 °C, Table 5 lists it under 40 °C",Conclusions vs Table 5,fix,4,43.3,exp,Table 5 places it under 40 °C coolant; conclusion typo
+01-30_Chen_2022,1,306.1,K,"initial design, sim, 2.5C 10 min (33.0 °C)",Section 2.5,drop,NA,32.95,sim,"value during 2.5C fast charging, not discharge"
+01-30_Chen_2022,2,305.64,K,"optimal design, surrogate output",Table 4,drop,NA,32.49,sim,surrogate output during 2.5C fast charging
+01-30_Chen_2022,3,33.0; 33.8,°C,initial design sim; exp,Table 5,drop,NA,33.0,sim,"value during 2.5C fast charging, not discharge"
+01-30_Chen_2022,4,32.5; 33.1,°C,optimal design sim; exp,Table 5,drop,NA,32.5,sim,"value during 2.5C fast charging, not discharge"
+01-30_Chen_2022,5,0.7 (2.1%),°C,decrease optimal vs initial,Section 4.2,drop,NA,NA,sim,"temperature decrease during charging, not a peak"
+01-33_Khoharo_2026,1,58,°C,"highest cell (T9) 1C charge, no cooling",Table 4,drop,NA,58,exp,value during 1C charging
+01-33_Khoharo_2026,2,42.6,°C,"highest cell (T12) 1C charge, LC 300 ml/min",Table 4,drop,NA,42.6,exp,value during 1C charging
+01-33_Khoharo_2026,5,84.4,°C,"highest cell (T9) 2C charge, no cooling",Table 4,drop,NA,84.4,exp,value during 2C charging
+01-33_Khoharo_2026,6,57.4,°C,"highest cell (T12) 2C charge, LC 400 ml/min",Table 4,drop,NA,57.4,exp,value during 2C charging
+01-33_Khoharo_2026,9,93.9,°C,"highest cell (T5) 3C charge, no cooling",Table 4,drop,NA,93.9,exp,value during 3C charging
+01-33_Khoharo_2026,10,60,°C,"highest cell (T11) 3C charge, LC 600 ml/min",Table 4,drop,NA,60,exp,value during 3C charging
+01-33_Khoharo_2026,13,57 to 37,°C,"1C, no cooling vs 300 ml/min (35% reduction)",Abstract; Conclusions,drop,1,57,exp,"summary figure; mode unclear, does not match Table 4"
+01-37_Liu_2026,1,337.74,K,"validation exp, 5C, initial 298 K",Sec 2.3.3,drop,5,64.59,exp,"peak of average battery temperature curve (Fig 4a), from ref"
+01-37_Liu_2026,2,337.42,K,"validation sim, 5C, initial 298 K",Sec 2.3.3,drop,5,64.27,sim,"peak of average battery temperature, validation"
+01-37_Liu_2026,3,323.00,K,"validation exp, 3C",Sec 2.3.3,drop,3,49.85,exp,"peak of average battery temperature curve, from ref"
+01-37_Liu_2026,4,323.24,K,"validation sim, 3C",Sec 2.3.3,drop,3,50.09,sim,"peak of average battery temperature, validation"
+01-38_Ahmed_2026,1,36,°C,"all CPs stable level within 250 s, M3, Tin 30 °C, 0.1 m/s",Sec 5.1,drop,3,36,sim,"intermediate stable level at 250 s, not peak"
+01-38_Ahmed_2026,5,42.5,°C,"M1 case C2, Tin 40 °C, 0.15 m/s, for ~1120 s",Sec 5.2,drop,3,42.5,sim,intermediate plateau; peak for C2 is 46.4
+01-40_Kwon_2026,5,below 35,°C,ReDh>=40,Fig 17(c),drop,4,35,sim,"only an upper bound, no definite peak value"
+02-01_Xie_2017,2,44.8,°C,"ITMS exp, 4C charge peak, 42 °C, 7 m3/h",Fig 7(a),drop,4,44.8,exp,"peak during 4C charge, not discharge"
+02-01_Xie_2017,4,44.2,°C,"ITMS exp, 4C charge, 42 °C, 18 m3/h",Fig 7(b),drop,4,44.2,exp,"peak during 4C charge, not discharge"
+02-05_kong_2020,4,1.5,°C,"difference in Tmax 3 vs 6 channels, end 3C discharge",Sec 3.3.1,drop,3,1.5,sim,"difference in Tmax between channel counts, not a peak"
+02-05_kong_2020,5,30.5,°C,6 channels end of charge,Sec 3.3.1,drop,NA,30.5,sim,"end of charge contour temperature, not discharge peak"
+02-05_kong_2020,6,1.27,°C,"decrease of Tmax from 0.1 to 0.5 m/s, end 3C",Sec 3.3.2 / Fig 11a,drop,3,1.27,sim,"decrease in Tmax, not a peak value"
+02-05_kong_2020,7,20–30,°C,"exp Tmax and Tmin range, 1.5C cycling",Sec 3.4.2,drop,1.5,30,exp,"range only, no specific peak value stated"
+02-09_Bai_2017,2,4.04,K,"decrease in Tmax, flow 0.25 to 3 ×10−3 kg s−1",Section 3.3,drop,2,4.04,sim,"decrease in Tmax, not a peak temperature"
+02-09_Bai_2017,3,<313,K,"flow >1×10−3 kg s−1, end of 2C",Section 3.3,drop,2,39.85,sim,"threshold bound, not a reported peak value"
+02-09_Bai_2017,4,>410,K,without PCM/water plate after 5 cycles,Section 3.6,fix,2,136.85,sim,"lower bound, uncooled module after 5 cycles; kelvin converted"
+02-09_Bai_2017,5,>310,K,with PCM/water plate after first cycle,Section 3.6,drop,2,36.85,sim,"bound after first cycle, not the peak value"
+02-17x_Hussain_2016,1,36,°C,"natural air, end of charge, cell 3, 0.5 C",Sec 3.1 Fig 4,drop,NA,36,exp,"temperature at end of charging, not discharge"
+02-17x_Hussain_2016,3,34.0,°C,"pure paraffin, end of charge, cell 3",Sec 3.1 Fig 5,drop,NA,34.0,exp,"temperature at end of charging, not discharge"
+02-17x_Hussain_2016,5,32.8,°C,"Ni foam-paraffin (0.97, 30 PPI), charge",Sec 3.1 Fig 6,drop,NA,32.8,exp,temperature during charging phase
+02-27_Peng_2022,2,0.2,°C,"reduction with vs without PCM, end of 0.5C",Sec 3.2,drop,0.5,0.2,sim,"difference with vs without PCM, not a peak temperature"
+02-27_Peng_2022,3,1,°C,"reduction with vs without PCM, end of 1C",Sec 3.2,drop,1,1,sim,"difference with vs without PCM, not a peak temperature"
+02-27_Peng_2022,4,2,°C,"reduction with vs without PCM, end of 2C",Sec 3.2,drop,2,2,sim,"difference with vs without PCM, not a peak temperature"
+02-27_Peng_2022,5,>50 / >60,°C,"2C discharge/2C charge, 10 min rest, cycle 1 / after cycle 2",Sec 3.4,fix,cycle,50,sim,discharge-charge cycling; peak may include 2C charging
+02-27_Peng_2022,6,<50 / <55,°C,"2C discharge/1C charge, 30 min rest, cycle 1 / later cycles",Sec 3.4,fix,cycle,50,sim,discharge-charge cycling with 1C charge; bound value
+02-30_Saudi_2025,11,41.5,°C,"4-cell module, natural convection, exp",Section 3.9,fix,1,41.5,exp,"module cycled at 0.5C charge, 1C discharge"
+02-30_Saudi_2025,12,32.3,°C,"4-cell module, pure RT-35 HC, exp",Section 3.9,fix,1,32.3,exp,"module cycled at 0.5C charge, 1C discharge"
+02-30_Saudi_2025,13,29.7,°C,"4-cell module, RT-35 HC + 12 % EG (~28 % reduction vs natural), exp",Section 3.9,fix,1,29.7,exp,"module cycled at 0.5C charge, 1C discharge"
+03-05_Zhang_2021,6,57.3,°C,"cell 2 peak, original PLH-BTMS, TR",Sec 4.3.2,drop,NA,57.3,sim,"thermal runaway propagation case, abuse condition"
+03-05_Zhang_2021,7,114.96,°C,"cell 2 peak, PL-BTMS, TR",Sec 4.3.2,drop,NA,114.96,sim,"thermal runaway propagation case, abuse condition"
+03-05_Zhang_2021,8,145.54,°C,"cell 2 peak, optimized PLH-BTMS, TR",Sec 4.3.2,drop,NA,145.54,sim,"thermal runaway propagation case, abuse condition"
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,16,"58.2, 52.6, 50.6",°C,"ILC exp 3C charge, Fluid A, 25 °C, 1/1.5/2 L/min",Sec 3.3 Fig 11a,drop,3,58.2,exp,temperature during 3C charging
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,18,29,%,Tmax reduction ILC vs CPC at high rate (up to),Abstract,drop,NA,NA,na,"percentage reduction, not a temperature"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,1,46.1,°C,"2C, Tamb 25 °C, 5 L/min, config A",Sec 3.1 Fig 9a,drop,2,46.1,exp,"2C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,2,40.1,°C,"2C, 25 °C, 10 L/min (13.23% lower)",Sec 3.1 Fig 11,drop,2,40.1,exp,"2C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,3,55.7,°C,"3C, 25 °C, 5 L/min",Sec 3.1 Fig 12a,drop,3,55.7,exp,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,4,49.8,°C,"3C, 25 °C, 10 L/min (10.59% lower)",Sec 3.1 Fig 13,drop,3,49.8,exp,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,5,49.5,°C,"2C, Tamb 40 °C, 5 L/min",Sec 3.2 Fig 14b,drop,2,49.5,exp,"2C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,6,43.8,°C,"2C, 40 °C, 10 L/min",Sec 3.2,drop,2,43.8,exp,"2C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,7,62.1,°C,"3C, 40 °C, 5 L/min",Sec 3.2,drop,3,62.1,exp,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,8,58.4,°C,"3C, 40 °C, 10 L/min, config A",Sec 3.2,drop,3,58.4,exp,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,9,55.3,°C,"config K all-inlet/all-outlet, 3C, 40 °C, 10 L/min",Sec 3.3 Fig 17,drop,3,55.3,exp,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,10,55.4,°C,"fully open config, 3C, 40 °C, 10 L/min","Abstract, Conclusions",drop,3,55.4,exp,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,11,57.6,°C,"staged natural-to-forced strategy, 2C, 40 °C (peak 56.9 after activation at 55 °C, ~800 s)",Sec 3.4,drop,2,57.6,exp,"2C fast charging, not discharge"
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,4,40.9,°C,"2C discharge, center cell middle T5",Sec 4.3,drop,2,40.9,exp,"local node, not module maximum"
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,5,40.4,°C,"2C discharge, center cell top T11",Sec 4.3,drop,2,40.4,exp,"local node, not module maximum"
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,6,29.6,°C,charge 0.3C,Sec 4.4.1,drop,0.3,29.6,exp,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,7,31.8,°C,charge 0.5C,Sec 4.4.1,drop,0.5,31.8,exp,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,8,35.4,°C,charge 0.75C,Sec 4.4.1,drop,0.75,35.4,exp,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,9,37.4,°C,charge 1C,Sec 4.4.1,drop,1,37.4,exp,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,15,34.0–35.6,°C,"1C charge, ambient 15 to 30 °C",Sec 4.4.2,drop,1,34.0,exp,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,17,37.1,°C,"0.75C charge, battery-level fill",Sec 4.4.3,drop,0.75,37.1,exp,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,18,35.4,°C,"0.75C charge, tank-level fill",Sec 4.4.3,drop,0.75,35.4,exp,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,19,38.5,°C,"cyclic test, 1C charge",Sec 4.6,drop,1,38.5,exp,charging temperature
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,9,43,°C,"66% SF33, 3 cycles 4C discharge-2C charge-10 s rest",Sec 3.6,fix,cycle,43,exp,dynamic 4C discharge/2C charge cycle profile
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,2,41,°C,"air, side cell",Sec 7,drop,1,41,exp,"side cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,3,39.3,°C,"air, corner cell",Sec 7,drop,1,39.3,exp,"corner cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,5,35.4,°C,"100% immersion, side cell",Sec 7,drop,1,35.4,exp,"side cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,6,34,°C,"100% immersion, corner cell",Sec 7,drop,1,34,exp,"corner cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,10,40.5,°C,"25% immersion, side cell",Sec 7,drop,1,40.5,exp,"side cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,11,39.8,°C,"25% immersion, corner cell",Sec 7,drop,1,39.8,exp,"corner cell, not module maximum"
+09-01_Xiang_2025,3,39.64,%,reduction TO(3C-9C) vs TO(3C) design,Abstract,drop,NA,NA,sim,"percentage reduction, not a temperature"
+09-03_Fan_2026,1,304.45,K,"Battery 4, pure water, Re 600",Sec 4.2,drop,0.4,31.30,sim,"simulations run at 0.4C charging, not discharge"
+09-03_Fan_2026,2,303.72,K,"Battery 4, 5 wt% MPCS",Sec 4.2,drop,0.4,30.57,sim,"simulations run at 0.4C charging, not discharge"
+09-03_Fan_2026,3,~306.50,K,Re 300,Sec 4.5,drop,0.4,33.35,sim,"charging case; value approximate, read from figure"
+09-03_Fan_2026,4,301.71,K,"optimum 3 wt%, LCP3-Case2, Wc 8 mm, Re 1200",Abstract,drop,0.4,28.56,sim,"simulations run at 0.4C charging, not discharge"
+09-03_Fan_2026,5,2.74,K,reduction vs water baseline serpentine Re 600; dT reduced 0.63 K,Abstract,drop,0.4,NA,sim,"a temperature reduction, not a peak; charging case"
+09-06_Yang_2026,1,<40,°C,"heat pipe-liquid cold plate BTMS at 30 °C inlet, 2C",Section 4.2,drop,2,NA,sim,"only an upper bound below 40 °C, no value"
+09-06_Yang_2026,22,37.99,°C,"TOPSIS optimum, RSM predicted; actual 38.04, error 0.05",Table 14,fix,2,38.04,sim,37.99 is RSM prediction; simulated actual value 38.04
+09-07_Jishnu_2026,1,40.6,°C,"diamond and LVP, 0.5 g/s, water",Table 4,drop,5,40.6,sim,"cold plate temperature; only plate simulated, no battery"
+09-07_Jishnu_2026,2,41.47 to 30.29,°C,"LVP water, increasing flow",Section 6.2,drop,5,41.47,sim,"cold plate/fluid temperature, not battery"
+09-07_Jishnu_2026,3,41 to 30.29,°C,LVP 10% EG,Section 6.3,drop,5,41,sim,"cold plate temperature, approximate, not battery"
+09-07_Jishnu_2026,4,43.4 to 30.9,°C,LVP 30% EG,Section 6.3,drop,5,43.4,sim,"cold plate temperature, approximate, not battery"
+09-07_Jishnu_2026,5,47.8 to 32.2,°C,LVP 70% EG,Section 6.3,drop,5,47.8,sim,"cold plate temperature, approximate, not battery"
+09-07_Jishnu_2026,6,49 to 32.8,°C,LVP 90% EG,Section 6.3,drop,5,49,sim,"cold plate temperature, approximate, not battery"
+09-08_Khan_2026,3,10.26,°C,"reduction by fins (config B) vs A, 5C",Sec 4.2,drop,5,10.26,sim,"reduction value, not a peak temperature"
+09-08_Khan_2026,11,5,°C,"reduction 35 to 45 kg/h, 4C",Sec 4.4,drop,4,5,sim,"reduction value, not a peak temperature"
+09-08_Khan_2026,12,2.5,°C,"reduction 45 to 55 kg/h, 4C",Sec 4.4,drop,4,2.5,sim,"reduction value, not a peak temperature"
+09-08_Khan_2026,17,2.8,°C,"reduction with triangular bluff body, 4C, 45 kg/h, 25 °C",Sec 4.7,drop,4,2.8,sim,"reduction value, not a peak temperature"
+09-10_Bianco_2026,2,25.63 / 34.14,°C,metal spreader IC-CF / TO,Table 7,drop,5,25.63,sim,"metal spreader temperature, not battery"
+09-12_Zhang_2026,7,13.9 / 5.9,%,reduction vs parallel at 0.5C / 1C,Abstract,drop,0.5,NA,sim,"percentage reduction, not a peak temperature"
+09-12_Zhang_2026,8,2.93,°C,reduction vs parallel plates; dP reduced 26%,Conclusions,drop,NA,2.93,sim,"reduction value, not a peak temperature"
+09-13_Ba_2026,1,-40.9,%,"max temp rise, TOCP R134a vs SFCP",Fig 15c,drop,3,NA,sim,"percentage reduction of rise, not a peak temperature"
+09-13_Ba_2026,2,-31.7,%,"max temp rise, PFCP R134a vs SFCP",Fig 15c,drop,3,NA,sim,"percentage reduction of rise, not a peak temperature"
+09-13_Ba_2026,3,+68,%,"max temp rise, water cases",Fig 15c,drop,3,NA,sim,"percentage increase of rise, not a peak temperature"
+09-14_Zhang_2026,4,124.43,°C,"no cooling, NEDC, Tamb 25 °C","Sec 3.3, Fig 16",drop,cycle,124.43,sim,above 80 °C P2D validity; paper calls such values non-physical
+09-14_Zhang_2026,5,131.86,°C,"no cooling, NEDC, Tamb 30 °C",Sec 3.3,drop,cycle,131.86,sim,above 80 °C P2D validity; paper calls such values non-physical
+09-14_Zhang_2026,6,138.98,°C,"no cooling, NEDC, Tamb 35 °C (model trend, P2D invalid >80 °C)","Sec 3.3, Abstract",drop,cycle,138.98,sim,paper states value is not real physical behavior
+09-19_Tahiragaoglu_2026,1,51.54,°C,"no cold plate, charge 285 A, Tamb 30 C",Table 8,drop,1.3,51.54,exp,"charging temperature, not discharge"
+09-19_Tahiragaoglu_2026,3,47.19,°C,"CP1, 25 C coolant, charge 285 A",Table 8,drop,1.3,47.19,exp,charging temperature
+09-19_Tahiragaoglu_2026,4,44.63,°C,"CP2, 25 C coolant, charge 285 A",Table 8,drop,1.3,44.63,exp,charging temperature
+09-19_Tahiragaoglu_2026,5,43.22,°C,"CP1, 15 C, charge 285 A",Table 8,drop,1.3,43.22,exp,charging temperature
+09-19_Tahiragaoglu_2026,6,41.64,°C,"CP2, 15 C, charge 285 A",Table 8,drop,1.3,41.64,exp,charging temperature
+09-19_Tahiragaoglu_2026,7,41.20,°C,"CP1, 5 C, charge 285 A",Table 8,drop,1.3,41.20,exp,charging temperature
+09-19_Tahiragaoglu_2026,8,39.18,°C,"CP2, 5 C, charge 285 A",Table 8,drop,1.3,39.18,exp,charging temperature
+09-19_Tahiragaoglu_2026,9,47 / 44.5,°C,CP1 / CP2 25 C coolant (prose),Sec 3.1,drop,1.3,47,exp,charging temperature
+09-19_Tahiragaoglu_2026,11,36.28,°C,CP1 15 C charge 175 A,Table 10,drop,0.8,36.28,exp,charging temperature
+09-19_Tahiragaoglu_2026,14,34.91,°C,CP2 15 C charge 175 A,Table 10,drop,0.8,34.91,exp,charging temperature
+09-19_Tahiragaoglu_2026,16,29.17 / 14.93,°C,"no cooling charge/discharge, Tamb 0 C, 285 A",Table 12,drop,1.3,29.17,exp,first bundled value is charging
+09-19_Tahiragaoglu_2026,17,26.91 / 14.46,°C,"CP2 5 C coolant charge/discharge, Tamb 0 C (dT 1.25/0.83 C)",Table 12,drop,1.3,26.91,exp,first bundled value is charging
+09-19_Tahiragaoglu_2026,18,27.77 / 15.91,°C,"CP2 15 C charge/discharge, Tamb 0 C (dT 1.26/0.68 C)",Table 12,drop,1.3,27.77,exp,first bundled value is charging
+09-19_Tahiragaoglu_2026,19,32.63 / 17.65,°C,"CP2 25 C charge/discharge, Tamb 0 C (dT 1.45/0.38 C)",Table 12,drop,1.3,32.63,exp,first bundled value is charging
+09-21_Hmidi_2026,1,3.75,°C,reduction 0.001 to 0.005 kg/s (abstract; 3.76 °C in text at 4C),Abstract,drop,4,3.75,sim,"temperature reduction, not a peak temperature"
+09-21_Hmidi_2026,2,"0.39, 1.17, 2.36, 3.76",°C,reduction 0.001->0.005 kg/s at 1C/2C/3C/4C,Sec 5.2.1,drop,1,0.39,sim,"temperature reductions, not peak temperatures"
+1-s2.0-S0378775321004298-main,7,6.22,K,"reduction, optimal vs original",Abstract,drop,NA,6.22,sim,"temperature reduction, not a peak temperature"
+1-s2.0-S0735193322003311-main,2,<0.4,°C,"spread of Tmax across six flow cases, all >42 °C",Sec 4.1,drop,9,NA,sim,"spread between cases, not a peak temperature"
+1-s2.0-S0735193322003311-main,3,1.14,%,decrease with 16 mm channel width increase,Sec 4.3,drop,NA,NA,sim,"percentage decrease, not a peak temperature"
+1-s2.0-S0735193322003311-main,5,<0.2,°C,"spread across Al2O3 fractions, 9C",Sec 4.4,drop,9,NA,sim,"spread across fractions, not a peak temperature"
+1-s2.0-S0735193322003311-main,7,21,%,reduction Case 1 vs conventional liquid BTMS,Abstract/Conclusion,drop,NA,NA,sim,"percentage reduction, not a peak temperature"
+1-s2.0-S0735193325018949-main,3,308.54,K,"0 fins, charging",Section 5.1,drop,3,35.39,sim,value during charging phase
+1-s2.0-S0735193325018949-main,4,306.47,K,"3 fins, charging (below; 2.1 K reduction)",Section 5.1,drop,3,33.32,sim,value during charging phase
+1-s2.0-S1290072926008719-main,2,-0.51 / -1.39 / -2.84 / -4.71,K,reduction vs n=1 for n=2/3/4/5,Section 3.1,fix,8,51.61,sim,row gives reductions; n=2 Tmax 325.27-0.51 K
+1-s2.0-S1290072926008719-main,6,323.05 / 323.00,K,"optimum W=5, H=3.9 mm, GPR / sim",Table 5,fix,8,49.85,sim,323.05 K is GPR prediction; simulation gives 323.00 K
+1-s2.0-S135943112301788X-main,6,35.63 / 35.62 / 35.61,°C,"NSGA-II / MOPSO / DRL, training results",Table 10,drop,4,35.63,sim,"surrogate neural network training predictions, not verified simulation"
+1-s2.0-S135943112301788X-main,7,-0.33 (2.1%),°C,DRL vs initial system,"Abstract, Conclusions",drop,4,NA,sim,"a temperature reduction, not a peak temperature"
+1-s2.0-S1359431124012675-main,7,6.26,K,"reduction vs baseline, best single-objective",Abstract / Sec 4.6,drop,3,NA,sim,"a temperature reduction, not a peak temperature"
+1-s2.0-S1359431124014947-main,1,30.1,°C,"baseline, end of 1200 s charge, sim",Sec 3.1,drop,NA,30.1,sim,"temperature during charging, not discharge"
+1-s2.0-S1359431124014947-main,2,27.83,°C,"optimal design (T0 22 °C, d 3.9 mm, Vm 0.03 kg/s, 90°, 1.8C)",Table 3,drop,1.8,27.83,sim,"temperature during charging, not discharge"
+1-s2.0-S1359431124014947-main,3,30.14,°C,baseline,Table 3,drop,NA,30.14,sim,"temperature during charging, not discharge"
+1-s2.0-S1359431124014947-main,4,28.4,°C,abstract bound for optimised design,Abstract,drop,1.8,28.4,sim,"charging case; abstract bound, not a reported peak"
+1-s2.0-S1359431124021422-main,1,0.53,K,"reduction Cantor fractal fin vs rectangular fin, 4C",Abstract / Conclusions,drop,4,NA,sim,"a temperature reduction, not a peak temperature"
+1-s2.0-S1359431124021422-main,2,0.14 / 0.08,K,reduction as n goes 1->2 and 2->3,Sec 5.1,drop,4,NA,sim,"temperature reductions between fractal numbers, not peaks"
+1-s2.0-S1359431124021422-main,6,308.75,K,phi_II = 0.75 (maximum),Sec 5.2.2,fix,4,35.60,sim,C-rate 4C implied by baseline condition
+1-s2.0-S1359431125019015-main,1,40,°C,"battery approaches ~40 °C at 4C discharge; tests at 2C, 3C, 4C","Sec 3.3, Fig 8",drop,4,40,exp,"approximate value read from Fig 8 only, no exact number"
+1-s2.0-S2352152X24020206-main,1,45,°C,"NTGK validation, exp, no external cooling",Section 2.2,fix,1,45,exp,"validation at 1C discharge, ambient 28 °C"
+1-s2.0-S2352152X24020206-main,2,43.97,°C,"NTGK validation, sim, no external cooling",Section 2.2,fix,1,43.97,sim,"validation at 1C discharge, ambient 28 °C"
+1-s2.0-S2352152X24020206-main,3,39.7,°C,"indirect liquid only, p=6, x=5 mm, m=0.2 kg/s, sim","Section 3.1, Fig 5",fix,1,39.7,sim,"1C discharge, inlet 7 °C, ambient 20 °C"
+1-s2.0-S2352152X24027981-main,1,316.52,K,"Case0 initial: 10 mm, 6 mm, 0.100 m/s, sim",Table 8,fix,3,43.37,sim,"CFD dataset at 3C, inlet 25 °C; K converted"
+1-s2.0-S2352152X24027981-main,2,316.30,K,"Case1 opt: 10.47 mm, 7.95 mm, 0.080 m/s",Table 8,fix,3,43.15,sim,"CFD/optimised case at 3C, inlet 25 °C; K converted"
+1-s2.0-S2352152X24027981-main,3,316.20,K,"Case2: 10.42 mm, 7.98 mm, 0.095 m/s",Table 8,fix,3,43.05,sim,"CFD case at 3C, inlet 25 °C; K converted"
+1-s2.0-S2352152X24027981-main,4,315.84,K,"Case3: 10.44 mm, 7.99 mm, 0.169 m/s",Table 8,fix,3,42.69,sim,"CFD case at 3C, inlet 25 °C; K converted"
+1-s2.0-S2352152X24027981-main,7,50,°C,"exp, 3C, 0.08 m/s, within (ΔT within 5 °C)",Sec 4.5,drop,3,50,exp,"'maintained within 50 °C' is a bound, not measured peak"
+1-s2.0-S2451904923004225-main,9,333.1095,K,"GA-SVM predicted, GA geometry",Sec 3.4.1,drop,5,59.96,sim,"GA-SVM surrogate prediction, not a computed cell temperature"
+11-03_Wenping_2025,2,+0.08,K,Case 1 vs Case 0,Sec 4.1,fix,5,51.92,sim,Row gives delta; absolute 324.99+0.08 = 325.07 K
+11-03_Wenping_2025,3,-0.69,K,Case 2 bionic petal vs Case 0; fin/PCM volume ratio 0.2049,Sec 4.1,fix,5,51.15,sim,Row gives delta; absolute 324.99-0.69 = 324.30 K
+11-03_Wenping_2025,5,-3.77,K,Case 3 (40° inner arc) vs Case 2; fin/PCM volume ratio 0.2460,Sec 4.2,fix,5,47.38,sim,Row gives delta; Case 3 absolute 320.53 K
+11-03_Wenping_2025,6,-0.34,K,Case 4 (+6 meridian straight fins) vs Case 3; volume ratio 0.2974,Sec 4.3,fix,5,47.04,sim,Row gives delta; Case 4 approx 320.19 K
+11-03_Wenping_2025,7,320.07 (predicted) / 320.08 (simulated),K,Case 5; relative error 0.0031 %,Table 7,fix,5,46.93,sim,"Use simulated 320.08 K, not surrogate prediction"
+11-03_Wenping_2025,8,-4.91,K,Case 5 vs Case 0; -0.11 K vs Case 4; volume ratio 0.3045,Sec 4.4.3,fix,5,46.93,sim,Row gives delta; Case 5 absolute 320.08 K
+11-06_Kursuncu_2025,1,42.0,°C,"Air BTMS, 1.72C charging",Sec 3.2,drop,1.72,42.0,exp,"Value measured during charging, not discharge"
+11-07_Rana_2025,1,28.68,°C,"best: PCM-28, 25 °C, 3C; reduction 15.82 °C (35.5 %)",Table 6,drop,3,28.68,sim,"Body says Tavg,max (maximum average), simulated; Table 6 mislabels Tmax"
+Lokhande 2023,5,324,K,"mini-chamber, all PCMs, 3C and 4C (below)","Section 4.2, Fig 9",drop,4,50.85,sim,"Upper bound 'below 324 K' only, not a reported peak"
+Lokhande 2024,5,337,K,"RT-35 block 2 mm, full melt near 60 % DOD, 4C",Section 4.1,drop,4,63.85,sim,"From average temperature curve (Fig 9b), not maximum"
+Lokhande 2024,7,322,K,"three-segment block, average within, 4C",Conclusions,drop,4,48.85,sim,"Stated as average system temperature, not peak"
+Lokhande 2025 ATE,1,63,°C,"natural convection, 3C charge, 35 °C, T1 exp",Sec 5.1,drop,NA,63,exp,"Measured during 3C charging, not discharge"
+Lokhande 2025 ATE,2,51.5,°C,"PCM in mini-cavity 1, OM-42 only, 3C",Sec 5.3,drop,NA,51.5,exp,PCM temperature during charging
+Lokhande 2025 ATE,3,45.5,°C,"PCM in mini-cavity 18, OM-42 only, 3C",Sec 5.3,drop,NA,45.5,exp,PCM temperature during charging
+Lokhande 2025 ATE,4,59.5,°C,"segmented OM-46/OM-42 mini-cavity, 3C, 35 °C",Sec 5.3,drop,NA,59.5,exp,Cell temperature during 3C charging
+Lokhande 2025 ATE,5,64,°C,"PCM mini-cavity alone, 3C",Sec 5.4,drop,NA,64,exp,Cell temperature during 3C charging
+Lokhande 2025 ATE,6,57.25,°C,"hybrid 0.234 m/s, cell stays below",Sec 5.4,drop,NA,57.25,exp,Cell temperature during 3C charging
+Lokhande 2025 ATE,7,68,°C,"segmented PCM only, ambient 37 °C, T1 (above)",Sec 5.4,drop,NA,68,exp,Cell temperature during 3C charging
+Lokhande 2025 ATE,8,62.5,°C,"hybrid 0.08 m/s, 37 °C",Sec 5.4,drop,NA,62.5,exp,Cell temperature during 3C charging
+Lokhande 2025 ATE,9,58.25,°C,"hybrid 0.234 m/s, 37 °C",Sec 5.4,drop,NA,58.25,exp,Cell temperature during 3C charging
+Lokhande 2025 ATE,10,59.75,°C,"0.08 m/s, Sec 5.5",Sec 5.5,drop,NA,59.75,exp,Cell temperature during 3C charging
+Lokhande 2025 ATE,11,56.5,°C,0.234 m/s,Sec 5.5,drop,NA,56.5,exp,Cell temperature during 3C charging
+Lokhande 2025 ATE,12,64.5,°C,"sim segmented PCM, 37 °C","Sec 5.6, Fig 17",drop,NA,64.5,sim,"Simulated 3C charging, not discharge"
+Lokhande 2025 ATE,13,60.5,°C,"sim hybrid 0.08 m/s, cell at 1200 s (cooling system 54.5 °C)",Sec 5.6,drop,NA,60.5,sim,"Simulated 3C charging, not discharge"
+Lokhande 2025 ATE,14,58.5,°C,sim hybrid 0.234 m/s,Sec 5.6,drop,NA,58.5,sim,"Simulated 3C charging, not discharge"
+Lokhande 2025 ATE,15,60,°C,"cycling 3C charge/0.5C discharge, cycles 1–20",Sec 5.7,drop,NA,60,exp,Peak occurs during 3C charging phase of cycles
+Lokhande 2025 ATE,16,50–55,°C,cycling 2C charge/1C discharge,Sec 5.7,drop,NA,50,exp,Peak occurs during 2C charging phase
+Lokhande 2025 ATE,17,58.2,°C,"S1 trigger 50 °C, 0.08 m/s; dT cell-PCM 6.4, 4.8 W",Table 4,drop,NA,58.2,exp,Pump-trigger tests during charging
+Lokhande 2025 ATE,18,60.1,°C,"S2 trigger 55 °C, 0.08 m/s; dT 8.1, 3.2 W",Table 4,drop,NA,60.1,exp,Pump-trigger tests during charging
+Lokhande 2025 ATE,19,54.3,°C,"S3 trigger 55 °C, 0.234 m/s; dT 5.2, 5.6 W",Table 4,drop,NA,54.3,exp,Pump-trigger tests during charging
+Lokhande 2025 ATE,20,61.8,°C,"S4 trigger 60 °C, 0.234 m/s; dT 9.5, 4.9 W",Table 4,drop,NA,61.8,exp,Pump-trigger tests during charging
+Lokhande 2025 ATE,21,3,°C,"reduction of Tmax by OM-42 mini-cavity vs natural conv (Tavg 2.75 °C), 3C 35 °C, limit 59 °C",Conclusions,drop,NA,3,exp,"Temperature reduction, not peak; also charging"
+Lokhande 2025 ATE,22,56,°C,"hybrid segmented, 3C, 37 °C, 0.234 m/s",Conclusions,drop,NA,56,exp,Cell temperature during 3C charging
+Lokhande 2025 ICHMT,3,330,K,variable velocity (Re 10/30/80 channels) limit,Sec 4.3,fix,4,56.85,sim,Variable velocity results given at 4C; inlet 300 K
+Lokhande 2025 ICHMT,4,312,K,"delayed cooling 2C (continuous <306 K), pump <5 min",Sec 4.3,fix,2,38.85,sim,2C delayed cooling; inlet water 300 K per table
+Lokhande 2025 JPS,1,<42,°C,"natural air, 1C charge, exp",Sec 4.1,drop,NA,42,exp,"Peak during 1C charging, bound not value"
+Lokhande 2025 JPS,2,<46,°C,"natural air, 2C charge, exp",Sec 4.1,drop,NA,46,exp,"Peak during 2C charging, bound not value"
+Lokhande 2025 JPS,3,>55,°C,"natural air, 3C charge, exp",Sec 4.1,drop,NA,55,exp,Peak during 3C charging
+Lokhande 2025 JPS,4,55,°C,"mini-cavity PCM depth 2 mm, 3C, sim",Sec 4.1 Fig 3c,drop,NA,55,sim,"Simulated 3C charging, not discharge"
+Lokhande 2025 JPS,5,51.5,°C,"PCM depth 3 mm, 3C, sim (6.36 % lower)",Sec 4.1 Fig 3c,drop,NA,51.5,sim,"Simulated 3C charging, not discharge"
+Lokhande 2025 JPS,6,49,°C,"PCM depth 5 mm, 3C, sim (10.91 % lower)",Sec 4.1 Fig 3c,drop,NA,49,sim,"Simulated 3C charging, not discharge"
+Lokhande 2025 JPS,7,46,°C,"PCM depth 7 mm, 3C, sim (16.36 % lower)",Sec 4.1 Fig 3c,drop,NA,46,sim,"Simulated 3C charging, not discharge"
+Lokhande 2025 JPS,8,60,°C,"PCM block, 3C end of charge",Sec 4.2,drop,NA,60,exp,PCM block system temperature during 3C charging
+Lokhande 2025 JPS,9,47.5 / 45,°C,"OM-46 mini-cavity T1/T2, no melting",Sec 4.2,drop,NA,47.5,exp,Cell temperature during 3C charging
+Lokhande 2025 JPS,10,<50,°C,"all mini-cavity PCMs, 2C",Sec 4.2,drop,NA,50,exp,"2C charging, bound only"
+Lokhande 2025 JPS,11,49,°C,"PCM mini-cavity, cycling 3C",Sec 4.3 Fig 7d,drop,NA,49,exp,Peak during 3C charging cycles
+Lokhande 2025 JPS,12,~54–54.5,°C,"PCM blocks, 3C",Conclusions,drop,NA,54,exp,"3C charging, approximate range"
+Lokhande 2025 JPS,13,50.75,°C,"OM-37 mini-cavity, 3C (8.15 % vs nat conv)",Conclusions,drop,NA,50.75,exp,Peak during 3C charging
+Lokhande 2025 JPS,14,51.25,°C,"OM-42 mini-cavity, 3C (7.24 %)",Conclusions,drop,NA,51.25,exp,Peak during 3C charging
+Lokhande 2025 JPS,15,52.25,°C,"OM-46 mini-cavity, 3C (5.43 %; abstract 5.34 %)",Conclusions / Abstract,drop,NA,52.25,exp,Peak during 3C charging
+Lokhande 2025 JPS,16,<52,°C,segmented OM-37/OM-42 mini-cavity,Abstract,drop,NA,52,exp,"Charging peak, bound only"
+s10973-026-16096-w,7,42.8,°C,ANN-PSO optimum predicted (2C),Table 11,fix,2,42.8,sim,"ANN-PSO model prediction, not measured; 10 mm PCM, 2.2 m/s air"

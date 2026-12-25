@@ -2,7 +2,8 @@
 reporting completeness, validation) and the point files read by fig02_cluster_cooling.py.
 
 Usage: python cooling_stats.py [datapoints.csv papers.csv out_dir]
-Uses every cooling folder of the database (cold plate, PCM, immersion, mixed and ML-BTMS studies).
+Uses every cooling folder of the database; peak temperatures of the studies checked paper by paper
+are taken from tmax_verified.csv.
 """
 import json, re, sys
 from pathlib import Path
@@ -80,8 +81,29 @@ def group(p):
 
 
 cool = L.folder.isin(COOL)
+# peak temperatures checked paper by paper (tmax_verified.csv): rows are numbered in database order within each paper
+L["vrow"] = np.where(L.Q == "Tmax", L.groupby(["paper", L.Q == "Tmax"]).cumcount() + 1, 0)
+VP = LP.parent / "tmax_verified.csv"
+VER = pd.read_csv(VP, keep_default_na=False) if VP.exists() and SNAP != "v1" else None
 T = L[cool & (L.Q == "Tmax") & L.v1.notna() & ~L.unit.str.contains("%")].copy()
 T["TC"] = [toC(v, u) for v, u in zip(T.v1, T.unit)]
+if VER is not None:
+    vk = VER.set_index(["paper", "row"])
+    def _fl(x):
+        try:
+            return float(x)
+        except ValueError:
+            return np.nan
+    keep, tc, cr = [], [], []
+    for p_, r_, t0, c0 in zip(T.paper, T.vrow, T.TC, T.crate2):
+        if (p_, r_) in vk.index:
+            v = vk.loc[(p_, r_)]
+            ok = v.verdict in ("ok", "fix") and not v.bound and not np.isnan(_fl(v["T"]))
+            keep.append(ok); tc.append(_fl(v["T"]) if ok else t0)
+            cr.append(_fl(v["C"]) if ok else np.nan)
+        else:
+            keep.append(True); tc.append(t0); cr.append(c0)
+    T["TC"] = tc; T["crate2"] = cr; T = T[keep]
 T = T[(T.TC > 15) & (T.TC < 120)]
 D = L[cool & (L.Q == "dTmax") & L.v1.notna() & ~L.unit.str.contains("%")].copy()
 D["dT"] = D.v1
@@ -100,7 +122,8 @@ def dp_in(s):
 T["dP_cond"] = T.conditions.map(dp_in)
 for X in (T, D, Pp):
     X["ctype"] = X.paper.map(ctype)
-T["cbin"] = pd.cut(T.crate2, [0, 1.01, 2.01, 3.01, 5.01, 20], labels=["≤1C", "2C", "3C", "4–5C", ">5C"])
+T["cbin"] = pd.cut(T.crate2, [0, 1.01, 2.01, 3.01, 5.01, 8.01] if VER is not None else [0, 1.01, 2.01, 3.01, 5.01, 20],
+                   labels=["≤1C", "2C", "3C", "4–5C", "6–8C" if VER is not None else ">5C"])
 T[["paper", "folder", "ctype", "value", "unit", "TC", "crate2", "cbin", "dP_cond", "conditions", "where"]].to_csv(OUT / "cooling_Tmax_points.csv", index=False)
 D[["paper", "folder", "ctype", "value", "unit", "dT", "crate2", "conditions", "where"]].to_csv(OUT / "cooling_dT_points.csv", index=False)
 Pp[["paper", "folder", "ctype", "value", "unit", "Pa", "conditions", "where"]].to_csv(OUT / "cooling_dP_points.csv", index=False)
@@ -113,7 +136,7 @@ M = M[M.grp.notna()]
 M.reset_index().to_csv(OUT / "cooling_reporting_by_study.csv", index=False)
 cpp = M[M.grp.isin(["Cold plate", "PCM"])] if SNAP == "v1" else M
 
-TT = T[T.crate2.notna()]
+TT = T[T.crate2.notna() & T.cbin.notna()]
 Dd = D[(D.dT > 0) & (D.dT < 40)]
 W = T[T.dP_cond.notna()]
 k = W.groupby("paper").size()

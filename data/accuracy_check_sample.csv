@@ -1,0 +1,221 @@
+folder,paper,Q,value,unit,conditions,where,rid,id,value_ok,quantity_ok,unit_ok,conditions_ok,note,quote,status
+mlb,s10973-026-16179-8,MAE,10.208,°C,"SVR, Tmax",Table 9,6206,r6206,yes,yes,yes,yes,,Tmax SVR 0.494 12.775 °C 10.208 °C,read
+ageing,04-04_Preger_2020,other,10,%,RTE variation among fresh cells with conditions; decreases over 5% with ageing,Conclusions,3519,r3519,unclear,unclear,yes,unclear,,RTEs dropping 5%–10% for an increase,read
+imm,07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,other,7,kW,chiller rated capacity,Sec 3.2 Table 4,6761,r6761,unclear,unclear,unclear,unclear,,,read
+ageing,04-09_Liu_2019,RMSE,0.2350,Ah,Model A multi-step Case 6,Table III,3665,r3665,yes,yes,yes,yes,,"ME, MAE and RMSE are 0.3919Ah, 0.2115Ah and 0.2350Ah",read
+cp2,09-03_Fan_2026,density,2153.6,kg/m3,"battery; k 1.8 (y), 21 (x,z) W/mK",Table 2,7286,r7286,yes,yes,yes,yes,,"Battery 2153.6 1198.34 1.8 (y), 21 (x, z)",read
+cold_plate,01-05_Qian_2016,Re,<2300,-,laminar,Section 2.1,120,r120,yes,yes,yes,yes,,maximum Reynolds number was less than 2300,read
+ml,03-04_Wang_2023,MAE,0.2368 / 2.5750 / 0.2238,K,"unseen Case5 298.15 K-2.5C-1 m/s, BP/RBF/Elman; MSE 0.0988/6.8935/0.0872",Table 5,2879,r2879,yes,yes,unclear,yes,,298.15 K-2.5C-1 m/s (Case5) 0.0988 6.8935 0.0872,read
+tr,05-12_Abada_2018,cap_fade,10% ± 3%,%,after 75 days at 60 °C,Sec 2.2.1,4108,r4108,yes,yes,yes,yes,,75 (resp. 340) days of calendar ageing showed a capacity loss of 10% ± 3%,read
+imm,07-15_Experimental-study-on-the-effect-of-discharge-modes-and-cool,other,1.78,°C,"coolant T disparity in Area 3 across coolants, 4P",Sec 3.1,7039,r7039,yes,yes,yes,yes,,"At 4P rate, the temperature disparity in Area 3 is up to 1.78",read
+ml,03-11_Cheng_2020,dP,143.8519,Pa,"optimized, -8.44% (Table 9 lists 147.1102 for same option)",Table 10; Table 9,3090,r3090,yes,yes,yes,yes,,system pressure drop decreases from 157.1102 Pa to 143.8519 Pa,read
+ageing,04-01_Wang_2011,Ea,"29,500",J mol-1,"6C, B 12,000, z 0.56",Table 1,3425,r3425,yes,yes,yes,yes,,"Qloss = 12, 000 · exp( −29, 500/RT) · (Ah)0.56",read
+mlb,Machine_Learning-Assisted_Climate-Dependent_Assessment_of_Heat-Pump_Battery_Thermal_Management_for_Electric_Vehicles,other,2.4,-,interpolated HP heating COP at -5 °C,Section II.B,5896,r5896,yes,yes,yes,yes,,"At -5 °C, linear interpolation gives a heating COP of 2.4",read
+imm,07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,Tmax,29,%,Tmax reduction ILC vs CPC at high rate (up to),Abstract,6688,r6688,yes,yes,yes,yes,,reduces the maximum temperature by up to 29% relative to CPC,read
+mlb,1-s2.0-S0735193324005979-main,k_eff,0.13,W/m K,dielectric liquid,Table 1,4855,r4855,yes,yes,yes,yes,,k (W/m K) 2.6 0.13 16.3,read
+ageing,batteries-12-00135,MAE,7.75390,cycles,CNN,Table 6,3802,r3802,yes,yes,unclear,yes,,CNN 7.75390 10.80437 116.73,read
+sd2,11-09_Zeinali_2026,other,8.8,kgCO2e,"embodied GHG module, conventional Al; ~3.9 with low-carbon Al",Section 6.2,9803,r9803,yes,yes,yes,yes,,Subtotal ∼ 8.8 kgCO2e.,read
+imm,07-15_Experimental-study-on-the-effect-of-discharge-modes-and-cool,fraction,1.5 / 4.3,%,share of Qsum: chamber-environment exchange / chamber absorption,Sec 3.3,7045,r7045,yes,yes,yes,yes,,accounting for approximately 1.5 % and 4.3 % of the Qsum,read
+mlb,1-s2.0-S0735193325018949-main,infer_time,0.3329,ms/sample,ANN,Table 5,4972,r4972,yes,yes,yes,yes,,ANN 154.7749 0.3329,read
+sd,10-01_Bhattacharyya_2026,other,0.31 / 0.75 / 0.83,-,"COP Relay/PID/MPC, WMTC, 30 °C",Table 4,8606,r8606,yes,yes,yes,yes,,⟨COP⟩ 0.43 1.58 1.42 0.31 0.75 0.83,read
+ml,03-08_Fan_2021,Tmax,49.18,°C,bottom wall Tmax serpentine (text),Section 4.3.1 / Fig 16,3029,r3029,yes,yes,yes,unclear,,"three channel heat exchangers has a great difference (39.21 ◦C, 49.18 ◦C and 52.49 ◦C)",read
+mlb,1-s2.0-S135943112301788X-main,Tmax,35.57,°C,"DRL, verified (score 7.61, dT 3.62, AveT 32.87)",Table 11,5152,r5152,yes,yes,yes,yes,,DRL 7.61 35.57 3.62 32.87,read
+cold_plate,01-18_Wang_2021,Tmax,38.458,°C,scheme 4 l1.5 n11 α160; dT 9.331; dP 80.897 Pa,Table 5,604,r604,yes,yes,yes,unclear,,4 1 4 4 38.458 9.331 80.897,read
+mlb,Temperature_Prediction_of_Lithium-Ion_Batteries_for_Thermal_Management_Systems_Using_Graph_Convolutional_Networks,RMSE,0.0154,-,"GCN, 50 train cycles/50% split",Table I,5943,r5943,yes,yes,yes,yes,,50 0.0154 0.9996 13 min,read
+ageing,04-11_Zhou_2019,valid_err,5,%,"impedance amplitude fitting error bound, physics model with GA, 100 runs",Fig 5B,3727,r3727,yes,yes,yes,yes,,"The amplitude errors are within 5%, as shown in Fig. 5B",read
+tr,05-17_Das Goswami_2024,other,64,-,"selected batch size (32, 64, 128 tested)",Sec 3.3,4340,r4340,yes,yes,yes,yes,,a batch size of 64 was selected as the optimal choice,read
+mlb,1-s2.0-S0142727X26002432-main,dP,72.39 / 86.42 / 139.92,Pa,HSOD / SOD / SCD at Re 356.18,Section 5.4.2,4676,r4676,yes,yes,yes,yes,,"HSOD, SOD, and SCD were 72.39 Pa, 86.42 Pa, and 139.92 Pa",read
+pcm,02-29_Wu_2026,other,0.0320 / 0.1190 / 0.2338 / 0.3614,μJ/K,"energy per unit temperature drop, v = 0.005–0.020 m/s",Table 5,2518,r2518,yes,yes,yes,yes,,energy consumption per unit temperature drop increased from 0.0320 μJ/K–0.3614 μJ/K,read
+pcm,02-17x_Hussain_2016,other,31 and 24,%,"Tsurf reduction composite vs air and vs pure PCM, 2 C","Abstract, Conclusion",2162,r2162,yes,yes,yes,yes,,temperature reduction of 31% and 24% compared to natural air convection and pure PCM,read
+pcm,02-11_Hussain_2018,k_eff,0.19,W/(m.K),"pure paraffin, 25 °C",Section 5.2.1,1924,r1924,yes,yes,yes,unclear,,thermal conductivity of the pure paraﬃn wax used in this study is 0.19 W/(m.K),read
+cold_plate,01-24_Fu_2025,Tmax,33.56,°C,Tin 27.5 °C,Sec 3.2.2,1037,r1037,yes,yes,yes,yes,,"When coolant inlet temperature is 27.5 ◦C, the maximum cell temperature",read
+sd2,11-04_Hu_2026,Tmax,50.8,°C,"Grade I, s=3, v=3; dT 5.2; 83.8 g",Table 4,9490,r9490,yes,yes,yes,yes,,3.0 3.0 50.8 5.2 83.8,read
+imm,07-01_CFD-and-ANN-based-optimization-of-perforated-baff_2026_Inter,RMSE,0.0151,-,"256 nodes, 1 layer",Table 4,6331,r6331,yes,yes,unclear,yes,,256 1 0.0151 0.9746,read
+imm,07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,Tamb,-15,°C,"preheating test, open circuit, target -15 to 0 °C; Tin 25/35 °C immersion, 35 °C cold plate",Sec 3.4,6689,r6689,yes,yes,yes,yes,,comparative experiments were conducted at −15 ◦C on a battery module,read
+ml,03-08_Fan_2021,dP,140.253,Pa,"Pareto solution 11, predicted",Table 7,3008,r3008,yes,yes,yes,yes,,11 6 0.550 1.940 3.442 0.04 140.253,read
+cold_plate,01-19_Fan_2022,dP,181.75,Pa,"tree-like net, 15 g/s; Tmax 310.64 K; Tσ 0.99 K",Table 5,649,r649,yes,yes,unclear,unclear,,Tree-like net 181.75 310.64 0.99,read
+ageing,batteries-12-00135,MAE,9.13429,cycles,KNN k=5,Table 6,3798,r3798,yes,yes,unclear,unclear,,KNN 9.13429 12.07503 145.80629 0.64285,read
+imm,07-09_Experimental-investigation-of-a-localized-flow-control-strat,Tmax,30.10,°C,baseline Q 0.65 L/min and LFC TH=TL=29 °C,Table 5,6734,r6734,yes,yes,yes,yes,,Tmax ◦C 30.10 30.10 –,read
+mlb,1-s2.0-S2352152X25049904-main,other,~20,%,training efficiency improvement from PCA,Sec 4.1,5626,r5626,unclear,unclear,unclear,unclear,,,read
+mlb,s10765-026-03719-5,Qgen,3.17 × 10^4,W/m3,2C,Table 1,6015,r6015,yes,yes,yes,yes,,"Volumetric heat generation (2C), q̇v 3.17 × ­104 W·m−3",read
+cold_plate,01-04_Panchal_2017,Tin,"5, 15, 25",°C,water bath BC,Table 1,96,r96,yes,yes,yes,yes,,"isothermal water fluid bath was set to the desired cooling temperature or BCs of 5°C, 15°C, and 25°C",read
+cp2,09-04_Gong_2026,other,10,s,"time step adopted (180 steps, 1800 s 2C discharge)",Sec 2.2,7364,r7364,yes,yes,yes,yes,,180 total time steps (corresponding to a time-step size of 10 s),read
+mlb,s11581-026-07180-0,n_data,150,papers,"papers retained after screening (from ~400 candidates, 210 full-text)",Review methodology,6271,r6271,yes,yes,yes,yes,,150 papers were retained and form the basis,read
+cp2,09-13_Ba_2026,mesh,15 million,cells,"3D TOCP mesh, <3 % deviation vs finest","Sec 5.2, Fig 13",8086,r8086,yes,yes,yes,yes,,the mesh configuration with 15 million cells is adopted,read
+ageing,04-15_Zheng_2023,MAPE,0.00024,%,"SOH, LSTM, 80% training",Table 4,3780,r3780,yes,yes,yes,yes,,80% 0.00733 0.00024 0.00612,read
+cp2,09-06_Yang_2026,Tamb,"10, 20, 30, 40",°C,ambient study at 1.5C,Section 7.2,7587,r7587,unclear,unclear,unclear,unclear,,,read
+imm,07-05_Enhancing-energy-and-thermal-efficiency-of-single-phase-liqu,dTmax,13.10,K,forced air 8C,Sec 3.1,6500,r6500,yes,yes,yes,yes,,highest temperature difference of 13.10 K at an 8C discharge rate,read
+mlb,1-s2.0-S2352152X24020206-main,Tamb,28,°C,"simulation environment, validation; h 5 W/m2K",Section 2.2,5442,r5442,yes,yes,yes,yes,,simulation environment temperature to be constant at 28,read
+sd,10-02_Gu_2026,PCM_Tm,27/33,°C,RT31 solidus/liquidus,Table 1,8682,r8682,yes,yes,yes,yes,,"Solidus/Liquidus temperature, ◦C 27/33",read
+mlb,1-s2.0-S073519332500925X-main,R2,0.97333,-,"Tmax, ChOA, test (MSE 0.34845)",Table 4,4914,r4914,yes,yes,yes,yes,,ChOA 0.34845 0.1596 0.98658 0.97333,read
+cp2,09-11_Li_2025,latent,194.69,kJ/kg,95% paraffin,Table 4,7935,r7935,yes,yes,yes,yes,,95 % Paraffin 2227.5 1.361 194.69,read
+mlb,s11581-025-06785-1,other,184.86,Wh/kg,ED Case 3,Table 6,6262,r6262,yes,yes,yes,yes,,"Case 3 5.5e-5 0.56 28,000 0.16498 184.86",read
+cold_plate,01-25_Zhang_2022,other,1446 / 1859,s,recommended trigger times (cell 29 °C / 30 °C),Sec 3.4.2,1149,r1149,yes,yes,yes,yes,,time-point 1446 s (cell temperature 29 ◦C),read
+mlb,1-s2.0-S0017931023001771-main,other,"0.213, 0.216, 0.22",V,"lower average potential of aged pack, three inlet velocities",Section 4.1,4573,r4573,yes,yes,yes,yes,,"lower by 0.213 V, 0.216 V and 0.22 V",read
+pcm,02-30_Saudi_2025,Tmax,34.4,°C,"RT-35 HC + 12 % EG, exp",Section 3.7,2546,r2546,yes,yes,yes,unclear,,PCM RT 35 HC with 12 % EG recorded 34.4,read
+cp2,09-15_Huang_2026,other,140 x 65 x 6,mm,"initial aluminium LCP size, plates on both sides of cells",Sec 2.1,8173,r8173,yes,yes,yes,yes,,initial size of 140 mm × 65 mm × 6 mm,read
+cp2,09-09_Yang_2026,cp,2.5,kJ/kg K,cPCM,Table 2,7779,r7779,yes,yes,yes,yes,,Specific heat capacity cp/ (kJ/(kg⋅K)) – – 2.5,read
+imm,07-05_Enhancing-energy-and-thermal-efficiency-of-single-phase-liqu,other,3.15,%,"Tmax reduction Case 6 vs Case 1, 4C",Sec 3.2.1,6502,r6502,yes,yes,yes,unclear,,lowering it by 3.15 % compared to Case 1,read
+sd,10-04_Kwon_2026,dTmax,6.69,°C,I-type max,Abstract,8801,r8801,yes,yes,yes,yes,,maximum temperature difference of 6.69 ◦C among battery cells,read
+sd2,11-03_Wenping_2025,error,3.18 / 2.94,%,relative uncertainty of temperature at 3C / 4C,Sec 3.4,9425,r9425,yes,yes,yes,yes,,3C and 4C discharge rates were calculated to be 3.18 %,read
+cp2,09-17_Kong_2025,Re,500,-,optimal; 14.9% heat transfer gain vs Re 100 with 0.13% power increase,Abstract,8318,r8318,yes,yes,yes,yes,,optimal Reynolds number was identified at Re = 500,read
+mlb,s10973-023-12426-4,R2,0.994,-,k-NN cp (abstract; Table 3 gives 0.995),Abstract,6103,r6103,yes,yes,yes,yes,,0.997 and 0.994 for heat flow and specific heat,read
+imm,07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,dTmax,1.8,°C,100% immersion,"Sec 7, Fig 8",6955,r6955,yes,yes,yes,yes,,4.4 ◦C in air cooling to 1.8 ◦C in full immersion,read
+mlb,1-s2.0-S1359431125019015-main,other,0.76–0.95,°C,"battery T reduction Hx vs Sq, all conditions",Conclusions,5319,r5319,yes,yes,yes,yes,,battery tempera­ture 0.76–0.95 ◦C lower than Sq geometry,read
+mlb,1-s2.0-S073519332500925X-main,MAPE,2.6658,%,"dP, GA/ChOA, test",Table 4,4921,r4921,yes,yes,yes,yes,,slightly lower MAPE (2.1101 %) than GA (2.6658 %),read
+tr,05-06_Wilke_2016,other,20,cells,Pack 6 cells propagated over next 11 min,Section 3.2.1,3946,r3946,yes,yes,yes,yes,,propagation continued through a total of 20 cells,read
+mlb,s10765-026-03719-5,velocity,"1, 3, 5",m/s,inlet air velocity cases,Table 1,6010,r6010,unclear,unclear,unclear,unclear,,,read
+pcm,02-18_Huang_2020,dTmax,>12,°C,"centre LIB to wall paraffin, pure paraffin, normal",Sec 4.1 Fig 9,2192,r2192,yes,yes,yes,yes,,quite high (more than 12 ◦C ) for the case of paraffin cooling,read
+sd2,11-07_Rana_2025,Tavg,28.39 / 28.12 / 27.99,°C,"spacing 10/20/30 mm, 2C",Sec 5.2,9692,r9692,yes,yes,yes,yes,,"28.39 ◦C for 10 mm, 28.12 ◦C for 20 mm",read
+sd,10-13_Carvalho_2026,cp,2.18,kJ/kgK,dodecanoic acid,Table 1,9261,r9261,unclear,yes,yes,unclear,,𝑐𝑃 𝐶𝑀 2.18 𝑘𝐽,read
+ageing,04-09_Liu_2019,other,0.2847,Ah,"ME, Model A training Case 1 (100% DOD, 35℃)",Table II,3642,r3642,yes,yes,yes,unclear,,ME [Ah] 0.2847 0.2265 0.0808 0.3053,read
+mlb,1-s2.0-S2451904925008959-main,cell,"240 kWh battery pack, e-truck 37 t, 200 km range",-,GT-Suite 1D model,Table 2,5736,r5736,yes,unclear,yes,unclear,,battery pack with a total capacity of 240 kWh,read
+mlb,s10765-026-03719-5,cell,"Sanyo 18650 Li-ion cylindrical, NMC cathode",-,"lumped capacitance model, 20 cells (3x8 rectangular)","Sec 2.1, 2.4",6009,r6009,unclear,unclear,unclear,unclear,,,read
+cold_plate,01-07_Lan_2016,pump_power,8.71e-6 / 1.66e-6 / 1.66e-6 / 3.66e-7,W,"designs 1x4 / 1x8 / 2x4 / 4x4, 1C, 0.05 L/min",Table 3,195,r195,yes,yes,yes,yes,,1 by 4 41.8 8.71e-6 3.04,read
+pcm,02-22_Yang_2023,pump_power,7.26,J,D1 delayed 2C (-63.0%),Table 3,2309,r2309,yes,yes,yes,yes,,Delayed 130 40.11 7.26 −63.0%,read
+pcm,02-11_Hussain_2018,cp,1.6 / 1.8,J/(g.K),GcN/paraffin solid / liquid,Table 5,1936,r1936,yes,yes,yes,yes,,Graphene coated nickel/paraﬃn composite 1.6 1.8,read
+cold_plate,01-25_Zhang_2022,other,ΔP = 1.33G −0.393,-,linear fit of pressure drop vs mass flow,Conclusions,1153,r1153,yes,yes,yes,yes,,form of linearity (ΔP = 1.33G −0.393),read
+mlb,Deep-Learning-Based_Temperature-Field_Prediction_and_Optimization_for_Power_Battery_Thermal_Management_Systems,Tmax,50.3,degC,"optimized design, high-load",Fig 3 text,5854,r5854,yes,yes,yes,unclear,,reduces the peak temperature from 54.8 degC to 50.3 degC,read
+tr,05.24_Graichen_2023,Tmax,59,°C,"OC cell, #1* Tin 5 °C, no TR",Table 6,4524,r4524,yes,yes,yes,yes,,#1* 5 9 4.91 23.7 139,read
+cp2,09-19_Tahiragaoglu_2026,Tmax,47.19,°C,"CP1, 25 C coolant, charge 285 A",Table 8,8386,r8386,yes,yes,yes,unclear,,Pin fin 25 ◦C 285 A 47.19 ◦C,read
+tr,05-25_Jiang_2026,Tamb,25,°C,natural convection,Section 3.2.1,4471,r4471,yes,yes,yes,unclear,,"convective heat transfer coefficient, and 𝑇𝑎𝑚𝑏= 25 ◦C",read
+sd2,11-09_Zeinali_2026,k_eff,0.20,W/m·K,PCM28HC solid and liquid,Table 1,9747,r9747,yes,yes,yes,yes,,PCM28HC (liquid phase) 770 2000 0.20,read
+mlb,1-s2.0-S0017931023001771-main,other,"1.09, 0.81, 0.71 / 1.73, 1.25, 1.01",K,"Tmax / dTmax drop cycle 1, 1.0 mm cold plate",Section 4.2.2,4583,r4583,yes,yes,yes,yes,,"1.09 K, 0.81 K, 0.71 K and 1.73 K",read
+cold_plate,01-03_Panchal_2017,Crate,"1, 2",C,"discharge, CC; charge 1C CC-CV",Table 2,78,r78,unclear,unclear,unclear,unclear,,,read
+pcm,02-11_Hussain_2018,cp,0.8 / 1.1,J/(g.K),Ni foam / GcN foam solid,Table 5,1937,r1937,yes,yes,yes,yes,,Nickel foam 0.8 – Graphene coated nickel foam 1.1,read
+sd,10-06_Osaimi_2026,melt_time,546,s,"working time to 60 °C, natural convection only",Section 3.1,8908,r8908,yes,no,yes,unclear,"Battery working time without PCM, not a PCM melting time.",resulting in a battery working time of 546 s,read
+pcm,Lokhande 2024,valid_err,1.8 / 2.2,%,"average error vs Lee et al. exp, with / without PCM",Section 3,2618,r2618,yes,yes,yes,yes,,yielding consistent results with average errors of 1.8 % and 2.2 %,read
+tr,05-05_Feng_2016,prop_time,17,s,"average Di/i+1, TTR=130 °C (PE separator), whole module in 86 s, sim",Sec 6.1.1,3911,r3911,yes,yes,yes,yes,,average TR propagation time of Di/iþ1 ¼17 s,read
+cold_plate,01-37_Liu_2026,mesh,3 × 106,cells,adopted; 8 meshes 5e5–4e6 tested; Tmax diff <0.05 K between 3e6 and 4e6,Sec 2.3.2,1484,r1484,yes,yes,yes,yes,,approximately 3 × 106 hexahedral cells was adopted,read
+sd,10-05_Sharma_2023,h,15-350,W/m2·K,HP condenser h range,Section 3.1.1,8854,r8854,yes,yes,yes,yes,,coefficient (ℎ𝐻𝑃 ) ranging from 15 to 350 W/m2 K,read
+tr,05-04_Ren_2028,other,"267.6, 278.7, 283.8, 288.1",°C,peak T Cat-An at 5/10/15/20 °C/min,Table 4,3863,r3863,yes,yes,yes,yes,,5 255.0 296.8 267.6 304.6,read
+cold_plate,01-20_liu_2023,cp,1243,J/(kg K),battery effective,Sec 5,718,r718,yes,yes,yes,yes,,the specific heat capacity is 1243 J/(kg K),read
+cp2,09-06_Yang_2026,density,1655,kg/m3,heat pipe (equivalent solid),Table 2,7500,r7500,yes,yes,yes,yes,,Heat pipe 1655 910 2000,read
+sd,10-03_Afass_2025,other,"16,540 / 3676 / 0.222",mm3 / mm2 / mm-1,18650 volume / LSA / ratio,Table 4,8741,r8741,yes,yes,yes,yes,,"18650 16,540 3676 0.222",read
+cp2,09-01_Xiang_2025,melt_frac,15.9,%,parallel,Sec 4.2,7209,r7209,yes,yes,yes,yes,,compared to 15.9 % in the parallel design,read
+sd,10-08_Wu_2026,other,4-20,mm,"tilted fins distance FD (levels 4, 12, 20)","Table 1, Table 8",8985,r8985,yes,yes,yes,yes,,"Tilted fins distance, FD 4–20 mm",read
+cold_plate,01-32_Tong_2026,other,2.53,K,Tmax reduction 6°–20° vs straight,Abstract,1375,r1375,yes,yes,yes,yes,,corresponding to an absolute decrease of 2.53 K,read
+ml,03-05_Zhang_2021,k_eff,0.2 -> 1.4,W m-1 K-1,PCM conductivity original -> optimized (table prints W.m-2.K-1),Table 7,2899,r2899,yes,yes,yes,yes,,X1 ( W . m −2 . K −1 ) 0.2 1.4,read
+sd,10-07_Wu_2024,valid_err,<1,%,fl change time step 0.05 to 0.01 s,Sec 2.5,8948,r8948,unclear,unclear,unclear,unclear,,,read
+cp2,09-04_Gong_2026,dP,20.0,kPa,"proposed, 3C",Table 5,7410,r7410,yes,yes,yes,yes,,20.0 11.7 2.06 41.54,read
+tr,05-07_Kshetrimayum_2019,Tmax,above 1200,K,"single cell thermal runaway, no module cooling",Section 3.1,3978,r3978,yes,yes,yes,yes,,rapid increase of the battery temperature even above 1200 K,read
+mlb,A_Comparative_Study_of_Intelligents_Algorithms_for_Optimizing_Lithium-ion_Battery_Thermal_Management_Systems,n_data,138,papers,included after inclusion/exclusion criteria,Section II.C,5784,r5784,yes,yes,yes,yes,,138 studies were ultimately included for in-depth analysis,read
+mlb,1-s2.0-S0017931023008578-main,Tmax,46.7,°C,"uniform 6 m3/s (1.2 each), 15 °C; Cabinet 5 Module 4",Table 6,4628,r4628,yes,yes,yes,yes,,with a maximum temperature of 46.7 ℃,read
+imm,07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,dTmax,< 1.5,°C,"ethanol, 1C",Sec 3.3,6906,r6906,yes,yes,yes,yes,,The minimal thermal gradient (<1.5 ◦C between measurement points),read
+imm,07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,dTmax,5.43,K,Silicone oil,Table B.1,6442,r6442,yes,yes,yes,yes,,Silicone oil 37.58 5.43,read
+sd,10-04_Kwon_2026,cycles,296,cycles,Z-type dTmax exceeds 5 °C after (297th in Conclusions),Section 6.2,8802,r8802,yes,yes,yes,yes,,exceeded this criterion after 296 and 252 cycles,read
+cp2,09-02_Wu_2026,other,0.63218 vs 0.49446,-,T std dev TC 0.6 vs TC 1.0 (27.85 % worse),Sec 3.2.1,7257,r7257,yes,yes,yes,yes,,Tσ increased from 0.49446 to 0.63218,read
+cp2,09-03_Fan_2026,other,"2 wt%: rho 998.87, cp 4134.96, k 0.5901, mu 0.0009361",-,MPCS,Table 4,7297,r7297,yes,yes,yes,yes,,MPCS 998.87 4134.96 0.5901 0.0009361,read
+cp2,09-02_Wu_2026,other,6.6 to 2,mm,"horizontal fin spacing, gradient arrangement first to last row",Sec 2.1,7232,r7232,yes,yes,yes,yes,,initiating at 6.6 mm in the first row,read
+cold_plate,01-09_huang_2019,PEC,44.52,%,"j/f improvement streamline vs straight, 3 channels","Sec 4.2, Abstract",277,r277,yes,yes,yes,unclear,,factor by 44.52% as shown in Fig. 11,read
+mlb,1-s2.0-S0735193322003311-main,h,3.25,W/m2°C,natural convection boundary,Sec 2.6,4828,r4828,yes,yes,yes,yes,,natural convective heat boundary condition is set 3.25,read
+imm,07-01_CFD-and-ANN-based-optimization-of-perforated-baff_2026_Inter,Qgen,"86,174.62",W/m3,"2C rate, uniform volumetric",Sect 2.3,6316,r6316,yes,yes,yes,yes,,"86,174.62 W/m3, corresponding to the 2C rate condition",read
+imm,07-06_Enhancing-high-density-battery-performance-through-innovati_,other,810 / 2100 / 0.14 / 0.0194,kg/m3; J/kg·K; W/m·K; kg/m·s,Shell thermal fluid properties,Table 5,6551,r6551,yes,yes,yes,yes,,Shell thermal fluid 810 2100 0.14 0.0194,read
+mlb,1-s2.0-S0735193325018949-main,RMSE,0.1448 / 0.1347 / 0.0775,K,"base ANN TAve/TMax/TDiff, 4-fin (R2 0.3069/0.5973/0.8268)",Table 3,4960,r4960,yes,yes,yes,yes,,Base 0.1448 0.3069 0.1347 0.5973 0.0775 0.8268,read
+cp2,09-13_Ba_2026,other,7.38e-3,N m-1,R134a surface tension,Table 4,8069,r8069,yes,yes,yes,unclear,,Surface tension 𝛿l 7.38 × 10−3 N m−1,read
+sd,10-01_Bhattacharyya_2026,Tmax,34,°C,"no TEC current, WLTC, Tamb 25 °C, approx",Section 3.1,8587,r8587,yes,yes,yes,yes,,"Without any TEC input, the cell final temperature peaked at approximately 34",read
+ml,03-21_Zhou_2026,other,0.926 / 0.911 / 0.922,mean marginal coverage (90% target),Li: Raw / Split CP / CFSC; ECE 0.049 / 0.129 / 0.055,Table 2,3303,r3303,yes,yes,yes,yes,,CFSC therefore changes marginal coverage only very slightly (0.926 to 0.922),read
+sd,10-10_Wu_2025,k_eff,1.07 radial / 19.03 axial,W/(m·K),battery,Table 1,9164,r9164,yes,yes,yes,yes,,"Battery [20] 1129.95 2055.1 1.07(radial),19.03(axial)",read
+cp2,09-06_Yang_2026,Tavg,38.17,°C,Flow Scheme III,Table 3,7529,r7529,yes,yes,yes,yes,,Scheme III 38.75 2.2 38.17 26,read
+cold_plate,01-24_Fu_2025,dTmax,3.81,°C,Tin 27.5 °C,Sec 3.2.2,1038,r1038,yes,yes,yes,yes,,temperature difference are 33.56 ◦C and 3.81 ◦C,read
+cold_plate,01-19_Fan_2022,Tmax,321.34,K,#9 A0.50 B0.70 C0.02; dP 615.83; Tσ 3.30,Table A1,669,r669,yes,yes,yes,yes,,9 0.50 0.70 0.02 615.83 321.34 3.30,read
+mlb,1-s2.0-S0017931023008578-main,Tin,"11, 15, 19, 23, 27, 31",°C,inlet air temperatures studied,Section 3.1.1,4617,r4617,yes,yes,yes,yes,,"setting as 11, 
+15, 19, 23, 27, and 31",read
+ageing,04-01_Wang_2011,other,"31,630; 21,681; 12,934; 15,512",-,"generalized model B at C/2, 2C, 6C, 10C",Table 3,3428,r3428,yes,yes,yes,yes,,"A values 31,630 21,681 12,934 15,512",read
+sd,10-01_Bhattacharyya_2026,cp,900,J/kgK,aluminium cold plate,Table 3,8564,r8564,yes,yes,yes,yes,,𝑐al 900 J/kgK,read
+pcm,Lokhande 2025 ATE,valid_err,3.1,%,"temperature, PCM mini-cavity cases exp vs sim",Sec 5.3,2661,r2661,yes,yes,yes,yes,,deviation between experiment and simulation is 3.1 % for temperature,read
+cold_plate,01-14_Li_2022,PEC,328.51 / 58.55 / 22.28 / 5.55 / 0.18,-,"efficiency j/f, Design B-III",Table 4,434,r434,yes,unclear,yes,yes,,"Predicted temperature increase Trise, temperature difference Tdiff, Nu, f, and ɸ",read
+mlb,Comparative_Analysis_of_Estimation_of_SoC_Using_Various_Machine_Learning_Models_for_Electric_Vehicles,R2,0.999754,-,"SNN ReLU, lr 0.500, sgd (MAE 0.002881), 2nd tuning",Table II,5839,r5839,unclear,unclear,unclear,unclear,,,read
+ml,03-21_Zhou_2026,error,0.570 K / 4.41 %,Tavg / dP,Raw + GP uncertainty,Section 7.4,3315,r3315,yes,yes,yes,yes,,Raw + GP uncertainty reduces these errors to 0.570 K and 4.41%,read
+cold_plate,01-14_Li_2022,Tin,298.15,K,inlet and initial temperature,Section 2.2.1,404,r404,yes,yes,yes,yes,,The inlet temperature and initial temperature of the studied module is 298.15 K,read
+mlb,Comparative_Analysis_of_Estimation_of_SoC_Using_Various_Machine_Learning_Models_for_Electric_Vehicles,RMSE,0.001770,-,Neural Network,Table III,5828,r5828,unclear,unclear,unclear,unclear,,,read
+mlb,1-s2.0-S135943112601985X-main,R2,0.9365,-,"RF, Tw",Sec 4,5375,r5375,yes,yes,yes,yes,,RF: R2 = 0.9365; XGBoost: R2 = 0.9400,read
+imm,07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,n_data,100,cases,LHS DOE fluid properties sensitivity,Sect 3.3,6408,r6408,unclear,unclear,unclear,unclear,,,read
+sd2,11-03_Wenping_2025,cp,1087,J/kg K,battery specific heat extracted from temperature-rise tests,Sec 3.1,9410,r9410,yes,yes,yes,yes,,specific heat capacity of the battery to be extracted as 1087,read
+mlb,1-s2.0-S0017931023001771-main,cap_fade,"0.52, 0.51, 0.49",%,"capacity fade decrease, arrangement A",Section 4.2.1,4580,r4580,yes,yes,yes,yes,,"the capacity fade was decreased by 0.52%, 0.51%, 0.49%",read
+cold_plate,01-18_Wang_2021,Tmax,38.659,°C,scheme 11 l2.5 n9 α100; dT 9.099; dP 38.732 Pa,Table 5,611,r611,yes,yes,yes,unclear,,11 3 3 1 38.659 9.099 38.732,read
+pcm,02-16_Huang_2021,cycles,50; 100,thermal cycles,25–80 °C PCM DSC stability,"Sec 3.2, Fig 14",2093,r2093,yes,yes,yes,yes,,DSC tests had been measured at after 50 and 100 cycles,read
+mlb,1-s2.0-S0955799722001333-main,other,0.5,mm,optimum tip clearance,Conclusions,5067,r5067,yes,yes,yes,yes,,The optimum TC was obtained as 0.5 mm,read
+cp2,09-02_Wu_2026,other,2,mm,fish-scale fin flat top width; 3 mm top-to-max-width distance,Sec 2.1,7227,r7227,unclear,unclear,unclear,unclear,,,read
+cold_plate,01-24_Fu_2025,Re,270,-,"max in LCP-A, laminar",Sec 2.3,1020,r1020,yes,yes,yes,yes,,"maximum Reynolds number of the fluid below 270, a laminar flow",read
+mlb,1-s2.0-S0955799722001333-main,valid_err,310.4 vs 309.2,K,"avg battery T at 500 s, present vs Ref [30]",Table 2,5058,r5058,yes,yes,yes,yes,,500 310.4 309.2,read
+ageing,04-15_Zheng_2023,MAE,0.00709,-,"SOH, LSTM, 70% training",Table 4,3775,r3775,yes,yes,yes,yes,,70% 0.00819 0.00020 0.00709,read
+imm,07-14_Experimental-study-of-serpentine-channels-immersion-cooling-,other,2.99 / 3.37 / 3.10,-,"heat absorbed / pump work, 1.5C",Sec 4.7,7006,r7006,yes,yes,yes,yes,,"at 1.5C discharge rates have 2.99, 3.37, and 3.10",read
+mlb,1-s2.0-S0360544226010686-main,Re,2324,-,coolant flow,Section 2.2,4687,r4687,yes,yes,yes,yes,,The Reynolds number is calculated as Re,read
+cp2,09-21_Hmidi_2026,density,8978,kg/m3,"negative tab; cp 381 J/kg·°C, k 387.6 W/m·°C",Table 1,8475,r8475,yes,yes,yes,yes,,8978 381 387.6,read
+cold_plate,01-23_Deb_2023,dP,12.207-29.439,kPa,"microfin, 303.15 K",Table 3,949,r949,yes,yes,yes,yes,,"ΔPMT, (kPa) 13.351–31.877 12.207–29.439",read
+cp2,09-15_Huang_2026,pump_power,0.76 × 10^-4 - 1.16 × 10^-4,W,W 2 to 4 mm,Sec 3.1.2,8197,r8197,yes,yes,yes,unclear,,Ppump rises by 52% from 0.76 × 10− 4 W to 1.16 × 10− 4 W,read
+cold_plate,01-28_Malik_2018,Tmax,33; 13.5; 21.9; 30.4; 39.2,°C,"1C, no cooling / coolant 10/20/30/40 °C",Table 5,1242,r1242,yes,yes,yes,yes,,1C 33 13.5 21.9 30.4 39.2,read
+ml,03-12_Wang_2017,other,0.49,-,optimal objective value at 67th iteration,Section 5.3,3156,r3156,yes,yes,yes,yes,,"at the 67th iteration after some remarkable fluctuations, with the objective value of 0.49",read
+pcm,02-03_Heyhat_2020,melt_time,1420,s,"pure PCM, 9.2 W, chosen mesh/time step",Table 3,1700,r1700,yes,yes,yes,yes,,213 × 60(Δz≅Δr≅0.32mm) 1418 s 1420 s 1421 s,read
+sd2,11-04_Hu_2026,mesh,"44,011-475,575",elements,tested range,Sec 4.1,9463,r9463,yes,yes,yes,yes,,"total number of elements from 44,011 to 475,575",read
+cp2,09-01_Xiang_2025,k_eff,0.61,W/m·K,"water; rho 1000 kg/m3, cp 4179 J/kgK, mu 0.001 Pa s",Table 1,7153,r7153,yes,yes,yes,yes,,Water 0.61 1000 4179 0.001,read
+imm,07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,dTmax,5.11,K,FC-72,Table B.1,6426,r6426,yes,yes,yes,yes,,FC-72 38.47 5.11,read
+pcm,02-28_Bai_2019,dTmax,5.351 / 5.441 / 5.530 / 5.629,K,No.13-16,Table 4,2475,r2475,yes,yes,yes,yes,,13 16 60 3.5 310.039 5.351,read
+pcm,02-30_Saudi_2025,Tmax,50.9,°C,"RT-44 HC, reduction 33.4 %, exp",Section 3.6,2544,r2544,yes,yes,yes,yes,,50.9 ◦C (relative enhancement 33.4 %),read
+ml,03-21_Zhou_2026,valid_err,approximately 3.5,%,f vs Shah-London and Nu vs Lee-Garimella,Section 7.2,3311,r3311,yes,yes,yes,yes,,agree with the references within approximately 3.5%,read
+mlb,s10765-026-03719-5,mesh,"0.7, 0.95, 1.2",million cells,grid study; medium selected,Sec 2.3,6017,r6017,yes,yes,yes,yes,,"0.7 million (coarse), 0.95 million (medium)",read
+pcm,Lokhande 2023,other,7,%,"overall heat dissipation improvement, CPCM mini-chamber vs CPCM block, 4C",Conclusions,2608,r2608,unclear,unclear,unclear,unclear,,,read
+cold_plate,01-25_Zhang_2022,flow,0.4 × 10-3,kg/s,"selected; Tmax < 32 °C and ΔT < 5.0 °C for flow ≥ this, 1.0C, water",Sec 3.4.1,1147,r1147,yes,yes,yes,yes,,"select a mass flow rate 
+of 0.4 × 10-3",read
+ml,03-19_Liu_2018,RMSE,0.0809,-,"linear NN+EKF, LC-Tin",Table 6,3254,r3254,yes,yes,yes,yes,,the RMSE decreases to 0.0809 that is nearly,read
+ml,03-11_Cheng_2020,Tavg,303.41,K,"5 fins (TSD 1.5571 K, PD 157.1102 Pa)",Table 5,3078,r3078,yes,yes,yes,yes,,"5
+303.41
+1.5571
+157.1102",read
+pcm,02-28_Bai_2019,mesh,896199,cells,time step 0.1 s,Sec 2.1,2462,r2462,yes,yes,yes,yes,,The mesh with 896199 grids and a time step of 0.1 s,read
+mlb,1-s2.0-S2352152X25002981-main,other,71.6,%,"energy saved WLTP, Tinlet 24 °C",Sec 4.2.2,5611,r5611,yes,yes,yes,yes,,the maximum (71.6%) for the maximum,read
+cp2,09-02_Wu_2026,other,"water: rho 998.2 kg/m3, cp 4182 J/kgK, k 0.6 W/mK, temperature-dependent viscosity",-,coolant,Table 2,7222,r7222,yes,yes,yes,yes,,"Density (kg/m3
+) 2700 998.2",read
+mlb,Deep_Learning_Based_Predictive_Analysis_of_Immersion_Cooled_Lithium-Ion_Batteries,R2,0.9991,-,"ADAMAX (MSE 0.0009, RMSE 0.0299, MAPE 0.04)",Table II,5875,r5875,yes,yes,yes,yes,,"ADAMAX 
+0.0009 
+0.0299 
+0.04 
+0.9991",read
+tr,05-15_Kim_2023,RMSE,1.1e-3 / 2.9e-3,-,"concentration, MPINN / ANN, 24,000",Table 2,4234,r4234,yes,yes,yes,yes,,Estimation results by MPINN and ANN.,read
+ml,03-08_Fan_2021,dP,149.98,Pa,volume fraction 0.10,Table 5,2993,r2993,yes,yes,yes,yes,,Effect of volume fraction on the performance of cold plate.,read
+tr,05-12_Abada_2018,Ea,1.32 × 105,J/mol,"negative electrode, fitted",Table 5,4125,r4125,yes,yes,yes,yes,,"Ea,ne
+1.32 × 105 (a)",read
+cold_plate,01-19_Fan_2022,dP,-165.75,%,"TLN vs DLRN (Tmax -3.92%, Tσ -69.44%)",Table 5,653,r653,yes,yes,yes,yes,,pressure drop of tree-like net is 165.75% higher than that of DLRN,read
+cold_plate,01-15_Amalesh_2020,other,"7 channels, 8 x 3 mm, 5.5 mm spacing",mm,baseline MCP geometry,Section 2,446,r446,yes,yes,yes,yes,,7 rectangular channels of width 8 mm and height 3 mm,read
+mlb,s40998-026-01032-3,other,0.01,ohm,"internal resistance, sim parameter",Sect. 4,6278,r6278,yes,yes,yes,yes,,internal resistance as 0.01 (ohms),read
+imm,07-07_Experimental-and-numerical-investigation-of-stable-boron-nit,Tmax,40.38 -> 32.88,°C,"nanofluid sim, 10 W, 250 -> 1000 mL/min",Fig 19,6620,r6620,yes,yes,yes,yes,,predicted a corresponding temperature reduction from 40.38 ◦C to 32.88 ◦C,read
+imm,07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,pump_power,"0.043, 0.112, 0.222",W,"theoretical hydraulic power, 1/1.5/2 L/min",Sec 3.2,6681,r6681,yes,yes,yes,yes,,"theoretical hydraulic powers were approximately 0.043, 0.112, and 0.222 W",read
+mlb,1-s2.0-S1359431124012675-main,train_time,3600,s,surrogate training,Table 11,5220,r5220,yes,yes,yes,yes,,"Surrogate model training
+3600 s",read
+cold_plate,01-24_Xu_2023,h,3,W/m2·K,natural convection walls,Sec 3.3,1095,r1095,unclear,unclear,unclear,unclear,,,read
+pcm,02-16_Huang_2021,other,0.25–0.38 vs 0.1–0.25,MPa,tensile strength 1:1 vs 2:1,"Sec 3.2, Fig 6a",2089,r2089,yes,yes,yes,yes,,that of 1:1 composite PCM are between 0.25 and 0.38 MPa,read
+sd,10-09_Zhao_2026,cell,LFP,,"Gr pouch 3 Ah (2.4-3.65 V, 20 mΩ, 116 Wh/kg); LFP |  | Gr prismatic hard-case 27 Ah (3.05 mΩ, 140 Wh/kg); NFM |  | HC pouch 1.7 Ah (33 mΩ, 95 Wh/kg); NFM |  | HC prismatic hard-case 50 Ah (11.82 mΩ, 129 Wh/kg) | - | exp",Table 1,9053,r9053,unclear,unclear,unclear,unclear,,,read
+ageing,04-01_Wang_2011,Tsurf,48.16,°C,"10C 90% DOD, 45 °C",Table 2,3441,r3441,yes,yes,yes,yes,,"Average actual cell temperatures, measured during cycling",read
+pcm,02-25_Zhu_2025,fraction,21.97,%,"latent share of total heat at 2 mm, 3C, h=10",Sec 4.1,2384,r2384,yes,yes,yes,yes,,"maximum at 2 mm, occupying 21.97 % of the total heat production",read
+cp2,09-19_Tahiragaoglu_2026,Tmax,39.18,°C,"CP2, 5 C, charge 285 A",Table 8,8391,r8391,yes,yes,yes,yes,,Dual Separated 5 ◦C 285 A 39.18 ◦C,read
+mlb,Thermal_Behavior_Forecasting_for_Battery_Management_Systems_Using_iTransformer_and_KolmogorovArnold_Network,R2,0.975,-,"current, t+60 s",Table II,5959,r5959,yes,yes,yes,yes,,"Current (A)
+0.14
+0.17
+0.975",read
+mlb,1-s2.0-S1364032126008440-main,pump_power,2663.6 to 2097.3,J,"AMPC + RLS vs on-off control, pump energy; temperature RMSE 0.058 to 0.029 K (Fang et al. [86]), synthesis",Table 5,5435,r5435,yes,no,yes,unclear,"Value is pump energy consumption in J, not pump power.",reduced pump energy consumption from 2663.6 J to 2097.3 J,read
+cp2,09-03_Fan_2026,dTmax,3.86,K,"Battery 1, 3 wt%",Sec 4.2,7309,r7309,yes,yes,yes,yes,,The ΔTmax of Battery 1 is reduced to 3.86 K.,read
+imm,07-09_Experimental-investigation-of-a-localized-flow-control-strat,dTmax,2.9,°C,ΔTall mode A (TH–TL = 1 °C),Sec 3.2.3,6726,r6726,yes,yes,yes,yes,,the ΔTall remains stable at approximately 2.9 ◦C,read
+cp2,09-08_Khan_2026,other,1.5,mm,wavy fin thickness,Sec 2.2,7672,r7672,yes,yes,yes,yes,,semi￾circular wavy fins have a thickness of 1.5 mm,read
+sd,10-13_Carvalho_2026,other,0.5,W/K,compressor UA (fitted),Table 1,9257,r9257,yes,yes,yes,yes,,𝑈𝐴𝑐𝑜𝑚𝑝 0.5 W/K,read
+imm,07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,k_eff,0.5,W/(m·K),"cell through-plane, sim",Sec 2.1.1,6627,r6627,yes,yes,yes,yes,,0.5 W/(m⋅K) in the through-plane direction,read
+tr,05-19_Sharp_2022,volume,16.54,cm3,KULR 18650,Table I,4361,r4361,yes,yes,yes,yes,,"Volume (cm3)
+16.54",read
+mlb,1-s2.0-S0378775326000078-main,Re,1406.55,-,"laminar, dataset CFD",Sec 2,4787,r4787,yes,yes,yes,yes,,The resulting Reynolds number of 1406.55 confirmed laminar flow,read
+cold_plate,01-18_Wang_2021,Tamb,25,°C,exp chamber and sim initial/ambient,"Sections 2.1, 3.2",590,r590,yes,yes,yes,unclear,,temperature increase of the LiCoO2 battery at 25 ◦C,read
+sd2,11-01_Mehedi_2026,other,250 / 575 / 800 / 900,s,time to reach 45 °C: PCM-only / longitudinal / radial / pin,Sec 4.2,9350,r9350,yes,yes,yes,yes,,"575 s, 800 s, and 900 s for longitudinal, radial, and pin fins",read
+sd,10-02_Gu_2026,other,10^5,-,mushy zone constant,Section 2.2.2,8684,r8684,yes,yes,yes,yes,,"Cmush is the mushy zone constant, which is set to 105",read
+mlb,1-s2.0-S0378775321004298-main,dTmax,10.65,K,5 outlets optimum,Table 6,4772,r4772,yes,yes,yes,yes,,"314.25 
+314.15 
+10.65",read
+cp2,09-06_Yang_2026,RMSE,0.079 / 0.131 / 0.096,-,"Tmax, RSM / RBF / Kriging",Table 10,7566,r7566,yes,yes,yes,yes,,Tmax 0.918 0.781 0.881 0.079 0.131 0.096,read
+ml,03-17_Yi_2021,RMSE,3.94,- (as printed),"Ct prediction, verification cell #2",Section 4.2,3221,r3221,yes,yes,yes,yes,,The RMSE of the LSTM neural network prediction results is 3.94 for Ct,read
+mlb,Thermal_Behavior_Forecasting_for_Battery_Management_Systems_Using_iTransformer_and_KolmogorovArnold_Network,RMSE,0.24,°C,"core T t+60 s, minutes 20-75",Sec IV.B,6007,r6007,yes,yes,yes,yes,,the RMSE of 0.24 ◦C recorded during the remainder,read
+pcm,02-22_Yang_2023,pump_power,99 / 99.4,%,"D1 continuous / delayed lower than baseline continuous, 1C",Sec 3.1,2301,r2301,yes,yes,yes,yes,,are 99% and 99.4% lower than that calculated for the baseline,read
+sd,10-04_Kwon_2026,other,5,mm,cell offset from lateral side of manifold,Section 4,8770,r8770,unclear,unclear,unclear,unclear,,,read
+tr,05-23_Fang_2025,other,"2538, 2439, 2351",s,"Δt above Ton rows 1-3, no cooling",Section 5.1,4454,r4454,yes,yes,yes,yes,,"Δt of the three rows of LIBs are 2538, 2439, and 2351",read
+sd,10-05_Sharma_2023,dTmax,"3.80, 4.40, 4.10",°C,"BD, exp",Table 6,8872,r8872,yes,yes,yes,unclear,,BD 58.82 63.91 67.85 3.80 4.40 4.10,read
+mlb,1-s2.0-S0735193326026692-main,other,247.7,kg,"coolant used, NYCC, constant 0.1 kg/s",Table 3,5034,r5034,yes,yes,yes,yes,,"Constant 
+at 0.1
+247.7",read
+sd2,11-08_Xu_2025,PCM_Tm,27–29,°C,PCM solidus–liquidus,Table 1,9709,r9709,yes,yes,yes,yes,,Ts (◦C) − 27 − −,read

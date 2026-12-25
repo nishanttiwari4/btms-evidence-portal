@@ -1,0 +1,1030 @@
+paper,row,orig_value,orig_unit,orig_conditions,where,bound,verdict,C,T,ev,amb,inlet,note
+01-01_He_2025,1,45.4,°C,"type A, 20 mL/min, Tamb/initial 35 °C, Tin 30 °C, 5C, sim","Section 4.2, Conclusions",False,ok,5,45.4,sim,35,30,
+01-01_He_2025,2,41.6,°C,"type A, 40 mL/min, Tamb 35 °C, Tin 30 °C, 5C","Section 4.2, Conclusions",False,ok,5,41.6,sim,35,30,
+01-01_He_2025,3,38.5,°C,"type A, 80 mL/min, Tamb 35 °C, Tin 30 °C, 5C","Section 4.2, Conclusions",False,ok,5,38.5,sim,35,30,
+01-01_He_2025,4,37.7,°C,"type A, 100 mL/min, Tamb 35 °C, Tin 30 °C, 5C","Section 4.2, Conclusions",False,ok,5,37.7,sim,35,30,
+01-01_He_2025,5,48.7,°C,"Tin 35 °C, 20 mL/min, Tamb 35 °C, 5C","Section 4.2, Conclusions",False,ok,5,48.7,sim,35,35,
+01-01_He_2025,6,35.3,°C,"Tin 15 °C, 20 mL/min, Tamb 35 °C, 5C","Section 4.2, Conclusions",False,ok,5,35.3,sim,35,15,
+01-02_HFan_2023,1,37.0,°C,"µc 0.030 (1 channel), Re 300",Table 5,False,ok,4,37.0,sim,30,30,
+01-02_HFan_2023,2,36.1,°C,"µc 0.063 (2 channels), Re 300",Table 5,False,ok,4,36.1,sim,30,30,
+01-02_HFan_2023,3,35.8,°C,"µc 0.098 (3 channels), Re 300",Table 5,False,ok,4,35.8,sim,30,30,
+01-02_HFan_2023,4,35.5,°C,"µc 0.135 (4 channels), Re 300",Table 5,False,ok,4,35.5,sim,30,30,
+01-02_HFan_2023,5,31.2,°C,"cold plate surface, µc 0.135, Re 300 (also G 11.7 mm)","Section 3.1, 3.2",False,drop,4,31.2,sim,30,30,"cold plate surface temperature, not battery"
+01-02_HFan_2023,6,34.5,°C,"NCGA optimum G 14.79 mm, W 0.94 mm, Re 243, sim",Section 4.3,False,ok,4,34.5,sim,30,30,
+01-02_HFan_2023,7,33.59,°C,"exp, optimal MSTV, 4C, 30 °C",Section 5.2.1,False,ok,4,33.59,exp,30,30,
+01-02_HFan_2023,8,31.2,°C,"MSTV channel / battery cross-section, 2.77 L/min",Section 5.2.2,False,ok,4,31.2,sim,30,30,
+01-02_HFan_2023,9,33.3,°C,"serpentine channel internal, 2.77 L/min",Section 5.2.2,False,drop,4,33.3,sim,30,30,"internal channel temperature, not battery"
+01-02_HFan_2023,10,36.6,°C,battery with serpentine channel; 17.3 % difference vs MSTV,Section 5.2.2,False,ok,4,36.6,sim,30,30,
+01-02_HFan_2023,11,36.9–46.3,°C,range over 64 DOE runs; e.g. run 60 G 15.56 W 1.8 Re 75 = 46.3,Appendix A,False,ok,4,36.9,sim,30,30,
+01-05_Qian_2016,1,41.6,°C,"2 channels, 0.001 kg/s, 5C",Section 3.1,False,ok,5,41.6,sim,25,25,
+01-05_Qian_2016,2,61.4,°C,"1 x 10^-4 kg/s, end of 5C",Section 3.2,False,ok,5,61.4,sim,25,25,
+01-05_Qian_2016,3,36.1,°C,"2 x 10^-3 kg/s, end of 5C",Section 3.2,False,ok,5,36.1,sim,25,25,
+01-05_Qian_2016,4,<45,°C,inlet flow >5 x 10^-4 kg/s,Section 3.2,True,drop,5,45,sim,25,25,"threshold bound, not a reported peak value"
+01-05_Qian_2016,5,<40,°C,inlet flow >1.5 x 10^-3 kg/s,Section 3.2,True,drop,5,40,sim,25,25,"threshold bound, not a reported peak value"
+01-05_Qian_2016,6,35.2,°C,"design 2 (extra plate), 0.001 kg/s, end of 5C","Section 3.5, Fig 14",False,ok,5,35.2,sim,25,25,
+01-05_Qian_2016,7,40.6,°C,"design 1, 0.001 kg/s, end of 5C",Fig 14,False,ok,5,40.6,sim,25,25,
+01-06_Sheng_2019,1,40.41,°C,"Case 1, 9C, 0.25e-3 L/s, Tin 30 °C, t=377 s, sim",Table 5,False,ok,9,40.41,sim,30,30,
+01-06_Sheng_2019,2,40.4,°C,"Case 4.1, 9C, end of discharge contour max",Fig 7,False,drop,9,40.4,sim,30,30,"figure contour label only, not in text"
+01-06_Sheng_2019,3,41.2,°C,"Case 1, 9C contour max",Fig 7,False,drop,9,41.2,sim,30,30,"figure contour label (Case 1.1), not in text"
+01-06_Sheng_2019,4,40.6,°C,Case 5 contour max,Fig 7,False,drop,9,40.6,sim,30,30,"figure contour label only, not in text"
+01-06_Sheng_2019,5,<37,°C,"channel widths 4-12 mm, 9C, 1.0e-3 L/s; max spread 0.5 °C",Sec 3.3,True,drop,9,37,sim,30,30,"upper bound only, not a peak value"
+01-06_Sheng_2019,6,36.2 / 36.3 / 36.7 / 36.4 / 36.3,°C,widths 4/6/8/10/12 mm contour max,Fig 11,False,drop,9,36.2,sim,30,30,"figure contour labels only, not in text"
+01-06_Sheng_2019,7,<36,°C,"12 mm width; 7C 0.5e-3, 5C 0.2e-3, 3C 0.05e-3 L/s",Sec 3.4,True,drop,7,36,sim,30,30,"upper bound only, not a peak value"
+01-07_Lan_2016,1,30.08 / 29.75 / 29.35 / 29.20,°C,"designs 1x4 / 1x8 / 2x4 / 4x4, 1C, 1 h",Table 3,False,ok,1,30.08,sim,27,27,
+01-07_Lan_2016,2,29.20 / 28.32 / 27.98 / 27.81,°C,"1C, flow 0.05 / 0.10 / 0.15 / 0.20 L/min",Table 4,False,ok,1,29.20,sim,27,27,
+01-07_Lan_2016,3,28.66 / 28.16 / 28.01 / 27.94 / 27.90,°C,"1.5C, flow 0.20-1.00 L/min, t=2400 s",Table 5,False,ok,1.5,28.66,sim,27,27,
+01-07_Lan_2016,4,28.38 / 28.27 / 28.23 / 28.21,°C,"2C, flow 1-4 L/min",Table 6,False,ok,2,28.38,sim,27,27,
+01-07_Lan_2016,5,28.27,°C,"2C, stated as 1.00 L/min, dTmax 1.26, 5.27e-3 W (conflicts with Table 6, where these belong to 2.00 L/min)",Conclusion,False,fix,2,28.27,sim,27,27,"Table 6 and Sec 3.3 give 2.00 L/min, not 1.00"
+01-10_Patil_2020,1,39.9,°C,"sim, 3C, alpha 0.750, DH 1.47 mm (validation)",Section 4.1,False,ok,3,39.9,sim,NA,NA,
+01-10_Patil_2020,2,40.3,°C,"exp, 3C (validation)",Section 4.1,False,ok,3,40.3,exp,NA,NA,
+01-10_Patil_2020,3,41.2,°C,"sim, 4C (validation)",Section 4.1,False,ok,4,41.2,sim,NA,NA,
+01-10_Patil_2020,4,42.3,°C,"exp, 4C (validation)",Section 4.1,False,ok,4,42.3,exp,NA,NA,
+01-10_Patil_2020,5,48.3,°C,"sim, 3C, Re 782, Tin 35 °C, DH 1.47 mm",Section 4.2.1,False,ok,3,48.3,sim,NA,35,
+01-10_Patil_2020,6,51.7 to 37.9,°C,"sim, 4C, Tin 35 °C, DH 1.47, Re 782 to 5508",Section 4.2.1,False,ok,4,51.7,sim,NA,35,
+01-10_Patil_2020,7,51.7 to 36.3,°C,"sim, 4C, Re 782, DH 1.54, Tin 35 to 5 °C",Section 4.2.1,False,ok,4,51.7,sim,NA,35,
+01-10_Patil_2020,8,1.88 / 0.95,°C,"highest/lowest decrease when DH 1.47 to 1.54, 3C",Section 4.3.1,False,drop,3,1.88,sim,NA,NA,"temperature decrease, not a peak temperature"
+01-10_Patil_2020,9,40.6,°C,"flow pattern I, 4C, 0.0025 kg/s, DH 1.54",Section 4.4.1,False,ok,4,40.6,sim,NA,NA,
+01-10_Patil_2020,10,38.0,°C,flow pattern II,Section 4.4.1,False,ok,4,38.0,sim,NA,NA,
+01-10_Patil_2020,11,36.3,°C,flow pattern III,Section 4.4.1,False,ok,4,36.3,sim,NA,NA,
+01-10_Patil_2020,12,35.6,°C,flow pattern IV,Section 4.4.1,False,ok,4,35.6,sim,NA,NA,
+01-10_Patil_2020,13,32.2,%,"decrease, pattern IV vs pattern I",Abstract,False,drop,4,NA,sim,NA,NA,"percentage reduction, not a temperature"
+01-10_Patil_2020,14,31.48,°C,"4C, 0.01 m/s, Tin 20 °C, present design",Section 4.4.1 / Fig 14,False,ok,4,31.48,sim,NA,20,
+01-10_Patil_2020,15,28.99,°C,"3C, 0.01 m/s, Tin 20 °C, present design",Section 4.4.1 / Fig 14,False,ok,3,28.99,sim,NA,20,
+01-10_Patil_2020,16,<40,°C,"50 V pack, 14 cells in series, 3C and 4C, Tin 25 °C",Section 4.5,True,drop,3,40,sim,NA,25,"upper bound only for pack, no specific value"
+01-11_Chen_2019,1,"302.83, 302.65, 302.62",K,candidate designs 1-3 (Tmax<303 K),Table 6,False,ok,1,29.68,sim,25,25,
+01-11_Chen_2019,2,"304.5, 304.49, 304.49",K,candidate designs 4-6,Table 7,False,ok,1,31.35,sim,25,25,
+01-11_Chen_2019,3,"305.47, 305.45, 305.43",K,candidate designs 7-9,Table 8,False,ok,1,32.32,sim,25,25,
+01-11_Chen_2019,4,"305.31, 305.36",K,"validate designs 1, 2 near design 9",Table 9,False,ok,1,32.16,sim,25,25,
+01-11_Chen_2019,5,34.45,°C,"original design, sim",Table 10,False,ok,1,34.45,sim,25,25,
+01-11_Chen_2019,6,34.6,°C,"original design, exp",Table 10,False,ok,1,34.6,exp,NA,NA,
+01-11_Chen_2019,7,31.35 / 31.8,°C,"design 4, sim / exp",Table 10,False,ok,1,31.35,sim,25,25,
+01-11_Chen_2019,8,32.28 / 32.9,°C,"design 9, sim / exp",Table 10,False,ok,1,32.28,sim,25,25,
+01-11_Chen_2019,9,1.87,°C,temperature reduction at same input power,Abstract,False,drop,1,NA,sim,NA,NA,"temperature reduction, not a peak temperature"
+01-13_Wang_2021,1,311.9484,K,plan 1 flow direction,Section 3.4,False,ok,0.8,38.80,sim,25,25,
+01-13_Wang_2021,2,311.2592,K,"plan 3 (staggered inlet/outlet), initial design","Section 3.4, Table 5",False,ok,0.8,38.11,sim,25,25,
+01-13_Wang_2021,3,308.6067,K,optimized design (0.85% reduction),Table 5,False,ok,0.8,35.46,sim,25,25,
+01-15_Amalesh_2020,1,about 45,°C,"D1-D5, end of 3C discharge",Section 3.2,True,ok,3,45,sim,25,25,
+01-15_Amalesh_2020,2,about 38,°C,"D6 and D7, end of 3C discharge (33 °C for 90% of period)",Section 3.2,True,ok,3,38,sim,25,25,
+01-16_Monika_2020,1,32.50 / 32.45 / 32.38 / 32.42 / 32.67 / 32.41,°C,"3/4/5/6/7/8 channels, 2e-3 kg/s",Table 6,False,ok,3,32.50,sim,25,25,
+01-16_Monika_2020,2,32.35,°C,"5 channels, text (std dev 2.37 °C)",Section 3.2,False,ok,3,32.35,sim,25,25,
+01-16_Monika_2020,3,32.398 / 32.385 / 32.384 / 32.381 / 32.381,°C,"channel width 3/4/5/6/7 mm, 5 channels",Table 7,False,ok,3,32.398,sim,25,25,
+01-16_Monika_2020,4,32.49 / 32.38 / 32.32 / 32.31 / 32.30,°C,flow 0.001/0.002/0.003/0.004/0.005 kg/s,Table 8,False,ok,3,32.49,sim,25,25,
+01-16_Monika_2020,5,16.84 / 21.17 / 25.63 / 32.32 / 34.47 / 39 / 43.55,°C,"coolant inlet 10/15/20/25/30/35/40 °C, 3e-3 kg/s",Table 9,False,ok,3,16.84,sim,25,10,
+01-16_Monika_2020,6,32.32 / 35.48 / 38.66 / 42.01 / 45.37 / 48.66,°C,ambient 25/30/35/40/45/50 °C,Table 10,False,ok,3,32.32,sim,25,25,
+01-18_Wang_2021,1,39.845,°C,scheme 1 l1.5 n5 α100; dT 9.147 °C; dP 141.000 Pa,Table 5,False,ok,12,39.845,sim,25,25,
+01-18_Wang_2021,2,39.355,°C,scheme 2 l1.5 n7 α120; dT 9.324; dP 108.385 Pa,Table 5,False,ok,12,39.355,sim,25,25,
+01-18_Wang_2021,3,38.899,°C,scheme 3 l1.5 n9 α140; dT 9.371; dP 91.832 Pa,Table 5,False,ok,12,38.899,sim,25,25,
+01-18_Wang_2021,4,38.458,°C,scheme 4 l1.5 n11 α160; dT 9.331; dP 80.897 Pa,Table 5,False,ok,12,38.458,sim,25,25,
+01-18_Wang_2021,5,39.650,°C,scheme 5 l2 n5 α120; dT 9.152; dP 82.397 Pa,Table 5,False,ok,12,39.650,sim,25,25,
+01-18_Wang_2021,6,39.228,°C,scheme 6 l2 n7 α100; dT 9.186; dP 63.127 Pa,Table 5,False,ok,12,39.228,sim,25,25,
+01-18_Wang_2021,7,38.627,°C,scheme 7 l2 n9 α160; dT 9.300; dP 55.353 Pa,Table 5,False,ok,12,38.627,sim,25,25,
+01-18_Wang_2021,8,38.272,°C,scheme 8 l2 n11 α140; dT 9.148; dP 47.492 Pa,Table 5,False,ok,12,38.272,sim,25,25,
+01-18_Wang_2021,9,39.471,°C,scheme 9 l2.5 n5 α140; dT 9.186; dP 56.907 Pa,Table 5,False,ok,12,39.471,sim,25,25,
+01-18_Wang_2021,10,38.624,°C,scheme 10 l2.5 n7 α160; dT 9.063; dP 38.727 Pa,Table 5,False,ok,12,38.624,sim,25,25,
+01-18_Wang_2021,11,38.659,°C,scheme 11 l2.5 n9 α100; dT 9.099; dP 38.732 Pa,Table 5,False,ok,12,38.659,sim,25,25,
+01-18_Wang_2021,12,38.114,°C,scheme 12 l2.5 n11 α120; dT 8.987; dP 36.969 Pa,Table 5,False,ok,12,38.114,sim,25,25,
+01-18_Wang_2021,13,39.205,°C,scheme 13 l3 n5 α160; dT 9.219; dP 41.160 Pa,Table 5,False,ok,12,39.205,sim,25,25,
+01-18_Wang_2021,14,38.758,°C,scheme 14 l3 n7 α140; dT 9.176; dP 34.719 Pa,Table 5,False,ok,12,38.758,sim,25,25,
+01-18_Wang_2021,15,38.334,°C,scheme 15 l3 n9 α120; dT 9.024; dP 32.184 Pa,Table 5,False,ok,12,38.334,sim,25,25,
+01-18_Wang_2021,16,38.039,°C,scheme 16 l3 n11 α100; dT 8.858; dP 27.542 Pa,Table 5,False,ok,12,38.039,sim,25,25,
+01-18_Wang_2021,17,37.892,°C,"optimum l=3 mm, n=11, α=120° (scheme 17), 12C",Section 4.4; Conclusions,False,ok,12,37.892,sim,25,25,
+01-19_Fan_2022,1,321.32,K,"A 0.50, B 1/4 (text, vs 314.13 K at A 0.70 B 2/5)",Section 3.1.1,False,drop,2,48.17,sim,26.85,26.85,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,2,322.4 / 315.9,K,"max / min over 51 structures, 10 g/s",Section 3.1.3,False,drop,2,49.25,sim,26.85,26.85,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,3,315.28,K,"optimum A 0.7, B 7/10, C 0.06; Tσ 1.41 K; dP 98.849 Pa; 10 g/s",Section 3.1.3; Table A1 #33,False,drop,2,42.13,sim,26.85,26.85,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,4,315.025,K,A 0.70 B 2/5 C 0.08; Tσ 1.3587 K,Section 3.1.2,False,drop,2,41.875,sim,26.85,26.85,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,5,315.6,K,desirability prediction A 0.7 B 0.70 C 0.06; Tσ 1.52 K; dP 111.1 Pa,Section 3.2.2,False,drop,2,42.45,sim,26.85,26.85,"Regression prediction of cold-plate Tmax, not battery"
+01-19_Fan_2022,6,329.2 to 301.7,K,mass flow 5 to 25 g/s; Tσ 2.8883 to 0.5005 K,Section 3.3,False,drop,2,56.05,sim,26.85,26.85,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,7,310.6,K,selected 15 g/s; Tσ 0.99 K; dP 181.8 Pa,Section 3.3,False,drop,2,37.45,sim,26.85,26.85,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,8,322.38,K,#1 A0.50 B0.25 C0.02; dP 8436.44 Pa; Tσ 3.92,Table A1,False,drop,2,49.23,sim,26.85,26.85,Cold-plate Tmax; battery only a heat-flux boundary
+01-19_Fan_2022,9,320.24,K,#2 A0.60 B0.25 C0.02; dP 3612.86; Tσ 3.11,Table A1,False,drop,2,47.09,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,10,320.81,K,#3 A0.50 B0.40 C0.02; dP 1650.95; Tσ 3.20,Table A1,False,drop,2,47.66,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,11,319.78,K,#4 A0.60 B0.40 C0.02; dP 1294.60; Tσ 2.79,Table A1,False,drop,2,46.63,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,12,316.86,K,#5 A0.70 B0.40 C0.02; dP 3511.99; Tσ 2.42,Table A1,False,drop,2,43.71,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,13,322.15,K,#6 A0.50 B0.60 C0.02; dP 1114.57; Tσ 3.85,Table A1,False,drop,2,49.00,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,14,321.44,K,#7 A0.60 B0.60 C0.02; dP 684.38; Tσ 2.91,Table A1,False,drop,2,48.29,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,15,316.05,K,#8 A0.70 B0.60 C0.02; dP 1255.85; Tσ 1.94,Table A1,False,drop,2,42.90,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,16,321.34,K,#9 A0.50 B0.70 C0.02; dP 615.83; Tσ 3.30,Table A1,False,drop,2,48.19,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,17,320.67,K,#10 A0.60 B0.70 C0.02; dP 415.80; Tσ 2.92,Table A1,False,drop,2,47.52,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,18,315.93,K,#11 A0.70 B0.70 C0.02; dP 1300.30; Tσ 1.89,Table A1,False,drop,2,42.78,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,19,321.32,K,#12 A0.50 B0.25 C0.04; dP 672.90; Tσ 3.06,Table A1,False,drop,2,48.17,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,20,318.98,K,#13 A0.60 B0.25 C0.04; dP 550.08; Tσ 2.42,Table A1,False,drop,2,45.83,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,21,320.63,K,#14 A0.50 B0.40 C0.04; dP 245.35; Tσ 2.95,Table A1,False,drop,2,47.48,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,22,319.49,K,#15 A0.60 B0.40 C0.04; dP 184.86; Tσ 2.52,Table A1,False,drop,2,46.34,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,23,315.57,K,#16 A0.70 B0.40 C0.04; dP 498.81; Tσ 1.71,Table A1,False,drop,2,42.42,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,24,321.90,K,#17 A0.50 B0.60 C0.04; dP 345.22; Tσ 3.14,Table A1,False,drop,2,48.75,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,25,320.52,K,#18 A0.60 B0.60 C0.04; dP 120.70; Tσ 2.74,Table A1,False,drop,2,47.37,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,26,315.66,K,#19 A0.70 B0.60 C0.04; dP 366.67; Tσ 1.70,Table A1,False,drop,2,42.51,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,27,321.34,K,#20 A0.50 B0.70 C0.04; dP 117.62; Tσ 3.17,Table A1,False,drop,2,48.19,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,28,320.70,K,#21 A0.60 B0.70 C0.04; dP 82.02; Tσ 2.75,Table A1,False,drop,2,47.55,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,29,315.51,K,#22 A0.70 B0.70 C0.04; dP 241.26; Tσ 1.58,Table A1,False,drop,2,42.36,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,30,319.83,K,#23 A0.50 B0.25 C0.06; dP 298.07; Tσ 2.76,Table A1,False,drop,2,46.68,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,31,318.80,K,#24 A0.60 B0.25 C0.06; dP 191.91; Tσ 2.28,Table A1,False,drop,2,45.65,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,32,320.32,K,#25 A0.50 B0.40 C0.06; dP 88.04; Tσ 2.85,Table A1,False,drop,2,47.17,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,33,319.57,K,#26 A0.60 B0.40 C0.06; dP 65.46; Tσ 2.46,Table A1,False,drop,2,46.42,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,34,315.30,K,#27 A0.70 B0.40 C0.06; dP 191.02; Tσ 1.54,Table A1,False,drop,2,42.15,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,35,321.40,K,#28 A0.50 B0.60 C0.06; dP 46.58; Tσ 3.11,Table A1,False,drop,2,48.25,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,36,320.73,K,#29 A0.60 B0.60 C0.06; dP 46.76; Tσ 2.70,Table A1,False,drop,2,47.58,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,37,315.38,K,#30 A0.70 B0.60 C0.06; dP 93.76; Tσ 1.44,Table A1,False,drop,2,42.23,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,38,321.41,K,#31 A0.50 B0.70 C0.06; dP 52.27; Tσ 3.16,Table A1,False,drop,2,48.26,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,39,320.91,K,#32 A0.60 B0.70 C0.06; dP 39.23; Tσ 2.75,Table A1,False,drop,2,47.76,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,40,315.28,K,#33 A0.70 B0.70 C0.06; dP 98.85; Tσ 1.41,Table A1,False,drop,2,42.13,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,41,319.73,K,#34 A0.50 B0.25 C0.08; dP 140.75; Tσ 2.75,Table A1,False,drop,2,46.58,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,42,318.85,K,#35 A0.60 B0.25 C0.08; dP 89.32; Tσ 2.21,Table A1,False,drop,2,45.70,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,43,320.53,K,#36 A0.50 B0.40 C0.08; dP 45.54; Tσ 2.89,Table A1,False,drop,2,47.38,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,44,319.83,K,#37 A0.60 B0.40 C0.08; dP 34.80; Tσ 2.46,Table A1,False,drop,2,46.68,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,45,315.03,K,#38 A0.70 B0.40 C0.08; dP 97.49; Tσ 1.36,Table A1,False,drop,2,41.88,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,46,321.55,K,#39 A0.50 B0.60 C0.08; dP 30.15; Tσ 3.16,Table A1,False,drop,2,48.40,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,47,320.93,K,#40 A0.60 B0.60 C0.08; dP 24.85; Tσ 2.75,Table A1,False,drop,2,47.78,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,48,315.30,K,#41 A0.70 B0.60 C0.08; dP 52.65; Tσ 1.36,Table A1,False,drop,2,42.15,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,49,321.15,K,#42 A0.50 B0.70 C0.08; dP 29.85; Tσ 3.05,Table A1,False,drop,2,48.00,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,50,315.16,K,#43 A0.70 B0.70 C0.08; dP 54.67; Tσ 1.33,Table A1,False,drop,2,42.01,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,51,319.76,K,#44 A0.50 B0.25 C0.10; dP 80.18; Tσ 2.72,Table A1,False,drop,2,46.61,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,52,320.69,K,#45 A0.50 B0.40 C0.10; dP 26.52; Tσ 2.94,Table A1,False,drop,2,47.54,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,53,319.96,K,#46 A0.60 B0.40 C0.10; dP 21.62; Tσ 2.48,Table A1,False,drop,2,46.81,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,54,315.20,K,#47 A0.70 B0.40 C0.10; dP 50.19; Tσ 2.52,Table A1,False,drop,2,42.05,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,55,320.44,K,#48 A0.50 B0.60 C0.10; dP 19.57; Tσ 2.84,Table A1,False,drop,2,47.29,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,56,319.79,K,#49 A0.60 B0.60 C0.10; dP 17.95; Tσ 2.79,Table A1,False,drop,2,46.64,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,57,315.28,K,#50 A0.70 B0.60 C0.10; dP 30.11; Tσ 1.32,Table A1,False,drop,2,42.13,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-19_Fan_2022,58,315.05,K,#51 A0.70 B0.70 C0.10; dP 35.09; Tσ 1.25,Table A1,False,drop,2,41.90,sim,26.85,26.85,"Cold-plate Tmax, not battery"
+01-20_liu_2023,1,53.51,°C,"sim T3 end of 3C, no cooling","Sec 5, Fig 5",False,ok,3,53.51,sim,27,NA,
+01-20_liu_2023,2,33.21,°C,"L16 case 1 (M 0.05, α100, N10, D1.5)",Table 5,False,ok,3,33.21,sim,27,27,
+01-20_liu_2023,3,33.33,°C,"case 2 (M0.05, α120, N12, D2.0)",Table 5,False,ok,3,33.33,sim,27,27,
+01-20_liu_2023,4,33.07,°C,"case 3 (M0.05, α140, N14, D2.5)",Table 5,False,ok,3,33.07,sim,27,27,
+01-20_liu_2023,5,33.34,°C,"case 4 (M0.05, α160, N16, D3.0)",Table 5,False,ok,3,33.34,sim,27,27,
+01-20_liu_2023,6,30.83,°C,"case 5 (M0.10, α100, N12, D2.5)",Table 5,False,ok,3,30.83,sim,27,27,
+01-20_liu_2023,7,31.29,°C,"case 6 (M0.10, α120, N10, D3.0)",Table 5,False,ok,3,31.29,sim,27,27,
+01-20_liu_2023,8,30.92,°C,"case 7 (M0.10, α140, N16, D1.5)",Table 5,False,ok,3,30.92,sim,27,27,
+01-20_liu_2023,9,30.72,°C,"case 8 (M0.10, α160, N14, D2.0)",Table 5,False,ok,3,30.72,sim,27,27,
+01-20_liu_2023,10,30.97,°C,"case 9 (M0.15, α100, N14, D3.0)",Table 5,False,ok,3,30.97,sim,27,27,
+01-20_liu_2023,11,29.99,°C,"case 10 (M0.15, α120, N16, D2.5)",Table 5,False,ok,3,29.99,sim,27,27,
+01-20_liu_2023,12,30.03,°C,"case 11 (M0.15, α140, N10, D2.0)",Table 5,False,ok,3,30.03,sim,27,27,
+01-20_liu_2023,13,30.04,°C,"case 12 (M0.15, α160, N12, D1.5)",Table 5,False,ok,3,30.04,sim,27,27,
+01-20_liu_2023,14,29.65,°C,"case 13 (M0.20, α100, N16, D2.0)",Table 5,False,ok,3,29.65,sim,27,27,
+01-20_liu_2023,15,29.49,°C,"case 14 (M0.20, α120, N14, D1.5)",Table 5,False,ok,3,29.49,sim,27,27,
+01-20_liu_2023,16,29.53,°C,"case 15 (M0.20, α140, N12, D3.0)",Table 5,False,ok,3,29.53,sim,27,27,
+01-20_liu_2023,17,29.52,°C,"case 16 (M0.20, α160, N10, D2.5)",Table 5,False,ok,3,29.52,sim,27,27,
+01-20_liu_2023,18,33.20-29.77,°C,"M 0.05 to 0.20 m/s, N10 D1.5 α100, 3C","Sec 6.3.1, Fig 8",False,ok,3,33.20,sim,27,27,
+01-20_liu_2023,19,33.46,°C,"D 3.0 mm, M0.05 N10 α100 (33.20 at D1.5)","Sec 6.3.2, Fig 9",False,ok,3,33.46,sim,27,27,
+01-20_liu_2023,20,33.13,°C,"α 160°, M0.05 N10 D1.5","Sec 6.3.3, Fig 10",False,ok,3,33.13,sim,27,27,
+01-20_liu_2023,21,33.46,°C,"N 16, M0.05 D1.5 (33.20 at N10)","Sec 6.3.4, Fig 11",False,ok,3,33.46,sim,27,27,
+01-20_liu_2023,22,30.31,°C,NSGA-II optimum M0.10 m/s α159° N15 D2.6 mm,"Abstract, Sec 6.4",False,ok,3,30.31,sim,27,27,
+01-22_bulut_2021,1,42.4,°C,"no coolant flow, 5C","Sec 3, Fig 8a",False,ok,5,42.4,sim,20,NA,
+01-22_bulut_2021,2,35.5,°C,0.001 kg/s,"Sec 3, Conclusions",False,ok,5,35.5,sim,20,20,
+01-22_bulut_2021,3,29.5,°C,0.006 kg/s,"Sec 3, Conclusions",False,ok,5,29.5,sim,20,20,
+01-22_bulut_2021,4,30.30-32.57,°C,range over 30 LHS designs,Sec 3.1,False,ok,5,30.30,sim,20,20,
+01-22_bulut_2021,5,30.59,°C,LHS1 w3.41 h3.85 m0.00371; dP 894.26 Pa; havg 2210.87,Table 4,False,ok,5,30.59,sim,20,20,
+01-22_bulut_2021,6,32.06,°C,LHS2 w2.86 h3.30 m0.00238; dP 951.00; havg 2151.11,Table 4,False,ok,5,32.06,sim,20,20,
+01-22_bulut_2021,7,32.37,°C,LHS3 w2.11 h5.11 m0.00211; dP 708.42; havg 2094.87,Table 4,False,ok,5,32.37,sim,20,20,
+01-22_bulut_2021,8,30.36,°C,LHS4 w3.35 h5.90 m0.00396; dP 439.56; havg 1897.63 (GRA rank 1),Table 4,False,ok,5,30.36,sim,20,20,
+01-22_bulut_2021,9,32.57,°C,LHS5 w2.60 h4.77 m0.00205; dP 470.22; havg 1843.65,Table 4,False,ok,5,32.57,sim,20,20,
+01-22_bulut_2021,10,32.35,°C,LHS6 w2.91 h3.21 m0.00216; dP 505.02; havg 1871.98,Table 4,False,ok,5,32.35,sim,20,20,
+01-22_bulut_2021,11,31.60,°C,LHS7 w2.41 h3.09 m0.00271; dP 1875.9; havg 2540.95,Table 4,False,ok,5,31.60,sim,20,20,
+01-22_bulut_2021,12,30.69,°C,LHS8 w2.49 h3.69 m0.00350; dP 1797.2; havg 2682.61,Table 4,False,ok,5,30.69,sim,20,20,
+01-22_bulut_2021,13,31.43,°C,LHS9 w2.54 h4.19 m0.00281; dP 979.22; havg 2234.82,Table 4,False,ok,5,31.43,sim,20,20,
+01-22_bulut_2021,14,31.33,°C,LHS10 w3.74 h4.55 m0.00293; dP 377.80; havg 1711.56,Table 4,False,ok,5,31.33,sim,20,20,
+01-22_bulut_2021,15,31.68,°C,LHS11 w3.33 h5.28 m0.00262; dP 311.12; havg 1651.34,Table 4,False,ok,5,31.68,sim,20,20,
+01-22_bulut_2021,16,31.13,°C,LHS12 w2.69 h3.95 m0.00306; dP 1077.7; havg 2311.18,Table 4,False,ok,5,31.13,sim,20,20,
+01-22_bulut_2021,17,30.82,°C,LHS13 w3.53 h5.80 m0.00340; dP 325.90; havg 1700.34,Table 4,False,ok,5,30.82,sim,20,20,
+01-22_bulut_2021,18,32.15,°C,LHS14 w3.84 h5.44 m0.00232; dP 180.52; havg 1401.66,Table 4,False,ok,5,32.15,sim,20,20,
+01-22_bulut_2021,19,32.32,°C,LHS15 w3.97 h5.36 m0.00222; dP 163.50; havg 1362.64,Table 4,False,ok,5,32.32,sim,20,20,
+01-22_bulut_2021,20,30.50,°C,LHS16 w2.27 h5.61 m0.00361; dP 1034.1; havg 2372.42,Table 4,False,ok,5,30.50,sim,20,20,
+01-22_bulut_2021,21,30.53,°C,LHS17 w2.05 h3.11 m0.00374; dP 3992.1; havg 3217.04,Table 4,False,ok,5,30.53,sim,20,20,
+01-22_bulut_2021,22,31.82,°C,LHS18 w3.67 h3.44 m0.00256; dP 574.64; havg 1848.03,Table 4,False,ok,5,31.82,sim,20,20,
+01-22_bulut_2021,23,31.31,°C,LHS19 w3.88 h5.04 m0.00297; dP 286.74; havg 1605.14,Table 4,False,ok,5,31.31,sim,20,20,
+01-22_bulut_2021,24,31.00,°C,LHS20 w2.26 h4.99 m0.00309; dP 1053.2; havg 2327.55,Table 4,False,ok,5,31.00,sim,20,20,
+01-22_bulut_2021,25,30.50,°C,LHS21 w3.63 h5.55 m0.00382; dP 393.10; havg 1804.27 (chosen optimum),"Table 4, Table 6",False,ok,5,30.50,sim,20,20,
+01-22_bulut_2021,26,31.48,°C,LHS22 w2.75 h3.54 m0.00278; dP 1108.2; havg 2290.78,Table 4,False,ok,5,31.48,sim,20,20,
+01-22_bulut_2021,27,30.30,°C,LHS23 w2.15 h4.48 m0.00393; dP 1990.1; havg 2795.31,Table 4,False,ok,5,30.30,sim,20,20,
+01-22_bulut_2021,28,30.59,°C,LHS24 w2.36 h3.79 m0.00359; dP 1961.8; havg 2737.05,Table 4,False,ok,5,30.59,sim,20,20,
+01-22_bulut_2021,29,31.00,°C,LHS25 w3.24 h5.75 m0.00318; dP 366.60; havg 1757.27,Table 4,False,ok,5,31.00,sim,20,20,
+01-22_bulut_2021,30,31.91,°C,LHS26 w3.04 h4.64 m0.00245; dP 447.32; havg 1791.26,Table 4,False,ok,5,31.91,sim,20,20,
+01-22_bulut_2021,31,30.93,°C,LHS27 w3.10 h4.85 m0.00326; dP 583.06; havg 1981.49,Table 4,False,ok,5,30.93,sim,20,20,
+01-22_bulut_2021,32,30.92,°C,LHS28 w3.59 h4.35 m0.00332; dP 535.98; havg 1915.43,Table 4,False,ok,5,30.92,sim,20,20,
+01-22_bulut_2021,33,31.84,°C,LHS29 w2.96 h4.27 m0.00251; dP 576.26; havg 1903.67,Table 4,False,ok,5,31.84,sim,20,20,
+01-22_bulut_2021,34,30.84,°C,LHS30 w3.14 h4.08 m0.00338; dP 837.16; havg 2155.35,Table 4,False,ok,5,30.84,sim,20,20,
+01-22_bulut_2021,35,30.76,°C,base design w4 h4 m0.00400,Table 6,False,ok,5,30.76,sim,20,20,
+01-23_Deng_2019,1,36.60,°C,"3C, 0.1 g/s, sim",Sec 3.1,False,ok,3,36.60,sim,NA,25,
+01-23_Deng_2019,2,56.17,°C,"5C, 0.1 g/s, sim",Sec 3.1,False,ok,5,56.17,sim,NA,25,
+01-23_Deng_2019,3,27.67,°C,"3C, 1 g/s, 5 plates, sim",Sec 3.1 / Abstract,False,ok,3,27.67,sim,NA,25,
+01-23_Deng_2019,4,32.17,°C,"5C, 1 g/s, 5 plates, sim",Sec 3.1 / Abstract,False,ok,5,32.17,sim,NA,25,
+01-23_Deng_2019,5,26.70,°C,"3C, 2 g/s, sim",Sec 3.1,False,ok,3,26.70,sim,NA,25,
+01-23_Deng_2019,6,29.58,°C,"5C, 2 g/s, sim",Sec 3.1,False,ok,5,29.58,sim,NA,25,
+01-23_Deng_2019,7,33.99,°C,"Design 2-1 (2 plates), 3C, 1 g/s",Fig 8,False,ok,3,33.99,sim,NA,25,
+01-23_Deng_2019,8,49.14,°C,"Design 2-1, 5C",Fig 8,False,ok,5,49.14,sim,NA,25,
+01-23_Deng_2019,9,31.34,°C,"Design 2-2, 3C",Fig 8,False,ok,3,31.34,sim,NA,25,
+01-23_Deng_2019,10,42.02,°C,"Design 2-2, 5C",Fig 8,False,ok,5,42.02,sim,NA,25,
+01-23_Deng_2019,11,29.79,°C,"Design 3-1, 3C",Fig 8,False,ok,3,29.79,sim,NA,25,
+01-23_Deng_2019,12,37.87,°C,"Design 3-1, 5C",Fig 8,False,ok,5,37.87,sim,NA,25,
+01-23_Deng_2019,13,29.66,°C,"Design 3-2, 3C",Fig 8,False,ok,3,29.66,sim,NA,25,
+01-23_Deng_2019,14,37.51,°C,"Design 3-2, 5C",Fig 8,False,ok,5,37.51,sim,NA,25,
+01-23_Deng_2019,15,29.07,°C,"Design 4 (4 plates), 3C",Fig 8,False,ok,3,29.07,sim,NA,25,
+01-23_Deng_2019,16,35.94,°C,"Design 4, 5C",Fig 8,False,ok,5,35.94,sim,NA,25,
+01-23_Deng_2019,17,28.05,°C,"channel Design 322 (11 channels), 3C",Sec 3.3,False,ok,3,28.05,sim,NA,25,
+01-23_Deng_2019,18,33.19,°C,"Design 322, 5C",Sec 3.3,False,ok,5,33.19,sim,NA,25,
+01-23_Deng_2019,19,27.70,°C,"Design 544 (21 channels), 3C",Sec 3.3,False,ok,3,27.70,sim,NA,25,
+01-23_Deng_2019,20,32.24,°C,"Design 544, 5C",Sec 3.3,False,ok,5,32.24,sim,NA,25,
+01-23_Deng_2019,21,27.59,°C,"Design 532 (15 channels, best), 3C",Sec 3.3 / Abstract,False,ok,3,27.59,sim,NA,25,
+01-23_Deng_2019,22,31.96,°C,"Design 532, 5C",Sec 3.3 / Abstract,False,ok,5,31.96,sim,NA,25,
+01-23_Deng_2019,23,27.61,°C,"flow direction Design 1, 3C",Sec 3.4 / Table 2,False,ok,3,27.61,sim,NA,25,
+01-23_Deng_2019,24,32.04,°C,"flow direction Design 1, 5C",Sec 3.4 / Table 2,False,ok,5,32.04,sim,NA,25,
+01-23_Deng_2019,25,27.30,°C,"flow direction Design 6, 3C",Sec 3.4 / Table 2,False,ok,3,27.30,sim,NA,25,
+01-23_Deng_2019,26,31.18,°C,"flow direction Design 6, 5C",Sec 3.4 / Table 2,False,ok,5,31.18,sim,NA,25,
+01-24_Fu_2025,1,31.13,°C,"LCP-C, 0.4e-3 kg/s, 1.0C, Tin 25 °C",Sec 3.2.1,False,ok,1,31.13,sim,25,25,
+01-24_Fu_2025,2,29.51,°C,"Tin 22.5 °C, 1.0C",Sec 3.2.2,False,ok,1,29.51,sim,25,22.5,
+01-24_Fu_2025,3,33.56,°C,Tin 27.5 °C,Sec 3.2.2,False,ok,1,33.56,sim,25,27.5,
+01-24_Fu_2025,4,31.16,°C,aspect ratio 4/2 (peak); Tavg 29.55 °C,Sec 3.3.1,False,ok,1,31.16,sim,25,NA,
+01-24_Fu_2025,5,31.16,°C,"fin spacing 12 mm; Tavg 29.53, Tmin 26.48",Sec 3.3.2,False,ok,1,31.16,sim,25,NA,
+01-24_Fu_2025,6,28.66,°C,"Exp1 A1B1C1D1, Tσ 2.87, dP 12.20 Pa",Table 7,False,fix,NA,28.66,sim,25,20,C-rate for orthogonal runs not stated
+01-24_Fu_2025,7,28.43,°C,"Exp2, Tσ 2.21, dP 22.23 Pa",Table 7,False,fix,NA,28.43,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,8,29.49,°C,"Exp3, Tσ 1.70, dP 31.25 Pa",Table 7,False,fix,NA,29.49,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,9,31.34,°C,"Exp4, Tσ 1.49, dP 41.43 Pa",Table 7,False,fix,NA,31.34,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,10,33.43,°C,"Exp5, Tσ 1.20, dP 50.90 Pa",Table 7,False,fix,NA,33.43,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,11,27.46,°C,"Exp6, Tσ 1.95, dP 12.95 Pa",Table 7,False,fix,NA,27.46,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,12,29.06,°C,"Exp7, Tσ 1.58, dP 15.38 Pa",Table 7,False,fix,NA,29.06,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,13,31.10,°C,"Exp8, Tσ 1.41, dP 17.73 Pa",Table 7,False,fix,NA,31.10,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,14,33.40,°C,"Exp9, Tσ 0.99, dP 2.72 Pa",Table 7,False,fix,NA,33.40,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,15,26.83,°C,"Exp10, Tσ 2.64, dP 7.11 Pa",Table 7,False,fix,NA,26.83,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,16,28.60,°C,"Exp11, Tσ 1.43, dP 13.21 Pa",Table 7,False,fix,NA,28.60,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,17,31.61,°C,"Exp12, Tσ 1.22, dP 2.12 Pa",Table 7,False,fix,NA,31.61,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,18,33.56,°C,"Exp13, Tσ 1.24, dP 3.73 Pa",Table 7,False,fix,NA,33.56,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,19,25.22,°C,"Exp14, Tσ 2.09, dP 7.29 Pa",Table 7,False,fix,NA,25.22,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,20,26.63,°C,"Exp15, Tσ 1.66, dP 8.91 Pa",Table 7,False,fix,NA,26.63,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,21,33.46,°C,"Exp16, Tσ 2.11, dP 3.23 Pa",Table 7,False,fix,NA,33.46,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,22,35.39,°C,"Exp17, Tσ 1.96, dP 4.34 Pa",Table 7,False,fix,NA,35.39,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,23,25.98,°C,"Exp18, Tσ 2.32, dP 7.22 Pa",Table 7,False,fix,NA,25.98,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,24,27.85,°C,"Exp19, Tσ 2.06, dP 8.43 Pa",Table 7,False,fix,NA,27.85,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,25,32.54,°C,"Exp20, Tσ 2.47, dP 1.40 Pa",Table 7,False,fix,NA,32.54,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,26,34.12,°C,"Exp21, Tσ 1.61, dP 4.70 Pa",Table 7,False,fix,NA,34.12,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,27,24.53,°C,"Exp22, Tσ 1.84, dP 7.52 Pa",Table 7,False,fix,NA,24.53,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,28,30.28,°C,"Exp23, Tσ 2.64, dP 1.28 Pa",Table 7,False,fix,NA,30.28,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,29,30.75,°C,"Exp24, Tσ 2.18, dP 2.36 Pa",Table 7,False,fix,NA,30.75,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,30,32.24,°C,"Exp25, Tσ 1.86, dP 3.21 Pa",Table 7,False,fix,NA,32.24,sim,25,NA,C-rate for orthogonal runs not stated
+01-24_Fu_2025,31,23.56,°C,"single-objective best Tmax (No.26 A3B4C1D5), dP 12.69 Pa",Sec 3.4 / Fig 11,False,fix,NA,23.56,sim,25,20,C-rate for orthogonal runs not stated
+01-24_Fu_2025,32,27.29,°C,"optimum No.30 A5B2C2D3, Tσ 1.87 °C",Sec 3.4 / Abstract,False,fix,NA,27.29,sim,25,22.5,C-rate for orthogonal runs not stated
+01-24_Xu_2023,1,35.703,°C,"D2, 6C, 0.02 kg/s",Table 3,False,ok,6,35.703,sim,25,25,
+01-24_Xu_2023,2,38.389,°C,Z-type plate,Table 3,False,ok,6,38.389,sim,25,25,
+01-24_Xu_2023,3,38.876,°C,symmetrical Z-type,Table 3,False,ok,6,38.876,sim,25,25,
+01-24_Xu_2023,4,36.350,°C,"test1 W4 L6 θ80 F0.0175; ΔT 9.652, dP 3667.349 Pa",Table 5,False,ok,6,36.350,sim,25,25,
+01-24_Xu_2023,5,36.074,°C,"test2 W4 L8 θ70 F0.02; ΔT 9.272, dP 4304.933 Pa",Table 5,False,ok,6,36.074,sim,25,25,
+01-24_Xu_2023,6,35.137,°C,"test3 W4 L10 θ60 F0.0225; ΔT 8.315, dP 3840.483 Pa",Table 5,False,ok,6,35.137,sim,25,25,
+01-24_Xu_2023,7,35.158,°C,"test4 W4 L12 θ50 F0.025; ΔT 8.427, dP 3995.276 Pa",Table 5,False,ok,6,35.158,sim,25,25,
+01-24_Xu_2023,8,35.591,°C,"test5 W6 L6 θ70 F0.0225; ΔT 9.100, dP 4831.741 Pa",Table 5,False,ok,6,35.591,sim,25,25,
+01-24_Xu_2023,9,34.924,°C,"test6 W6 L8 θ80 F0.025; ΔT 8.574, dP 5017.084 Pa",Table 5,False,ok,6,34.924,sim,25,25,
+01-24_Xu_2023,10,36.028,°C,"test7 W6 L10 θ50 F0.0175; ΔT 9.259, dP 2644.723 Pa",Table 5,False,ok,6,36.028,sim,25,25,
+01-24_Xu_2023,11,35.365,°C,"test8 W6 L12 θ60 F0.02; ΔT 8.743, dP 2955.277 Pa",Table 5,False,ok,6,35.365,sim,25,25,
+01-24_Xu_2023,12,35.880,°C,"test9 W8 L6 θ60 F0.025; ΔT 9.475, dP 5243.051 Pa",Table 5,False,ok,6,35.880,sim,25,25,
+01-24_Xu_2023,13,36.253,°C,"test10 W8 L8 θ50 F0.0225; ΔT 9.777, dP 3917.389 Pa",Table 5,False,ok,6,36.253,sim,25,25,
+01-24_Xu_2023,14,35.376,°C,"test11 W8 L10 θ80 F0.02; ΔT 8.976, dP 3398.199 Pa",Table 5,False,ok,6,35.376,sim,25,25,
+01-24_Xu_2023,15,35.650,°C,"test12 W8 L12 θ70 F0.0175; ΔT 9.181, dP 2565.679 Pa",Table 5,False,ok,6,35.650,sim,25,25,
+01-24_Xu_2023,16,36.936,°C,"test13 W10 L6 θ50 F0.02; ΔT 10.492, dP 3777.817 Pa",Table 5,False,ok,6,36.936,sim,25,25,
+01-24_Xu_2023,17,36.504,°C,"test14 W10 L8 θ60 F0.0175; ΔT 9.993, dP 2916.480 Pa",Table 5,False,ok,6,36.504,sim,25,25,
+01-24_Xu_2023,18,34.550,°C,"test15 W10 L10 θ70 F0.025; ΔT 8.184, dP 4301.545 Pa",Table 5,False,ok,6,34.550,sim,25,25,
+01-24_Xu_2023,19,34.848,°C,"test16 W10 L12 θ80 F0.0225; ΔT 8.563, dP 3571.145 Pa",Table 5,False,ok,6,34.848,sim,25,25,
+01-24_Xu_2023,20,35.408,°C,"optimum W1L4θ2F2 (W 4 mm, L 12 mm, θ 70°); -0.84 %",Conclusions,False,ok,6,35.408,sim,25,25,
+01-27_Li_2025,1,316.01,K,"Case 3 SIUC liquid only, total 1 g/s",Fig 8,False,ok,3,42.86,sim,25,25,
+01-27_Li_2025,2,315.69,K,Case 1 serpentine (0.32 K lower than Case 3),Section 4.1,False,ok,3,42.54,sim,25,25,
+01-27_Li_2025,3,311.63,K,Case 4 SIUC + PCM no fins,Fig 11,False,ok,3,38.48,sim,25,25,
+01-27_Li_2025,4,311.3,K,"Case 5 SIUC + PCM + Al honeycomb fins, porosity 63.99%",Fig 11,False,ok,3,38.15,sim,25,25,
+01-27_Li_2025,5,310.37,K,"Case 6 SIUC + PCM + PGHF, porosity 63.99%",Fig 11,False,ok,3,37.22,sim,25,25,
+01-27_Li_2025,6,312.63,K,"Fin 0.6 g/s total, PGHF",Fig 13,False,ok,3,39.48,sim,25,25,
+01-27_Li_2025,7,310.37,K,Fin 1.0 g/s,Fig 13,False,ok,3,37.22,sim,25,25,
+01-27_Li_2025,8,309.44,K,Fin 1.6 g/s,Fig 13,False,ok,3,36.29,sim,25,25,
+01-27_Li_2025,9,310.8,K,"porosity 23.33%, Fin 1.0 g/s",Fig 15,False,ok,3,37.65,sim,25,25,
+01-27_Li_2025,10,310.38,K,porosity 45.68% (optimal),Fig 15 / Abstract,False,ok,3,37.23,sim,25,25,
+01-27_Li_2025,11,310.67,K,Tmax at high porosity end,Section 4.4,False,ok,3,37.52,sim,25,25,
+01-27_Li_2025,12,5.32,K,reduction vs serpentine cold plate,Abstract,False,drop,3,NA,sim,25,25,"a temperature reduction, not a peak temperature"
+01-28_Malik_2018,1,33; 13.5; 21.9; 30.4; 39.2,°C,"1C, no cooling / coolant 10/20/30/40 °C",Table 5,False,ok,1,33,exp,20,NA,
+01-28_Malik_2018,2,42.7; 15.3; 23.4; 31.3; 40.3,°C,"2C, no cooling / 10/20/30/40 °C",Table 5,False,ok,2,42.7,exp,20,NA,
+01-28_Malik_2018,3,48.6; 19.5; 26.3; 32.7; 41.4,°C,"3C, no cooling / 10/20/30/40 °C",Table 5,False,ok,3,48.6,exp,20,NA,
+01-28_Malik_2018,4,56.5; 21.4; 28; 34.1; 43.3,°C,"4C, no cooling / 10/20/30/40 °C",Table 5,False,ok,4,56.5,exp,20,NA,
+01-28_Malik_2018,5,43.3,°C,"4C; conclusions say coolant 20 °C, Table 5 lists it under 40 °C",Conclusions vs Table 5,False,fix,4,43.3,exp,20,40,Table 5 places it under 40 °C coolant; conclusion typo
+01-29_An_2017,1,37.1; 62.1; 72.8,°C,"module natural convection, 1C/3C/5C",Section 3.2.1,False,ok,1,37.1,exp,25,NA,
+01-29_An_2017,2,36.5 to 30.1,°C,"module 1C, Re 12.15 to 97.26",Section 3.2.1,False,ok,1,36.5,exp,25,25,
+01-29_An_2017,3,41.8,°C,"module 3C, Re 48.63",Section 3.2.1,False,ok,3,41.8,exp,25,25,
+01-29_An_2017,4,47.7,°C,"module 5C, Re 145.89 (outlet fully vapor after 700 s)",Section 3.2.1,False,ok,5,47.7,exp,25,25,
+01-29_An_2017,5,43,°C,"module 5C, Re 194.52",Section 3.2.1,False,ok,5,43,exp,25,25,
+01-29_An_2017,6,36.6,°C,"module 5C, Re 291.78",Section 3.2.1,False,ok,5,36.6,exp,25,25,
+01-30_Chen_2022,1,306.1,K,"initial design, sim, 2.5C 10 min (33.0 °C)",Section 2.5,False,drop,NA,32.95,sim,25,NA,"value during 2.5C fast charging, not discharge"
+01-30_Chen_2022,2,305.64,K,"optimal design, surrogate output",Table 4,False,drop,NA,32.49,sim,25,NA,surrogate output during 2.5C fast charging
+01-30_Chen_2022,3,33.0; 33.8,°C,initial design sim; exp,Table 5,False,drop,NA,33.0,sim,25,NA,"value during 2.5C fast charging, not discharge"
+01-30_Chen_2022,4,32.5; 33.1,°C,optimal design sim; exp,Table 5,False,drop,NA,32.5,sim,25,NA,"value during 2.5C fast charging, not discharge"
+01-30_Chen_2022,5,0.7 (2.1%),°C,decrease optimal vs initial,Section 4.2,False,drop,NA,NA,sim,25,NA,"temperature decrease during charging, not a peak"
+01-33_Khoharo_2026,1,58,°C,"highest cell (T9) 1C charge, no cooling",Table 4,False,drop,NA,58,exp,31,NA,value during 1C charging
+01-33_Khoharo_2026,2,42.6,°C,"highest cell (T12) 1C charge, LC 300 ml/min",Table 4,False,drop,NA,42.6,exp,31,31,value during 1C charging
+01-33_Khoharo_2026,3,60.8,°C,"highest cell (T5) 1C discharge, no cooling",Table 4,False,ok,1,60.8,exp,31,NA,
+01-33_Khoharo_2026,4,44.9,°C,"highest cell (T12) 1C discharge, LC 300 ml/min",Table 4,False,ok,1,44.9,exp,31,31,
+01-33_Khoharo_2026,5,84.4,°C,"highest cell (T9) 2C charge, no cooling",Table 4,False,drop,NA,84.4,exp,31,NA,value during 2C charging
+01-33_Khoharo_2026,6,57.4,°C,"highest cell (T12) 2C charge, LC 400 ml/min",Table 4,False,drop,NA,57.4,exp,31,31,value during 2C charging
+01-33_Khoharo_2026,7,94.7,°C,"highest cell (T9) 2C discharge, no cooling",Table 4,False,ok,2,94.7,exp,31,NA,
+01-33_Khoharo_2026,8,62.9,°C,"highest cell (T12) 2C discharge, LC 400 ml/min",Table 4,False,ok,2,62.9,exp,31,31,
+01-33_Khoharo_2026,9,93.9,°C,"highest cell (T5) 3C charge, no cooling",Table 4,False,drop,NA,93.9,exp,31,NA,value during 3C charging
+01-33_Khoharo_2026,10,60,°C,"highest cell (T11) 3C charge, LC 600 ml/min",Table 4,False,drop,NA,60,exp,31,31,value during 3C charging
+01-33_Khoharo_2026,11,119.2,°C,"highest cell (T8) 3C discharge, no cooling",Table 4,False,ok,3,119.2,exp,31,NA,
+01-33_Khoharo_2026,12,77.1,°C,"highest cell (T11) 3C discharge, LC 600 ml/min",Table 4,False,ok,3,77.1,exp,31,31,
+01-33_Khoharo_2026,13,57 to 37,°C,"1C, no cooling vs 300 ml/min (35% reduction)",Abstract; Conclusions,False,drop,1,57,exp,31,NA,"summary figure; mode unclear, does not match Table 4"
+01-36_Dubey_2021,1,43.78,°C,"max cell T, immersion 2C 6 LPM, fine grid",Table 8,False,ok,2,43.78,sim,25,25,
+01-36_Dubey_2021,2,44,°C,"hottest cell, immersion, 2C, 6 LPM",Section 3.1,False,ok,2,44,sim,25,25,
+01-36_Dubey_2021,3,64,°C,"hottest cell, cold plate, 2C, 6 LPM",Section 3.1,False,ok,2,64,sim,25,25,
+01-37_Liu_2026,1,337.74,K,"validation exp, 5C, initial 298 K",Sec 2.3.3,False,drop,5,64.59,exp,24.85,NA,"peak of average battery temperature curve (Fig 4a), from ref"
+01-37_Liu_2026,2,337.42,K,"validation sim, 5C, initial 298 K",Sec 2.3.3,False,drop,5,64.27,sim,24.85,NA,"peak of average battery temperature, validation"
+01-37_Liu_2026,3,323.00,K,"validation exp, 3C",Sec 2.3.3,False,drop,3,49.85,exp,24.85,NA,"peak of average battery temperature curve, from ref"
+01-37_Liu_2026,4,323.24,K,"validation sim, 3C",Sec 2.3.3,False,drop,3,50.09,sim,24.85,NA,"peak of average battery temperature, validation"
+01-37_Liu_2026,5,317.2,K,"Tamb 293 K, 2 channels, 5C, sim",Sec 3.1 / Fig 6,False,ok,5,44.05,sim,19.85,26.85,
+01-37_Liu_2026,6,319.2,K,"Tamb 343 K, 2 channels, 5C",Sec 3.1,False,ok,5,46.05,sim,69.85,26.85,
+01-37_Liu_2026,7,317.56,K,"2 channels, 0.1 m/s per channel, Tamb 303 K, 5C",Sec 3.2 / Fig 8,False,ok,5,44.41,sim,29.85,NA,
+01-37_Liu_2026,8,316.01,K,"6 channels, 0.1 m/s per channel",Sec 3.2,False,ok,5,42.86,sim,29.85,NA,
+01-37_Liu_2026,9,317.56,K,"Vin 0.1 m/s, 2 channels, 5C",Sec 3.3,False,ok,5,44.41,sim,NA,26.85,
+01-37_Liu_2026,10,316.10,K,"Vin 0.6 m/s, 2 channels",Sec 3.3,False,ok,5,42.95,sim,NA,26.85,
+01-38_Ahmed_2026,1,36,°C,"all CPs stable level within 250 s, M3, Tin 30 °C, 0.1 m/s",Sec 5.1,False,drop,3,36,sim,45,30,"intermediate stable level at 250 s, not peak"
+01-38_Ahmed_2026,2,46.3,°C,"periodic converging-diverging MCP, M3, end of discharge",Sec 5.1,False,ok,3,46.3,sim,45,30,
+01-38_Ahmed_2026,3,51,°C,"M1 case A1, Tin 30 °C, 0.025 m/s",Sec 5.2,False,ok,3,51,sim,45,30,
+01-38_Ahmed_2026,4,45.9,°C,"M1 case B2, Tin 35 °C, 0.075 m/s, final 30 s",Sec 5.2,False,ok,3,45.9,sim,45,35,
+01-38_Ahmed_2026,5,42.5,°C,"M1 case C2, Tin 40 °C, 0.15 m/s, for ~1120 s",Sec 5.2,False,drop,3,42.5,sim,45,40,intermediate plateau; peak for C2 is 46.4
+01-38_Ahmed_2026,6,46.4,°C,"M1 case C2, final stage",Sec 5.2,False,ok,3,46.4,sim,45,40,
+01-38_Ahmed_2026,7,54.2,°C,"M2 case E1, Tin 30 °C, 0.025 m/s",Sec 5.3,False,ok,3,54.2,sim,45,30,
+01-38_Ahmed_2026,8,46.5,°C,"M2 case F2, Tin 35 °C, 0.1 m/s, end",Sec 5.3,False,ok,3,46.5,sim,45,35,
+01-38_Ahmed_2026,9,45.7,°C,"M2 case F3, Tin 35 °C, 0.15 m/s, end",Sec 5.3,False,ok,3,45.7,sim,45,35,
+01-38_Ahmed_2026,10,54,°C,"M3 case H1, Tin 25 °C, 0.025 m/s",Sec 5.4,False,ok,3,54,sim,45,25,
+01-39_Dagnaw_2026,1,315.3,K,"serpentine, 9.84 L/min (42.3 °C)",Conclusion / Table 5,False,ok,NA,42.3,sim,25,NA,
+01-39_Dagnaw_2026,2,45.0,°C,parallel flow baseline,Table 5,False,ok,NA,45.0,sim,25,NA,
+01-39_Dagnaw_2026,3,42.5,°C,6C discharge with liquid cooling,Fig 5 text,False,ok,6,42.5,sim,25,NA,
+01-39_Dagnaw_2026,4,70 / ~55 / ~40,°C,cell spacing 0 / 50 / 150–200 mm; optimum 2–4 mm,Fig 9 text,False,ok,NA,70,sim,25,NA,
+01-40_Kwon_2026,1,37.25,°C,"centerline, total HGR, 4C; dT 1.88 °C",Fig 5,False,ok,4,37.25,sim,NA,NA,
+01-40_Kwon_2026,2,40.29,°C,"centerline, local HGR, 4C, at x/H=0.1; dT 6.86 °C (3.65x)",Fig 5,False,ok,4,40.29,sim,NA,NA,
+01-40_Kwon_2026,3,>50,°C,"ReDh=10, all w1",Fig 17(c),True,ok,4,50,sim,NA,25,
+01-40_Kwon_2026,4,38-42,°C,ReDh=20,Fig 17(c),False,ok,4,38,sim,NA,25,
+01-40_Kwon_2026,5,below 35,°C,ReDh>=40,Fig 17(c),True,drop,4,35,sim,NA,25,"only an upper bound, no definite peak value"
+02-01_Xie_2017,1,50.3,°C,"ITMS exp, 4C discharge, 42 °C, 7 m3/h; rise 12 °C",Fig 7(a),False,ok,4,50.3,exp,42,42,
+02-01_Xie_2017,2,44.8,°C,"ITMS exp, 4C charge peak, 42 °C, 7 m3/h",Fig 7(a),False,drop,4,44.8,exp,42,42,"peak during 4C charge, not discharge"
+02-01_Xie_2017,3,47.7,°C,"ITMS exp, 4C discharge, 42 °C, 18 m3/h; rise 9.3 °C",Fig 7(b),False,ok,4,47.7,exp,42,42,
+02-01_Xie_2017,4,44.2,°C,"ITMS exp, 4C charge, 42 °C, 18 m3/h",Fig 7(b),False,drop,4,44.2,exp,42,42,"peak during 4C charge, not discharge"
+02-01_Xie_2017,5,46.2,°C,"ITMS, 7 m3/h, 35 °C, beta=0, discharge; rise 12.7 °C",Fig 8(a),False,ok,4,46.2,exp,35,35,
+02-01_Xie_2017,6,46.3,°C,"ITMS, 7 m3/h, 35 °C, 0<beta<1, discharge; rise 11.1 °C",Fig 8(b),False,ok,4,46.3,exp,35,35,
+02-01_Xie_2017,7,43.5 / 40.4,°C,"ITMS, 24 m3/h, 35 °C, beta=0, discharge/charge; rise 9.5/3.7 °C",Fig 8(c),False,ok,4,43.5,exp,35,35,
+02-01_Xie_2017,8,43.1 / 40.1,°C,"ITMS, 24 m3/h, 35 °C, 0<beta<1, discharge/charge; rise 8.1/3.3 °C",Fig 8(d),False,ok,4,43.1,exp,35,35,
+02-01_Xie_2017,9,46.1 / 43.3,°C,"ITMS, 24 m3/h, 42 °C, 0<beta<1, discharge/charge; rise 8.0/2.3 °C",Fig 8(e),False,ok,4,46.1,exp,42,42,
+02-01_Xie_2017,10,49.3 / 44.3,°C,"ITMS, 24 m3/h, 42 °C, beta=1, discharge/charge; rise 9.5/5 °C",Fig 8(f),False,ok,4,49.3,exp,42,42,
+02-01_Xie_2017,11,46 / 50.3,°C,"ITMS, 4C discharge, 35 / 42 °C",Fig 9(a),False,ok,4,46,exp,35,35,
+02-01_Xie_2017,12,"49.3, 48.1, 47.1, 46.2, 44.6, 43.3, 42.3",°C,"ACS single 4C discharge, 35 °C, 50-500 m3/h",Table 3,False,ok,4,49.3,sim,35,35,
+02-01_Xie_2017,13,"55.9, 54.8, 53.8, 52.9, 51.4, 50.1, 49.1",°C,"ACS single 4C discharge, 42 °C, 50-500 m3/h",Table 3,False,ok,4,55.9,sim,42,42,
+02-01_Xie_2017,14,49.5 / 56,°C,"ACS, 100 m3/h, 35 °C, first cycle / second discharge",Fig 10(a),False,ok,4,49.5,sim,35,35,
+02-01_Xie_2017,15,49.0,°C,"ACS, 200 m3/h, 35 °C, end 2nd discharge; rise 14.0 °C",Fig 10(a),False,ok,4,49.0,sim,35,35,
+02-01_Xie_2017,16,45.1,°C,"ACS, 300 m3/h, two cycles",Fig 10(a),False,ok,4,45.1,sim,35,35,
+02-01_Xie_2017,17,"44.6, 46.4, 47.2, 48.0, 48.8, 49.2",°C,"ITMS mode 1 (PCM only discharge, PCM+air 300 m3/h charge), cycles 1-6, 4C",Fig 11(a),False,ok,4,44.6,sim,35,NA,
+02-01_Xie_2017,18,"43.9, 46.7, 48.5, 51.0",°C,"ITMS mode 2 (100 m3/h), cycles 1-4",Fig 11(b),False,ok,4,43.9,sim,35,NA,
+02-05_kong_2020,1,above 80,°C,"natural convection pack, end 3C discharge, Tamb 30 °C, sim",Sec 3.1 / Fig 4,True,ok,3,80,sim,30,NA,
+02-05_kong_2020,2,49.5 → 41.1,°C,"cell-to-cell spacing s 2 → 5 mm, end 3C, 30 °C, 0.2 m/s, sim",Sec 3.2.1 / Fig 7a,False,ok,3,49.5,sim,30,NA,
+02-05_kong_2020,3,41.1,°C,"chosen design, end 3C discharge, Tamb 30 °C, sim",Abstract,False,ok,3,41.1,sim,30,NA,
+02-05_kong_2020,4,1.5,°C,"difference in Tmax 3 vs 6 channels, end 3C discharge",Sec 3.3.1,False,drop,3,1.5,sim,30,NA,"difference in Tmax between channel counts, not a peak"
+02-05_kong_2020,5,30.5,°C,6 channels end of charge,Sec 3.3.1,False,drop,NA,30.5,sim,30,NA,"end of charge contour temperature, not discharge peak"
+02-05_kong_2020,6,1.27,°C,"decrease of Tmax from 0.1 to 0.5 m/s, end 3C",Sec 3.3.2 / Fig 11a,False,drop,3,1.27,sim,30,NA,"decrease in Tmax, not a peak value"
+02-05_kong_2020,7,20–30,°C,"exp Tmax and Tmin range, 1.5C cycling",Sec 3.4.2,False,drop,1.5,30,exp,21,20,"range only, no specific peak value stated"
+02-05_kong_2020,8,52.1 / 73.6,°C,"Tamb 40 °C, inlet 25 °C, 0.2 / 0.001 m/s, end 3C",Sec 3.5.1,False,ok,3,52.1,sim,40,25,
+02-05_kong_2020,9,40.7,°C,"control strategy, Tamb 30 °C, end 3C each cycle; Tmin 37 °C, liquid fraction 80%",Sec 3.5.3,False,ok,3,40.7,sim,30,NA,
+02-05_kong_2020,10,50.1,°C,"control, Tamb 40 °C, cycle 1; dT 10.1 °C",Sec 3.5.3,False,ok,3,50.1,sim,40,25,
+02-05_kong_2020,11,39.4,°C,"control, Tamb 40 °C, last two cycles; Tmin 35.2 °C, liquid fraction 49.6%",Sec 3.5.3,False,ok,3,39.4,sim,40,25,
+02-09_Bai_2017,1,312.36,K,"plate height 5 cm, 1×10−3 kg s−1, spacing 4 mm, 2C",Section 3.1,False,ok,2,39.21,sim,26.85,26.85,
+02-09_Bai_2017,2,4.04,K,"decrease in Tmax, flow 0.25 to 3 ×10−3 kg s−1",Section 3.3,False,drop,2,4.04,sim,26.85,26.85,"decrease in Tmax, not a peak temperature"
+02-09_Bai_2017,3,<313,K,"flow >1×10−3 kg s−1, end of 2C",Section 3.3,True,drop,2,39.85,sim,26.85,26.85,"threshold bound, not a reported peak value"
+02-09_Bai_2017,4,>410,K,without PCM/water plate after 5 cycles,Section 3.6,True,fix,2,136.85,sim,26.85,NA,"lower bound, uncooled module after 5 cycles; kelvin converted"
+02-09_Bai_2017,5,>310,K,with PCM/water plate after first cycle,Section 3.6,True,drop,2,36.85,sim,26.85,26.85,"bound after first cycle, not the peak value"
+02-12_Huang_2018,1,<44,°C,"all modules, 1C",Section 3.2,True,ok,1,44,exp,35,NA,
+02-12_Huang_2018,2,42.63 / 42.11 / 41.44,°C,"Pure PCM / PCM-HP-Air / PCM-HP-Liquid, 2C",Section 3.2,False,ok,2,42.63,exp,35,NA,
+02-12_Huang_2018,3,45.5 / 44.84 / 43.87,°C,"Pure PCM / PCM-HP-Air / PCM-HP-Liquid, 3C",Section 3.2,False,ok,3,45.5,exp,35,NA,
+02-12_Huang_2018,4,40.4 / 39.9,°C,"HP-Air / HP-Liquid after 5th cycle, 1C",Section 3.3,False,ok,1,40.4,exp,35,NA,
+02-12_Huang_2018,5,55,°C,"Pure PCM after 5 cycles, 2C",Section 3.3,False,ok,2,55,exp,35,NA,
+02-12_Huang_2018,6,<45,°C,"HP-Liquid over 5 cycles, 2C",Section 3.3,True,ok,2,45,exp,35,NA,
+02-12_Huang_2018,7,78,°C,"Pure PCM after 5th cycle, 3C",Section 3.3,False,ok,3,78,exp,35,NA,
+02-12_Huang_2018,8,within 50,°C,"HP-Liquid steady state, 3C","Section 3.3, Abstract",True,ok,3,50,exp,35,NA,
+02-13_Lv_2016,1,42.8,°C,"no PCM, 1C","Sec 4.2, Fig 5a",False,ok,1,42.8,exp,NA,NA,
+02-13_Lv_2016,2,38.5,°C,"L-CPCM, 1C",Sec 4.2,False,ok,1,38.5,exp,NA,NA,
+02-13_Lv_2016,3,61.8,°C,"no PCM, 2.5C",Sec 4.2,False,ok,2.5,61.8,exp,NA,NA,
+02-13_Lv_2016,4,47.6,°C,"L-CPCM, 2.5C",Sec 4.2,False,ok,2.5,47.6,exp,NA,NA,
+02-13_Lv_2016,5,52.6,°C,"L-CPCM no fins, 3.5C","Sec 4.3, Conclusions",False,ok,3.5,52.6,exp,NA,NA,
+02-15_Azizi_2016,1,56,°C,"bare cells, 2C, ambient","Sec 4.1, Fig 8",False,ok,2,56,exp,30,NA,
+02-15_Azizi_2016,2,62.5,°C,"bare cells, 3C ambient","Sec 4.1, Fig 9",False,ok,3,62.5,exp,30,NA,
+02-15_Azizi_2016,3,46.5,°C,"PCM+Al mesh, 3C ambient",Sec 4.1,False,ok,3,46.5,exp,30,NA,
+02-15_Azizi_2016,4,58.3,°C,"bare, 2C hot","Sec 4.2, Fig 13",False,ok,2,58.3,exp,50,NA,
+02-15_Azizi_2016,5,44.5,°C,"PCM+Al mesh, 2C hot",Sec 4.2,False,ok,2,44.5,exp,50,NA,
+02-15_Azizi_2016,6,63.8,°C,"bare, 2.5C hot","Sec 4.2, Fig 14",False,ok,2.5,63.8,exp,50,NA,
+02-15_Azizi_2016,7,48.2,°C,"PCM+Al mesh, 2.5C hot",Sec 4.2,False,ok,2.5,48.2,exp,50,NA,
+02-16_Huang_2021,1,34.5,°C,"all modules, 1C","Sec 3.3, Fig 15",False,ok,1,34.5,exp,NA,NA,
+02-16_Huang_2021,2,43,°C,"no cooling, 3C",Sec 3.3,False,ok,3,43,exp,NA,NA,
+02-16_Huang_2021,3,40,°C,"SBS@PA/EG, 3C",Sec 3.3,False,ok,3,40,exp,NA,NA,
+02-16_Huang_2021,4,46,°C,"SBS@PA/EG, 5C","Abstract, Conclusions",False,ok,5,46,exp,NA,NA,
+02-16_Huang_2021,5,>54,°C,"no cooling, 10 cycles 5C, after 3rd cycle","Sec 3.3, Fig 17",True,ok,5,54,exp,NA,NA,
+02-16_Huang_2021,6,<51,°C,"SBS@PA/EG, 10 cycles 5C, after 3rd cycle","Sec 3.3, Fig 17",True,ok,5,51,exp,NA,NA,
+02-17x_Hussain_2016,1,36,°C,"natural air, end of charge, cell 3, 0.5 C",Sec 3.1 Fig 4,False,drop,NA,36,exp,25,NA,"temperature at end of charging, not discharge"
+02-17x_Hussain_2016,2,35.4,°C,"natural air, 0.5 C discharge, cell 3",Sec 3.1 Fig 4,False,ok,0.5,35.4,exp,25,NA,
+02-17x_Hussain_2016,3,34.0,°C,"pure paraffin, end of charge, cell 3",Sec 3.1 Fig 5,False,drop,NA,34.0,exp,25,NA,"temperature at end of charging, not discharge"
+02-17x_Hussain_2016,4,33.0,°C,"pure paraffin, 0.5 C discharge (6.8% drop vs air)",Sec 3.1 Fig 5,False,ok,0.5,33.0,exp,25,NA,
+02-17x_Hussain_2016,5,32.8,°C,"Ni foam-paraffin (0.97, 30 PPI), charge",Sec 3.1 Fig 6,False,drop,NA,32.8,exp,25,NA,temperature during charging phase
+02-17x_Hussain_2016,6,31.0,°C,"Ni foam-paraffin, 0.5 C discharge (12.40% vs air, 6% vs PCM)",Sec 3.1 Fig 6,False,ok,0.5,31.0,exp,25,NA,
+02-17x_Hussain_2016,7,52.3,°C,"natural air, 1.5 C",Sec 3.1 Fig 7a,False,ok,1.5,52.3,exp,25,NA,
+02-17x_Hussain_2016,8,44.0,°C,"pure paraffin, 1.5 C (15.74% lower than air)",Sec 3.1 Fig 7a,False,ok,1.5,44.0,exp,25,NA,
+02-17x_Hussain_2016,9,41,°C,"Ni foam-paraffin, 1.5 C (21.57% lower than air)",Sec 3.1,False,ok,1.5,41,exp,25,NA,
+02-17x_Hussain_2016,10,65.45,°C,"natural air, 2 C",Sec 3.1 Fig 7b,False,ok,2,65.45,exp,25,NA,
+02-17x_Hussain_2016,11,45,°C,"Ni foam-paraffin, 2 C (31.19% lower than air)",Sec 3.1,False,ok,2,45,exp,25,NA,
+02-25_Zhu_2025,1,336.05,K,"no PCM, 3C, h=10",Sec 4.3,False,ok,3,62.9,sim,25,NA,
+02-25_Zhu_2025,2,360.93,K,"no PCM, 4C, h=10",Sec 4.3,False,ok,4,87.78,sim,25,NA,
+02-25_Zhu_2025,3,389.39,K,"no PCM, 5C, h=10",Sec 4.3,False,ok,5,116.24,sim,25,NA,
+02-27_Peng_2022,1,47.7,°C,"exp module, 2C discharge, 25 °C ambient",Sec 2.1,False,ok,2,47.7,exp,25,NA,
+02-27_Peng_2022,2,0.2,°C,"reduction with vs without PCM, end of 0.5C",Sec 3.2,False,drop,0.5,0.2,sim,25,NA,"difference with vs without PCM, not a peak temperature"
+02-27_Peng_2022,3,1,°C,"reduction with vs without PCM, end of 1C",Sec 3.2,False,drop,1,1,sim,25,NA,"difference with vs without PCM, not a peak temperature"
+02-27_Peng_2022,4,2,°C,"reduction with vs without PCM, end of 2C",Sec 3.2,False,drop,2,2,sim,25,NA,"difference with vs without PCM, not a peak temperature"
+02-27_Peng_2022,5,>50 / >60,°C,"2C discharge/2C charge, 10 min rest, cycle 1 / after cycle 2",Sec 3.4,True,fix,cycle,50,sim,25,NA,discharge-charge cycling; peak may include 2C charging
+02-27_Peng_2022,6,<50 / <55,°C,"2C discharge/1C charge, 30 min rest, cycle 1 / later cycles",Sec 3.4,True,fix,cycle,50,sim,25,NA,discharge-charge cycling with 1C charge; bound value
+02-28_Bai_2019,1,310.249 / 310.039 / 309.850 / 309.650,K,"n=6, w=60/75/90/105 mm, d=2/2.5/3/3.5 mm (No.1-4)",Table 4,False,ok,2,37.10,sim,26.85,26.85,
+02-28_Bai_2019,2,310.235 / 310.056 / 309.659 / 309.797,K,"n=9, No.5-8",Table 4,False,ok,2,37.09,sim,26.85,26.85,
+02-28_Bai_2019,3,310.155 / 309.922 / 309.866 / 309.737,K,"n=12, No.9-12",Table 4,False,ok,2,37.01,sim,26.85,26.85,
+02-28_Bai_2019,4,310.039 / 309.937 / 309.815 / 309.689,K,"n=16 (Table 3 says 15), No.13-16",Table 4,False,ok,2,36.89,sim,26.85,26.85,
+02-28_Bai_2019,5,309.571,K,"A4B4C4 (Tmax-optimal), dTmax 5.510 K, dP 0.169 Pa",Table 6,False,ok,2,36.42,sim,26.85,26.85,
+02-28_Bai_2019,6,311.205,K,"A2B1C3 (dTmax-optimal), dTmax 5.152 K, dP 0.306 Pa",Table 6,False,ok,2,38.06,sim,26.85,26.85,
+02-28_Bai_2019,7,309.597,K,"A3B4C4 (dP-optimal), dTmax 5.503 K, dP 0.121 Pa",Table 6,False,ok,2,36.45,sim,26.85,26.85,
+02-30_Saudi_2025,1,76.4,°C,"natural convection, single cell, 2C/3C cyclic, exp",Section 3.5,False,ok,3,76.4,exp,NA,NA,
+02-30_Saudi_2025,2,59.6,°C,"PARA-Block, reduction 22 %, exp",Section 3.6,False,ok,3,59.6,exp,NA,NA,
+02-30_Saudi_2025,3,57.6,°C,"RT-54 HC, reduction 24.6 %, exp",Section 3.6,False,ok,3,57.6,exp,NA,NA,
+02-30_Saudi_2025,4,50.9,°C,"RT-44 HC, reduction 33.4 %, exp",Section 3.6,False,ok,3,50.9,exp,NA,NA,
+02-30_Saudi_2025,5,51.9,°C,"RT-35 HC, reduction 32.1 %, exp",Section 3.6,False,ok,3,51.9,exp,NA,NA,
+02-30_Saudi_2025,6,34.4,°C,"RT-35 HC + 12 % EG, exp",Section 3.7,False,ok,3,34.4,exp,NA,NA,
+02-30_Saudi_2025,7,38.9,°C,"RT-44 HC + 12 % EG, exp",Section 3.7,False,ok,3,38.9,exp,NA,NA,
+02-30_Saudi_2025,8,38.5,°C,"RT-44 HC + 15 % EG, exp",Section 3.7,False,ok,3,38.5,exp,NA,NA,
+02-30_Saudi_2025,9,36.3,°C,"RT-35 HC + 6 % EG, exp",Section 3.7,False,ok,3,36.3,exp,NA,NA,
+02-30_Saudi_2025,10,37,°C,"RT-35 HC + 3 % EG (almost), exp",Section 3.7,False,ok,3,37,exp,NA,NA,
+02-30_Saudi_2025,11,41.5,°C,"4-cell module, natural convection, exp",Section 3.9,False,fix,1,41.5,exp,NA,NA,"module cycled at 0.5C charge, 1C discharge"
+02-30_Saudi_2025,12,32.3,°C,"4-cell module, pure RT-35 HC, exp",Section 3.9,False,fix,1,32.3,exp,NA,NA,"module cycled at 0.5C charge, 1C discharge"
+02-30_Saudi_2025,13,29.7,°C,"4-cell module, RT-35 HC + 12 % EG (~28 % reduction vs natural), exp",Section 3.9,False,fix,1,29.7,exp,NA,NA,"module cycled at 0.5C charge, 1C discharge"
+02-31_Chen_2020,1,77.3,°C,"Sanyo, extreme (closed Al tube), 2C, exp",Section 3.1,False,ok,2,77.3,exp,25,NA,
+02-31_Chen_2020,2,66.2,°C,"Sanyo, natural convection, 2C, exp",Section 3.1,False,ok,2,66.2,exp,25,NA,
+02-31_Chen_2020,3,54.5,°C,"Sanyo, PCM, 2C (11.7 °C below natural), exp",Section 3.1,False,ok,2,54.5,exp,25,NA,
+02-31_Chen_2020,4,77.8,°C,"Sanyo, extreme, average of six-cycle maxima",Section 3.1,False,ok,2,77.8,exp,25,NA,
+02-31_Chen_2020,5,54.4,°C,"Sanyo, PCM, average of six-cycle maxima (12.3 °C below natural)","Section 3.1, Conclusions",False,ok,2,54.4,exp,25,NA,
+02-31_Chen_2020,6,54.3,°C,"Sanyo, PCM+fin, average of six-cycle maxima",Section 3.1,False,ok,2,54.3,exp,25,NA,
+02-31_Chen_2020,7,40.6,°C,"Sony LFP, extreme, exp",Section 3.1,False,ok,2,40.6,exp,25,NA,
+02-31_Chen_2020,8,37.5,°C,"Sony LFP, natural convection",Section 3.1,False,ok,2,37.5,exp,25,NA,
+02-31_Chen_2020,9,35.1,°C,"Sony LFP, PCM (2.4 °C below natural; PCM+fin further 0.4 °C lower)",Section 3.1,False,ok,2,35.1,exp,25,NA,
+03-05_Zhang_2021,1,35.39,°C,"original PLH-BTMS, end of 5C discharge, sim",Table 7,False,ok,5,35.39,sim,25,25,
+03-05_Zhang_2021,2,30.03,°C,"optimized PLH-BTMS, end of 5C discharge, sim",Table 7,False,ok,5,30.03,sim,25,25,
+03-05_Zhang_2021,3,36.91,°C,"PL-BTMS (no heat pipe), 3 cycles 5C dis-1C chg",Sec 4.3.1,False,ok,5,36.91,sim,25,25,
+03-05_Zhang_2021,4,35.39,°C,"original PLH-BTMS, 3 cycles 5C dis-1C chg",Sec 4.3.1,False,ok,5,35.39,sim,25,25,
+03-05_Zhang_2021,5,30,°C,"optimized PLH-BTMS, after first 5C discharge, cycling",Sec 4.3.1,False,ok,5,30,sim,25,25,
+03-05_Zhang_2021,6,57.3,°C,"cell 2 peak, original PLH-BTMS, TR",Sec 4.3.2,False,drop,NA,57.3,sim,25,25,"thermal runaway propagation case, abuse condition"
+03-05_Zhang_2021,7,114.96,°C,"cell 2 peak, PL-BTMS, TR",Sec 4.3.2,False,drop,NA,114.96,sim,25,25,"thermal runaway propagation case, abuse condition"
+03-05_Zhang_2021,8,145.54,°C,"cell 2 peak, optimized PLH-BTMS, TR",Sec 4.3.2,False,drop,NA,145.54,sim,25,25,"thermal runaway propagation case, abuse condition"
+03-22_Xue_2026,1,17,°C,"end-of-discharge T, adiabatic, initial 0 °C, 0.5C",Sec 5.1.1,False,ok,0.5,17,exp,0,NA,
+03-22_Xue_2026,2,45,°C,"end-of-discharge T, adiabatic, initial 0 °C, 2C",Sec 5.1.1,False,ok,2,45,exp,0,NA,
+07-01_CFD-and-ANN-based-optimization-of-perforated-baff_2026_Inter,1,31.7,°C,"alpha 1.0 mm, theta 0°, 2.1 °C below base",Sect 3.1,False,ok,2,31.7,sim,25,25,
+07-01_CFD-and-ANN-based-optimization-of-perforated-baff_2026_Inter,2,32.44,°C,"alpha 1.75 mm, theta 0°, 1.36 °C below base",Sect 3.1,False,ok,2,32.44,sim,25,25,
+07-01_CFD-and-ANN-based-optimization-of-perforated-baff_2026_Inter,3,31.466,°C,"minimum, Right, theta 5°, alpha 1.25 mm; 2.334 °C below base",Sect 3.4,False,ok,2,31.466,sim,25,25,
+07-01_CFD-and-ANN-based-optimization-of-perforated-baff_2026_Inter,4,31.467,°C,"ANN predicted min, Right, theta 5°, alpha 1.25 mm",Fig 15,False,ok,2,31.467,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,1,50.2,°C,"bottom cooling, 3C",Sect 3.1,False,ok,3,50.2,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,2,44.3,°C,"pure immersion, Novec 7500, 3C",Sect 3.1,False,ok,3,44.3,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,3,38.3,°C,"metal foam immersion, 3C",Sect 3.1,False,ok,3,38.3,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,4,~38.5,°C,"foam thickness/width study, 90% porosity, 20 PPI, deviation 0.2 °C",Sect 3.2,True,ok,3,38.5,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,5,38.44,°C,"Novec 649, silver foam",Table B.1,False,ok,3,38.44,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,6,37.43,°C,Novec 7000,Table B.1,False,ok,3,37.43,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,7,37.98,°C,Novec 7100,Table B.1,False,ok,3,37.98,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,8,37.80,°C,Novec 7200,Table B.1,False,ok,3,37.80,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,9,38.30,°C,Novec 7300,Table B.1,False,ok,3,38.30,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,10,38.37,°C,Novec 7500,Table B.1,False,ok,3,38.37,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,11,37.47,°C,Novec 7600,Table B.1,False,ok,3,37.47,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,12,38.45,°C,FC-3284,Table B.1,False,ok,3,38.45,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,13,38.47,°C,FC-72,Table B.1,False,ok,3,38.47,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,14,38.48,°C,FC-84,Table B.1,False,ok,3,38.48,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,15,38.83,°C,FC-770,Table B.1,False,ok,3,38.83,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,16,38.51,°C,FC-3283,Table B.1,False,ok,3,38.51,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,17,38.88,°C,FC-40,Table B.1,False,ok,3,38.88,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,18,38.91,°C,FC-43,Table B.1,False,ok,3,38.91,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,19,35.74,°C,Ester,Table B.1,False,ok,3,35.74,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,20,35.77,°C,Mineral oil,Table B.1,False,ok,3,35.77,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,21,37.58,°C,Silicone oil,Table B.1,False,ok,3,37.58,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,22,37.75,°C,Opteon 2P50,Table B.1,False,ok,3,37.75,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,23,38.46,°C,Opteon SF10,Table B.1,False,ok,3,38.46,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,24,37.87,°C,HFO-1336mzz-Z,Table B.1,False,ok,3,37.87,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,25,37.55,°C,HFE-347E,Table B.1,False,ok,3,37.55,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,26,38.22,°C,TMC-7300E,Table B.1,False,ok,3,38.22,sim,25,25,
+07-02_Comprehensive-feasibility-study-on-metal-foam-use-in-single-,27,35.7,°C,"oil, silver foam (text)",Sect 3.4,False,ok,3,35.7,sim,25,25,
+07-06_Enhancing-high-density-battery-performance-through-innovati_,1,29.64 / 37.53 / 54.04 / 30.34 / 42.32 / 47.38,°C,"Novec 7500 / Ester / Mineral oil / PAO / Shell / Silicon oil, 3C, 0.0159 kg/s",Table 6,False,ok,3,29.64,sim,20,20,
+07-06_Enhancing-high-density-battery-performance-through-innovati_,2,30.14 -> 25.34,°C,nozzle diameter 4 mm -> 0.5 mm,Fig 4a,False,ok,3,30.14,sim,20,20,
+07-06_Enhancing-high-density-battery-performance-through-innovati_,3,25.92 / 27.31,°C,"offset 0 mm / +5 mm toward inlet, 60°",Fig 4b,False,ok,3,25.92,sim,20,20,
+07-06_Enhancing-high-density-battery-performance-through-innovati_,4,25.66 / 25.92 / 25.91,°C,lowest at 45° (0 mm) / 60° (0 mm) / 75° (-5 mm),Fig 5a,False,ok,3,25.66,sim,20,20,
+07-06_Enhancing-high-density-battery-performance-through-innovati_,5,25.63 / 25.50 / 25.53 / 25.46 / 25.30,°C,"TOPSIS rank 1-5 (d 0.47/0.41/0.33/0.25/0.10 mm, angle 88.16/86.32/84.48/82.65/78.97°) predicted",Table 10,False,ok,3,25.63,sim,20,20,
+07-06_Enhancing-high-density-battery-performance-through-innovati_,6,25.43,°C,"optimum verified (0.47 mm, 0 mm, 88.16°); -4.21 °C, 14.20 % vs no spray",Table 11,False,ok,3,25.43,sim,20,20,
+07-06_Enhancing-high-density-battery-performance-through-innovati_,7,34.38 / 26.28,°C,1P36S no spray / spray (23.56 %),Fig 7f,False,ok,3,34.38,sim,20,20,
+07-06_Enhancing-high-density-battery-performance-through-innovati_,8,34.83 / 25.33,°C,36P no spray / spray (27.28 %),Fig 7g,False,ok,3,34.83,sim,20,20,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,1,42.15,°C,CPC 1C sim,Sec 3.1 Fig 7b,False,ok,1,42.15,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,2,59.54,°C,CPC 2C sim,Sec 3.1 Fig 7b,False,ok,2,59.54,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,3,70.00,°C,CPC 3C sim,Sec 3.1 Fig 7b,False,ok,3,70.00,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,4,43.16,°C,CPC 1C exp,Sec 3.1 Fig 7b,False,ok,1,43.16,exp,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,5,58.82,°C,CPC 2C exp,Sec 3.1 Fig 7b,False,ok,2,58.82,exp,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,6,69.97,°C,CPC 3C exp (70 °C protection triggered),Sec 3.1,False,ok,3,69.97,exp,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,7,65.5,°C,1C no active cooling,Sec 3.1,False,ok,1,65.5,exp,25,NA,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,8,32.76,°C,"ILC 1C sim, 2 L/min",Sec 3.2 Fig 10a,False,ok,1,32.76,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,9,42.41,°C,"ILC 2C sim, 2 L/min",Sec 3.2 Fig 10a,False,ok,2,42.41,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,10,52.94,°C,"ILC 3C sim, 2 L/min",Sec 3.2 Fig 10a,False,ok,3,52.94,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,11,44.61,°C,"top-inlet/bottom-outlet 1C sim, 1 L/min, Tin 25 °C",Sec 3.2 Fig 10b,False,ok,1,44.61,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,12,59.04,°C,"top-inlet/bottom-outlet 2C sim, 1 L/min",Sec 3.2 Fig 10b,False,ok,2,59.04,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,13,"35.88, 33.85, 32.76",°C,"ILC 1C sim, 1/1.5/2 L/min",Sec 3.2 Fig 10c,False,ok,1,35.88,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,14,"49.22, 43.95, 42.41",°C,"ILC 2C sim, 1/1.5/2 L/min",Sec 3.2 Fig 10d,False,ok,2,49.22,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,15,"60.80, 54.81, 52.94",°C,"ILC 3C sim, 1/1.5/2 L/min",Sec 3.2 Fig 10e,False,ok,3,60.80,sim,25,25,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,16,"58.2, 52.6, 50.6",°C,"ILC exp 3C charge, Fluid A, 25 °C, 1/1.5/2 L/min",Sec 3.3 Fig 11a,False,drop,3,58.2,exp,25,NA,temperature during 3C charging
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,17,"60.9, 54.8, 53.0",°C,"ILC exp 3C discharge, Fluid A, 25 °C, 1/1.5/2 L/min",Sec 3.3 Fig 11b,False,ok,3,60.9,exp,25,NA,
+07-08_Experimental-and-numerical-study-on-single-phase-immersion-t,18,29,%,Tmax reduction ILC vs CPC at high rate (up to),Abstract,False,drop,NA,NA,na,NA,NA,"percentage reduction, not a temperature"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,1,46.1,°C,"2C, Tamb 25 °C, 5 L/min, config A",Sec 3.1 Fig 9a,False,drop,2,46.1,exp,25,20,"2C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,2,40.1,°C,"2C, 25 °C, 10 L/min (13.23% lower)",Sec 3.1 Fig 11,False,drop,2,40.1,exp,25,20,"2C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,3,55.7,°C,"3C, 25 °C, 5 L/min",Sec 3.1 Fig 12a,False,drop,3,55.7,exp,25,20,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,4,49.8,°C,"3C, 25 °C, 10 L/min (10.59% lower)",Sec 3.1 Fig 13,False,drop,3,49.8,exp,25,20,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,5,49.5,°C,"2C, Tamb 40 °C, 5 L/min",Sec 3.2 Fig 14b,False,drop,2,49.5,exp,40,20,"2C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,6,43.8,°C,"2C, 40 °C, 10 L/min",Sec 3.2,False,drop,2,43.8,exp,40,20,"2C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,7,62.1,°C,"3C, 40 °C, 5 L/min",Sec 3.2,False,drop,3,62.1,exp,40,20,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,8,58.4,°C,"3C, 40 °C, 10 L/min, config A",Sec 3.2,False,drop,3,58.4,exp,40,20,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,9,55.3,°C,"config K all-inlet/all-outlet, 3C, 40 °C, 10 L/min",Sec 3.3 Fig 17,False,drop,3,55.3,exp,40,20,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,10,55.4,°C,"fully open config, 3C, 40 °C, 10 L/min","Abstract, Conclusions",False,drop,3,55.4,exp,40,20,"3C fast charging, not discharge"
+07-10_Experimental-investigation-of-a-vehicle-scale-immersion-cool,11,57.6,°C,"staged natural-to-forced strategy, 2C, 40 °C (peak 56.9 after activation at 55 °C, ~800 s)",Sec 3.4,False,drop,2,57.6,exp,40,20,"2C fast charging, not discharge"
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,1,43.9,°C,"no fluid baseline, 1C discharge",Sec 4.2,False,ok,1,43.9,exp,25,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,2,38.6,°C,"SSIC battery-level fill, 1C discharge",Sec 4.2,False,ok,1,38.6,exp,25,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,3,42.5,°C,"2C discharge, center cell bottom T16",Sec 4.3,False,ok,2,42.5,exp,25,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,4,40.9,°C,"2C discharge, center cell middle T5",Sec 4.3,False,drop,2,40.9,exp,25,NA,"local node, not module maximum"
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,5,40.4,°C,"2C discharge, center cell top T11",Sec 4.3,False,drop,2,40.4,exp,25,NA,"local node, not module maximum"
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,6,29.6,°C,charge 0.3C,Sec 4.4.1,False,drop,0.3,29.6,exp,25,NA,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,7,31.8,°C,charge 0.5C,Sec 4.4.1,False,drop,0.5,31.8,exp,25,NA,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,8,35.4,°C,charge 0.75C,Sec 4.4.1,False,drop,0.75,35.4,exp,25,NA,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,9,37.4,°C,charge 1C,Sec 4.4.1,False,drop,1,37.4,exp,25,NA,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,10,32.4,°C,discharge 0.5C,Sec 4.4.1,False,ok,0.5,32.4,exp,25,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,11,31.7,°C,discharge 0.5C (conflicts with Sec 4.4.1),"Abstract, Conclusions",False,ok,0.5,31.7,exp,25,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,12,37.3,°C,discharge 1C,Sec 4.4.1,False,ok,1,37.3,exp,25,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,13,41.6,°C,discharge 1.5C,Sec 4.4.1,False,ok,1.5,41.6,exp,25,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,14,42.5,°C,discharge 2C,Sec 4.4.1,False,ok,2,42.5,exp,25,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,15,34.0–35.6,°C,"1C charge, ambient 15 to 30 °C",Sec 4.4.2,False,drop,1,34.0,exp,15,NA,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,16,36.1–37.9,°C,"1C discharge, ambient 15 to 30 °C",Sec 4.4.2,False,ok,1,36.1,exp,15,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,17,37.1,°C,"0.75C charge, battery-level fill",Sec 4.4.3,False,drop,0.75,37.1,exp,25,NA,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,18,35.4,°C,"0.75C charge, tank-level fill",Sec 4.4.3,False,drop,0.75,35.4,exp,25,NA,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,19,38.5,°C,"cyclic test, 1C charge",Sec 4.6,False,drop,1,38.5,exp,25,NA,charging temperature
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,20,42.5,°C,"cyclic test, 2C discharge",Sec 4.6,False,ok,2,42.5,exp,25,NA,
+07-11_Experimental-investigation-of-single-phase-static-immersio_2,21,32.86,°C,WLTC class 3B scaled (1/3 of Nissan Leaf 100S15P current),Sec 4.8,False,ok,cycle,32.86,exp,25,NA,
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,1,< 35.0,°C,"100% SF33, 2C",Sec 3.2,True,ok,2,35.0,exp,NA,NA,
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,2,< 35,°C,"ethanol single-phase, 1C (8 °C rise)",Sec 3.3,True,ok,1,35,exp,27,NA,
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,3,44,°C,"ethanol, 2C",Sec 3.3,False,ok,2,44,exp,27,NA,
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,4,> 60,°C,"ethanol, 4C",Sec 3.3,True,ok,4,60,exp,27,NA,
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,5,57.5,°C,"36.4% SF33, 4C",Sec 3.4,False,ok,4,57.5,exp,NA,NA,
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,6,< 43,°C,"66% SF33, 4C (>17 °C below ethanol)","Sec 3.4, Abstract",True,ok,4,43,exp,NA,NA,
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,7,50.95,°C,"50% SF33, 4C","Sec 3.5, Fig 7a",False,ok,4,50.95,exp,NA,NA,
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,8,42.42,°C,"66% SF33, 4C","Sec 3.5, Fig 7a",False,ok,4,42.42,exp,NA,NA,
+07-12_Experimental-investigation-of-tunable-SF33-ethanol-immersi_2,9,43,°C,"66% SF33, 3 cycles 4C discharge-2C charge-10 s rest",Sec 3.6,False,fix,cycle,43,exp,NA,NA,dynamic 4C discharge/2C charge cycle profile
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,1,45,°C,"air natural convection, centre cell",Sec 7,False,ok,1,45,exp,NA,NA,
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,2,41,°C,"air, side cell",Sec 7,False,drop,1,41,exp,NA,NA,"side cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,3,39.3,°C,"air, corner cell",Sec 7,False,drop,1,39.3,exp,NA,NA,"corner cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,4,36,°C,"100% immersion, centre cell (20% reduction)",Sec 7,False,ok,1,36,exp,NA,NA,
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,5,35.4,°C,"100% immersion, side cell",Sec 7,False,drop,1,35.4,exp,NA,NA,"side cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,6,34,°C,"100% immersion, corner cell",Sec 7,False,drop,1,34,exp,NA,NA,"corner cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,7,38.8,°C,"75% immersion, centre cell (14% lower than air)",Sec 7,False,ok,1,38.8,exp,NA,NA,
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,8,39,°C,"50% immersion, centre cell (13% lower than air)",Sec 7,False,ok,1,39,exp,NA,NA,
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,9,42.9,°C,"25% immersion, centre cell (5% lower than air)",Sec 7,False,ok,1,42.9,exp,NA,NA,
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,10,40.5,°C,"25% immersion, side cell",Sec 7,False,drop,1,40.5,exp,NA,NA,"side cell, not module maximum"
+07-13_Experimental-study-of-dielectric-coolant-based-immersion-_20,11,39.8,°C,"25% immersion, corner cell",Sec 7,False,drop,1,39.8,exp,NA,NA,"corner cell, not module maximum"
+09-01_Xiang_2025,1,305.55,K,"TO(3C) design at 9C, 2D TO",Sec 3.2,False,ok,9,32.40,sim,NA,20,
+09-01_Xiang_2025,2,300.82,K,"TO(9C) design at 9C, 0.01 m/s, 2D TO",Sec 3.2,False,ok,9,27.67,sim,NA,20,
+09-01_Xiang_2025,3,39.64,%,reduction TO(3C-9C) vs TO(3C) design,Abstract,False,drop,NA,NA,sim,NA,20,"percentage reduction, not a temperature"
+09-01_Xiang_2025,4,298.52,K,"TO(0.01 m/s) operated at 0.03 m/s, 9C",Sec 3.3,False,ok,9,25.37,sim,NA,20,
+09-01_Xiang_2025,5,298.79,K,TO(0.03 m/s) at 0.03 m/s; dissipation 6.41e-5 W/m,Sec 3.3,False,ok,9,25.64,sim,NA,20,
+09-01_Xiang_2025,6,303.49,K,TO(0.03 m/s) at 0.01 m/s,Sec 3.3,False,ok,9,30.34,sim,NA,20,
+09-01_Xiang_2025,7,302.16,K,TO(0.01-0.03 m/s) at 0.01 m/s; dissipation 5.74e-6 W/m,Sec 3.3,False,ok,9,29.01,sim,NA,20,
+09-01_Xiang_2025,8,298.47,K,TO(0.01-0.03 m/s) at 0.03 m/s; dissipation 6.42e-5 W/m,Sec 3.3,False,ok,9,25.32,sim,NA,20,
+09-01_Xiang_2025,9,304.12,K,"weight 0.3:0.7, 9C",Sec 3.4,False,ok,9,30.97,sim,NA,20,
+09-01_Xiang_2025,10,300.48,K,"weight 0.7:0.3, 9C",Sec 3.4,False,ok,9,27.33,sim,NA,20,
+09-01_Xiang_2025,11,293.95,K,"weight 0.7:0.3, 3C (0.40 K below 0.3:0.7)",Sec 3.4,False,ok,3,20.80,sim,NA,20,
+09-01_Xiang_2025,12,295.13,K,"3D, TO(3C) at 3C, no phase change",Sec 4.2,False,ok,3,21.98,sim,NA,20,
+09-01_Xiang_2025,13,294.77,K,"3D, TO(9C) at 3C",Sec 4.2,False,ok,3,21.62,sim,NA,20,
+09-01_Xiang_2025,14,294.87,K,"3D, TO(3C-9C) at 3C",Sec 4.2,False,ok,3,21.72,sim,NA,20,
+09-01_Xiang_2025,15,310.94,K,"3D, TO(3C) at 9C",Sec 4.2,False,ok,9,37.79,sim,NA,20,
+09-01_Xiang_2025,16,307.70,K,"3D, TO(9C) at 9C",Sec 4.2,False,ok,9,34.55,sim,NA,20,
+09-01_Xiang_2025,17,308.61,K,"3D, TO(3C-9C) at 9C",Sec 4.2,False,ok,9,35.46,sim,NA,20,
+09-01_Xiang_2025,18,303.89,K,"3D dynamic, 3 cycles of 10 min, with phase change, TO(3C)",Sec 4.2,False,ok,cycle,30.74,sim,NA,20,
+09-01_Xiang_2025,19,303.37,K,"TO(9C), end of 3 cycles",Sec 4.2,False,ok,cycle,30.22,sim,NA,20,
+09-01_Xiang_2025,20,303.53,K,"TO(3C-9C), end of 3 cycles",Sec 4.2,False,ok,cycle,30.38,sim,NA,20,
+09-01_Xiang_2025,21,303.59,K,"parallel, end of 3 cycles",Sec 4.2,False,ok,cycle,30.44,sim,NA,20,
+09-02_Wu_2026,1,22.655,°C,"A-I, 2C, 20 °C, 0.2 m/s",Sec 3.1,False,ok,2,22.655,sim,25,20,
+09-02_Wu_2026,2,22.693,°C,A-II,Sec 3.1,False,ok,2,22.693,sim,25,20,
+09-02_Wu_2026,3,22.674,°C,A-III,Sec 3.1,False,ok,2,22.674,sim,25,20,
+09-02_Wu_2026,4,22.522,°C,C-II and G-I (lowest),Sec 3.1,False,ok,2,22.522,sim,25,20,
+09-02_Wu_2026,5,23.375,°C,C-II TC 0.6 vs 22.522 at TC 1.0,Sec 3.2.1,False,ok,2,23.375,sim,25,20,
+09-02_Wu_2026,6,"24.782, 24.806, 24.843, 24.807, 24.633",°C,TC 0.6-1.0 at 0.1 m/s,Sec 3.2.2,False,ok,2,24.782,sim,25,20,
+09-02_Wu_2026,7,"23.682, 23.466, 23.443, 23.392, 23.184",°C,TC 0.6-1.0 at 0.15 m/s,Sec 3.2.2,False,ok,2,23.682,sim,25,20,
+09-02_Wu_2026,8,"23.169, 22.657, 22.458, 22.364, 22.159",°C,TC 0.6-1.0 at 0.25 m/s,Sec 3.2.2,False,ok,2,23.169,sim,25,20,
+09-02_Wu_2026,9,21.887,°C,"TC 1.0, 0.3 m/s, 20 °C",Conclusions,False,ok,2,21.887,sim,25,20,
+09-02_Wu_2026,10,17.624,°C,"TC 1.0, inlet 15 °C",Sec 3.2.3,False,ok,2,17.624,sim,25,15,
+09-02_Wu_2026,11,37.292,°C,"TC 1.0, inlet 35 °C",Sec 3.2.3,False,ok,2,37.292,sim,25,35,
+09-02_Wu_2026,12,18.40,°C,"TC 1.0, 0.2 m/s, 15 °C (conflicts with 17.624 in Sec 3.2.3)",Conclusions,False,ok,2,18.40,sim,25,15,
+09-02_Wu_2026,13,22.52,°C,"original model TC 1.0, 0.2 m/s, 20 °C; dP 18.27 Pa, Tave 21.82 °C",Table 5,False,ok,2,22.52,sim,25,20,
+09-02_Wu_2026,14,18.86,°C,"NSGA-II optimum TC 1.0, 0.138 m/s, 15.011 °C; dP 9.84 Pa, Tave 17.74 °C",Table 5,False,ok,2,18.86,sim,25,15.011,
+09-02_Wu_2026,15,18.74,°C,"optimum verified by simulation; dP 9.72 Pa, Tave 17.69 °C",Table 5,False,ok,2,18.74,sim,25,15.011,
+09-02_Wu_2026,16,19.26,°C,"RLC, 0.138 m/s, 15.011 °C; Tave 18.32 °C",Sec 3.5,False,ok,2,19.26,sim,25,15.011,
+09-02_Wu_2026,17,18.79,°C,SLC; Tave 17.58 °C,Sec 3.5,False,ok,2,18.79,sim,25,15.011,
+09-03_Fan_2026,1,304.45,K,"Battery 4, pure water, Re 600",Sec 4.2,False,drop,0.4,31.30,sim,25,25,"simulations run at 0.4C charging, not discharge"
+09-03_Fan_2026,2,303.72,K,"Battery 4, 5 wt% MPCS",Sec 4.2,False,drop,0.4,30.57,sim,25,25,"simulations run at 0.4C charging, not discharge"
+09-03_Fan_2026,3,~306.50,K,Re 300,Sec 4.5,True,drop,0.4,33.35,sim,25,25,"charging case; value approximate, read from figure"
+09-03_Fan_2026,4,301.71,K,"optimum 3 wt%, LCP3-Case2, Wc 8 mm, Re 1200",Abstract,False,drop,0.4,28.56,sim,25,25,"simulations run at 0.4C charging, not discharge"
+09-03_Fan_2026,5,2.74,K,reduction vs water baseline serpentine Re 600; dT reduced 0.63 K,Abstract,False,drop,0.4,NA,sim,25,25,"a temperature reduction, not a peak; charging case"
+09-05_Tekin_2026,1,26.69 / 26.62,°C,"NTGK / lumped, 0.5C (30.5 A), T0 25 °C; diff 0.262%",Table 6,False,ok,0.5,26.69,sim,25,NA,
+09-05_Tekin_2026,2,30.22 / 30.19,°C,"NTGK / lumped, 1C (61 A); diff 0.099%",Table 6,False,ok,1,30.22,sim,25,NA,
+09-05_Tekin_2026,3,34.55 / 33.37,°C,"NTGK / lumped, 1.5C (91.5 A); diff 3.415%",Table 7,False,ok,1.5,34.55,sim,25,NA,
+09-05_Tekin_2026,4,38.81 / 38.16,°C,"NTGK / lumped, 2C (122 A); diff 1.674%",Table 7,False,ok,2,38.81,sim,25,NA,
+09-05_Tekin_2026,5,32.159,°C,"sim, 1C, no cold plate, 3200 s",Sec 4.3,False,ok,1,32.159,sim,25,NA,
+09-05_Tekin_2026,6,26.963,°C,"sim, 0.5C, no cold plate",Sec 4.3,False,ok,0.5,26.963,sim,25,NA,
+09-05_Tekin_2026,7,32.529,°C,"exp, 1C, no cold plate",Sec 4.3,False,ok,1,32.529,exp,25,NA,
+09-05_Tekin_2026,8,26.884,°C,"exp, 0.5C, no cold plate",Sec 4.3,False,ok,0.5,26.884,exp,25,NA,
+09-05_Tekin_2026,9,28.508,°C,"sim, 1C, cold plate",Sec 4.3,False,ok,1,28.508,sim,25,10,
+09-05_Tekin_2026,10,28.779,°C,"exp, 1C, cold plate",Sec 4.3,False,ok,1,28.779,exp,25,10,
+09-05_Tekin_2026,11,24.391,°C,"sim, 0.5C, cold plate",Sec 4.3,False,ok,0.5,24.391,sim,25,10,
+09-05_Tekin_2026,12,24.616,°C,"exp, 0.5C, cold plate",Sec 4.3,False,ok,0.5,24.616,exp,25,10,
+09-05_Tekin_2026,13,33.039 / 21.651,°C,"0.5C no/with cold plate (plate 293.15 K, T0 298.15 K), reduction 34.468%",Table 8,False,ok,0.5,33.039,sim,25,NA,
+09-05_Tekin_2026,14,38.711 / 25.481,°C,"1C no/with, reduction 34.176%",Table 8,False,ok,1,38.711,sim,25,NA,
+09-05_Tekin_2026,15,47.194 / 33.923,°C,"2C no/with, reduction 28.121%",Table 8,False,ok,2,47.194,sim,25,NA,
+09-05_Tekin_2026,16,50.305 / 36.295,°C,"3C no/with, reduction 27.851%",Table 8,False,ok,3,50.305,sim,25,NA,
+09-05_Tekin_2026,17,50.551 / 39.436,°C,"4C no/with, reduction 21.988%",Table 8,False,ok,4,50.551,sim,25,NA,
+09-05_Tekin_2026,18,47.304 / 44.544,°C,"5C no/with, reduction 5.835%",Table 8,False,ok,5,47.304,sim,25,NA,
+09-05_Tekin_2026,19,30.059 / 21.184,°C,"WLTP no/with cold plate, reduction 29.521%",Table 9,False,ok,cycle,30.059,sim,25,NA,
+09-05_Tekin_2026,20,40.520 / 23.842,°C,"IDC no/with, reduction 41.157%",Table 9,False,ok,cycle,40.520,sim,25,NA,
+09-05_Tekin_2026,21,29.032 / 20.833,°C,"ECE15 no/with, reduction 28.237%",Table 9,False,ok,cycle,29.032,sim,25,NA,
+09-06_Yang_2026,1,<40,°C,"heat pipe-liquid cold plate BTMS at 30 °C inlet, 2C",Section 4.2,True,drop,2,NA,sim,25,30,"only an upper bound below 40 °C, no value"
+09-06_Yang_2026,2,38.98,°C,Flow Scheme I,Table 3,False,ok,2,38.98,sim,25,25,
+09-06_Yang_2026,3,38.91,°C,Flow Scheme II,Table 3,False,ok,2,38.91,sim,25,25,
+09-06_Yang_2026,4,38.75,°C,Flow Scheme III (selected),Table 3,False,ok,2,38.75,sim,25,25,
+09-06_Yang_2026,5,39.91,°C,wall thickness 1 mm,Section 5.4,False,ok,2,39.91,sim,25,25,
+09-06_Yang_2026,6,39.17,°C,"L16 test 1: A2 B1 C1 mm; dTmax 3.03, Tavg 38.46, dP 252.3 Pa",Table 5,False,ok,2,39.17,sim,25,25,
+09-06_Yang_2026,7,38.75,°C,"test 2: A2 B2 C2; dTmax 2.19, Tavg 38.18, dP 52.8 Pa",Table 5,False,ok,2,38.75,sim,25,25,
+09-06_Yang_2026,8,38.44,°C,"test 3: A2 B3 C3; dTmax 1.87, Tavg 37.90, dP 25.0 Pa",Table 5,False,ok,2,38.44,sim,25,25,
+09-06_Yang_2026,9,38.21,°C,"test 4: A2 B4 C4; dTmax 1.70, Tavg 37.70, dP 15.8 Pa",Table 5,False,ok,2,38.21,sim,25,25,
+09-06_Yang_2026,10,39.04,°C,"test 5: A3 B1 C2; dTmax 2.73, Tavg 38.38, dP 26.1 Pa",Table 5,False,ok,2,39.04,sim,25,25,
+09-06_Yang_2026,11,38.88,°C,"test 6: A3 B2 C1; dTmax 2.49, Tavg 38.26, dP 146.7 Pa",Table 5,False,ok,2,38.88,sim,25,25,
+09-06_Yang_2026,12,38.29,°C,"test 7: A3 B3 C4; dTmax 1.82, Tavg 37.73, dP 6.6 Pa",Table 5,False,ok,2,38.29,sim,25,25,
+09-06_Yang_2026,13,38.21,°C,"test 8: A3 B4 C3; dTmax 1.72, Tavg 37.68, dP 11.1 Pa",Table 5,False,ok,2,38.21,sim,25,25,
+09-06_Yang_2026,14,38.88,°C,"test 9: A4 B1 C3; dTmax 2.59, Tavg 38.24, dP 6.9 Pa",Table 5,False,ok,2,38.88,sim,25,25,
+09-06_Yang_2026,15,38.52,°C,"test 10: A4 B2 C4; dTmax 2.03, Tavg 37.97, dP 3.9 Pa",Table 5,False,ok,2,38.52,sim,25,25,
+09-06_Yang_2026,16,38.64,°C,"test 11: A4 B3 C1; dTmax 2.20, Tavg 38.07, dP 105.1 Pa",Table 5,False,ok,2,38.64,sim,25,25,
+09-06_Yang_2026,17,38.31,°C,"test 12: A4 B4 C2; dTmax 1.81, Tavg 37.78, dP 17.3 Pa",Table 5,False,ok,2,38.31,sim,25,25,
+09-06_Yang_2026,18,38.63,°C,"test 13: A5 B1 C4; dTmax 2.51, Tavg 37.98, dP 2.8 Pa",Table 5,False,ok,2,38.63,sim,25,25,
+09-06_Yang_2026,19,38.64,°C,"test 14: A5 B2 C3; dTmax 2.18, Tavg 38.06, dP 5.1 Pa",Table 5,False,ok,2,38.64,sim,25,25,
+09-06_Yang_2026,20,38.54,°C,"test 15: A5 B3 C2; dTmax 2.02, Tavg 37.99, dP 12.7 Pa",Table 5,False,ok,2,38.54,sim,25,25,
+09-06_Yang_2026,21,38.44,°C,"test 16: A5 B4 C1; dTmax 2.00, Tavg 37.89, dP 82.1 Pa",Table 5,False,ok,2,38.44,sim,25,25,
+09-06_Yang_2026,22,37.99,°C,"TOPSIS optimum, RSM predicted; actual 38.04, error 0.05",Table 14,False,fix,2,38.04,sim,25,25,37.99 is RSM prediction; simulated actual value 38.04
+09-06_Yang_2026,23,38.98,°C,"initial BTMS; dTmax 3.55, dP 34 Pa",Table 15,False,ok,2,38.98,sim,25,25,
+09-06_Yang_2026,24,38.21,°C,"discrete-variable optimised (A3B4C4); dTmax 1.68, dP 4.91 Pa",Table 15,False,ok,2,38.21,sim,25,25,
+09-06_Yang_2026,25,38.04,°C,"continuous-variable optimised; dTmax 1.65, dP 12 Pa",Table 15,False,ok,2,38.04,sim,25,25,
+09-06_Yang_2026,26,32.39 / 32.55 / 32.68,°C,"optimised / unoptimised / serpentine, end of 5 NEDC cycles, Tamb 30 °C",Section 7.3.3,False,ok,cycle,32.39,sim,30,25,
+09-06_Yang_2026,27,34.75 / 35.04 / 35.27,°C,"optimised / unoptimised / serpentine, end of 5 WLTC cycles",Section 7.3.4,False,ok,cycle,34.75,sim,30,25,
+09-07_Jishnu_2026,1,40.6,°C,"diamond and LVP, 0.5 g/s, water",Table 4,False,drop,5,40.6,sim,25,25,"cold plate temperature; only plate simulated, no battery"
+09-07_Jishnu_2026,2,41.47 to 30.29,°C,"LVP water, increasing flow",Section 6.2,False,drop,5,41.47,sim,25,25,"cold plate/fluid temperature, not battery"
+09-07_Jishnu_2026,3,41 to 30.29,°C,LVP 10% EG,Section 6.3,False,drop,5,41,sim,25,25,"cold plate temperature, approximate, not battery"
+09-07_Jishnu_2026,4,43.4 to 30.9,°C,LVP 30% EG,Section 6.3,False,drop,5,43.4,sim,25,25,"cold plate temperature, approximate, not battery"
+09-07_Jishnu_2026,5,47.8 to 32.2,°C,LVP 70% EG,Section 6.3,False,drop,5,47.8,sim,25,25,"cold plate temperature, approximate, not battery"
+09-07_Jishnu_2026,6,49 to 32.8,°C,LVP 90% EG,Section 6.3,False,drop,5,49,sim,25,25,"cold plate temperature, approximate, not battery"
+09-08_Khan_2026,1,76.5,°C,"unfinned CCG1, 5C, 5 kg/h R134a, Tamb 35 °C, 720 s",Sec 4.1,False,ok,5,76.5,sim,35,15,
+09-08_Khan_2026,2,58.23,°C,"unfinned MCCG1 (config A), 5C, 45 kg/h, Tamb 25 °C, 720 s",Sec 4.2,False,ok,5,58.23,sim,25,15,
+09-08_Khan_2026,3,10.26,°C,"reduction by fins (config B) vs A, 5C",Sec 4.2,False,drop,5,10.26,sim,25,15,"reduction value, not a peak temperature"
+09-08_Khan_2026,4,47.97,°C,"finned MCCG1, 5C, 45 kg/h, 25 °C",Conclusions,False,ok,5,47.97,sim,25,15,
+09-08_Khan_2026,5,48.4,°C,"finned MCCG1, 5C, 45 kg/h, 25 °C (C-rate study)",Sec 4.3,False,ok,5,48.4,sim,25,15,
+09-08_Khan_2026,6,38.1,°C,"finned MCCG1, 4C, 900 s, R134a 45 kg/h, 25 °C","Sec 4.3, Abstract",False,ok,4,38.1,sim,25,15,
+09-08_Khan_2026,7,29.08,°C,"finned MCCG1, 3C, 1200 s",Sec 4.3,False,ok,3,29.08,sim,25,15,
+09-08_Khan_2026,8,22.5,°C,"finned MCCG1, 2C, 1800 s (decreases from 25 °C)",Sec 4.3,False,ok,2,22.5,sim,25,15,
+09-08_Khan_2026,9,42.3,°C,"finned MCCG1, 4C, 35 kg/h, 25 °C","Abstract, Conclusions",False,ok,4,42.3,sim,25,15,
+09-08_Khan_2026,10,36.87,°C,"finned MCCG1, 4C, 55 kg/h, 25 °C","Abstract, Conclusions",False,ok,4,36.87,sim,25,15,
+09-08_Khan_2026,11,5,°C,"reduction 35 to 45 kg/h, 4C",Sec 4.4,False,drop,4,5,sim,25,15,"reduction value, not a peak temperature"
+09-08_Khan_2026,12,2.5,°C,"reduction 45 to 55 kg/h, 4C",Sec 4.4,False,drop,4,2.5,sim,25,15,"reduction value, not a peak temperature"
+09-08_Khan_2026,13,40 / 45,°C,"4C, Tamb 25 / 35 °C",Abstract,False,ok,4,40,sim,25,15,
+09-08_Khan_2026,14,38.4,°C,"R134a, 4C, 45 kg/h, 25 °C",Sec 4.6,False,ok,4,38.4,sim,25,15,
+09-08_Khan_2026,15,35.5,°C,"R1234yf, 4C",Sec 4.6,False,ok,4,35.5,sim,25,15,
+09-08_Khan_2026,16,31.2,°C,"R407c, 4C",Sec 4.6,False,ok,4,31.2,sim,25,15,
+09-08_Khan_2026,17,2.8,°C,"reduction with triangular bluff body, 4C, 45 kg/h, 25 °C",Sec 4.7,False,drop,4,2.8,sim,25,15,"reduction value, not a peak temperature"
+09-10_Bianco_2026,1,28.4,°C,DC-FC silicone oil 0.2 m/s up to 5C,Sec 3.2.1,False,ok,5,28.4,sim,25,25,
+09-10_Bianco_2026,2,25.63 / 34.14,°C,metal spreader IC-CF / TO,Table 7,False,drop,5,25.63,sim,25,25,"metal spreader temperature, not battery"
+09-10_Bianco_2026,3,30.59 / 36.86,°C,battery IC-CF / TO,Table 7,False,ok,5,30.59,sim,25,25,
+09-12_Zhang_2026,1,54.7,°C,1C natural convection,Sec 4.4,False,ok,1,54.7,sim,NA,NA,
+09-12_Zhang_2026,2,35.72,°C,1C parallel-channel cold plate,Sec 4.4,False,ok,1,35.72,sim,NA,18,
+09-12_Zhang_2026,3,33.64,°C,1C optimised TSMCP,Sec 4.4,False,ok,1,33.64,sim,NA,18,
+09-12_Zhang_2026,4,39.29,°C,0.5C natural convection,Sec 4.4,False,ok,0.5,39.29,sim,NA,NA,
+09-12_Zhang_2026,5,21.73,°C,0.5C parallel-channel,Sec 4.4,False,ok,0.5,21.73,sim,NA,18,
+09-12_Zhang_2026,6,18.8,°C,0.5C optimised TSMCP,Sec 4.4,False,ok,0.5,18.8,sim,NA,18,
+09-12_Zhang_2026,7,13.9 / 5.9,%,reduction vs parallel at 0.5C / 1C,Abstract,False,drop,0.5,NA,sim,NA,18,"percentage reduction, not a peak temperature"
+09-12_Zhang_2026,8,2.93,°C,reduction vs parallel plates; dP reduced 26%,Conclusions,False,drop,NA,2.93,sim,NA,18,"reduction value, not a peak temperature"
+09-13_Ba_2026,1,-40.9,%,"max temp rise, TOCP R134a vs SFCP",Fig 15c,False,drop,3,NA,sim,NA,30,"percentage reduction of rise, not a peak temperature"
+09-13_Ba_2026,2,-31.7,%,"max temp rise, PFCP R134a vs SFCP",Fig 15c,False,drop,3,NA,sim,NA,30,"percentage reduction of rise, not a peak temperature"
+09-13_Ba_2026,3,+68,%,"max temp rise, water cases",Fig 15c,False,drop,3,NA,sim,NA,30,"percentage increase of rise, not a peak temperature"
+09-13_Ba_2026,4,37.54,°C,"TOCP R134a, Tin 30 °C, 3C","Abstract, Sec 5.2, Conclusions",False,ok,3,37.54,sim,NA,30,
+09-14_Zhang_2026,1,43.84,°C,"SCCP straight channel, 4C, Tamb 40 °C",Table 9,False,ok,4,43.84,sim,40,25,
+09-14_Zhang_2026,2,41.69,°C,"SCP serpentine, 4C",Table 9,False,ok,4,41.69,sim,40,25,
+09-14_Zhang_2026,3,35.26,°C,"LNCP, 4C (-19.57 % vs SCCP, -15.42 % vs SCP)",Table 9,False,ok,4,35.26,sim,40,25,
+09-14_Zhang_2026,4,124.43,°C,"no cooling, NEDC, Tamb 25 °C","Sec 3.3, Fig 16",False,drop,cycle,124.43,sim,25,NA,above 80 °C P2D validity; paper calls such values non-physical
+09-14_Zhang_2026,5,131.86,°C,"no cooling, NEDC, Tamb 30 °C",Sec 3.3,False,drop,cycle,131.86,sim,30,NA,above 80 °C P2D validity; paper calls such values non-physical
+09-14_Zhang_2026,6,138.98,°C,"no cooling, NEDC, Tamb 35 °C (model trend, P2D invalid >80 °C)","Sec 3.3, Abstract",False,drop,cycle,138.98,sim,35,NA,paper states value is not real physical behavior
+09-14_Zhang_2026,7,44.3,°C,"no cooling, WLTC, Tamb 35 °C","Sec 3.3, Fig 17",False,ok,cycle,44.3,sim,35,NA,
+09-14_Zhang_2026,8,~35,°C,"LNCP-BTMS, NEDC, Tamb 35 °C","Sec 3.4, Fig 18",True,ok,cycle,35,sim,35,25,
+09-14_Zhang_2026,9,<38,°C,"LNCP-BTMS, WLTC, Tamb 35 °C","Sec 3.4, Fig 19",True,ok,cycle,38,sim,35,25,
+09-16_Mahmood_2025,1,35.96 / 36.02 / 36.04 / 36.03 / 36.04,°C,grid 0.82/1.56/2.36/2.91/4.05 ×10^6,Table 4,False,ok,9,35.96,sim,30,30,
+09-16_Mahmood_2025,2,35.96,°C,"benchmark, 0.3 m/s",Table 5,False,ok,9,35.96,sim,30,30,
+09-16_Mahmood_2025,3,34.97,°C,"single-objective min (Wch 5, Wint 1, 39.67°)",Table 8,False,ok,9,34.97,sim,30,30,
+09-16_Mahmood_2025,4,35.074 / 36.462 / 39.295,°C,CFD designs 1 / 7 / 12,Table 11,False,ok,9,35.074,sim,30,30,
+09-16_Mahmood_2025,5,35.86,°C,"BCS equal-weight TOPSIS 4-obj (Wch 5, Wint 3.46, 30°)",Table 14,False,ok,9,35.86,sim,30,30,
+09-16_Mahmood_2025,6,35.47,°C,"BCS entropy TOPSIS (Wch 5, Wint 2.64, 30°)",Table 14,False,ok,9,35.47,sim,30,30,
+09-16_Mahmood_2025,7,34.98 / 38.93 / 35.02 / 36.49,°C,candidate designs 1-4,Table 15,False,ok,9,34.98,sim,30,30,
+09-18_Duan_2026,1,326.4,K,"unidirectional flow, 5C, t=720 s",Table 2,False,ok,5,53.25,sim,30,30,
+09-18_Duan_2026,2,326.3,K,"reciprocating tau=360 s, Ns=2 (dT 7.3 K, dTave 3.9 K)",Table 2,False,ok,5,53.15,sim,30,30,
+09-18_Duan_2026,3,325.7,K,"tau=240 s, Ns=3 (dT 6.4 K, dTave 2.8 K)",Table 2,False,ok,5,52.55,sim,30,30,
+09-18_Duan_2026,4,325.2,K,"tau=180 s, Ns=4 (dT 5.6 K, dTave 2.3 K)",Table 2,False,ok,5,52.05,sim,30,30,
+09-18_Duan_2026,5,323.6,K,"tau=60 s, Ns=12 (dT 2.8 K, dTave 1.1 K)",Table 2,False,ok,5,50.45,sim,30,30,
+09-18_Duan_2026,6,323.9,K,"tau=40 s, Ns=18 (dT 2.1 K, dTave 0.9 K)",Table 2,False,ok,5,50.75,sim,30,30,
+09-18_Duan_2026,7,324.2,K,"adaptive dTlim=5.0 K, dT 4.9 K, Ns=3",Table 3,False,ok,5,51.05,sim,30,30,
+09-18_Duan_2026,8,323.9,K,"adaptive dTlim=3.0 K, dT 2.9 K, Ns=7",Table 3,False,ok,5,50.75,sim,30,30,
+09-18_Duan_2026,9,323.8,K,"adaptive dTlim=2.0 K, dT 2.0 K, Ns=12",Table 3,False,ok,5,50.65,sim,30,30,
+09-18_Duan_2026,10,324.1,K,"adaptive dTlim=1.5 K, dT 1.5 K, Ns=18",Table 3,False,ok,5,50.95,sim,30,30,
+09-19_Tahiragaoglu_2026,1,51.54,°C,"no cold plate, charge 285 A, Tamb 30 C",Table 8,False,drop,1.3,51.54,exp,30,NA,"charging temperature, not discharge"
+09-19_Tahiragaoglu_2026,2,38,°C,"no cold plate, discharge",Sec 3.1,False,ok,1.3,38,exp,30,NA,
+09-19_Tahiragaoglu_2026,3,47.19,°C,"CP1, 25 C coolant, charge 285 A",Table 8,False,drop,1.3,47.19,exp,30,25,charging temperature
+09-19_Tahiragaoglu_2026,4,44.63,°C,"CP2, 25 C coolant, charge 285 A",Table 8,False,drop,1.3,44.63,exp,30,25,charging temperature
+09-19_Tahiragaoglu_2026,5,43.22,°C,"CP1, 15 C, charge 285 A",Table 8,False,drop,1.3,43.22,exp,30,15,charging temperature
+09-19_Tahiragaoglu_2026,6,41.64,°C,"CP2, 15 C, charge 285 A",Table 8,False,drop,1.3,41.64,exp,30,15,charging temperature
+09-19_Tahiragaoglu_2026,7,41.20,°C,"CP1, 5 C, charge 285 A",Table 8,False,drop,1.3,41.20,exp,30,5,charging temperature
+09-19_Tahiragaoglu_2026,8,39.18,°C,"CP2, 5 C, charge 285 A",Table 8,False,drop,1.3,39.18,exp,30,5,charging temperature
+09-19_Tahiragaoglu_2026,9,47 / 44.5,°C,CP1 / CP2 25 C coolant (prose),Sec 3.1,False,drop,1.3,47,exp,30,25,charging temperature
+09-19_Tahiragaoglu_2026,10,34.96,°C,CP1 15 C discharge 285 A,Table 10,False,ok,1.3,34.96,exp,30,15,
+09-19_Tahiragaoglu_2026,11,36.28,°C,CP1 15 C charge 175 A,Table 10,False,drop,0.8,36.28,exp,30,15,charging temperature
+09-19_Tahiragaoglu_2026,12,30.36,°C,CP1 15 C discharge 175 A,Table 10,False,ok,0.8,30.36,exp,30,15,
+09-19_Tahiragaoglu_2026,13,33.95,°C,CP2 15 C discharge 285 A,Table 10,False,ok,1.3,33.95,exp,30,15,
+09-19_Tahiragaoglu_2026,14,34.91,°C,CP2 15 C charge 175 A,Table 10,False,drop,0.8,34.91,exp,30,15,charging temperature
+09-19_Tahiragaoglu_2026,15,30.28,°C,CP2 15 C discharge 175 A,Table 10,False,ok,0.8,30.28,exp,30,15,
+09-19_Tahiragaoglu_2026,16,29.17 / 14.93,°C,"no cooling charge/discharge, Tamb 0 C, 285 A",Table 12,False,drop,1.3,29.17,exp,0,NA,first bundled value is charging
+09-19_Tahiragaoglu_2026,17,26.91 / 14.46,°C,"CP2 5 C coolant charge/discharge, Tamb 0 C (dT 1.25/0.83 C)",Table 12,False,drop,1.3,26.91,exp,0,5,first bundled value is charging
+09-19_Tahiragaoglu_2026,18,27.77 / 15.91,°C,"CP2 15 C charge/discharge, Tamb 0 C (dT 1.26/0.68 C)",Table 12,False,drop,1.3,27.77,exp,0,15,first bundled value is charging
+09-19_Tahiragaoglu_2026,19,32.63 / 17.65,°C,"CP2 25 C charge/discharge, Tamb 0 C (dT 1.45/0.38 C)",Table 12,False,drop,1.3,32.63,exp,0,25,first bundled value is charging
+09-21_Hmidi_2026,1,3.75,°C,reduction 0.001 to 0.005 kg/s (abstract; 3.76 °C in text at 4C),Abstract,False,drop,4,3.75,sim,25,NA,"temperature reduction, not a peak temperature"
+09-21_Hmidi_2026,2,"0.39, 1.17, 2.36, 3.76",°C,reduction 0.001->0.005 kg/s at 1C/2C/3C/4C,Sec 5.2.1,False,drop,1,0.39,sim,25,NA,"temperature reductions, not peak temperatures"
+09-21_Hmidi_2026,3,"25.47, 26.52, 29.13, 29.76",°C,"0.003 kg/s water, 1C/2C/3C/4C",Conclusions,False,ok,1,25.47,sim,25,NA,
+09-21_Hmidi_2026,4,19.74,°C,"3C, coolant 15 °C (Patil 25.45)",Sec 5.3,False,ok,3,19.74,sim,NA,15,
+09-21_Hmidi_2026,5,38.79,°C,"3C, coolant 35 °C (Patil 40.39)",Sec 5.3,False,ok,3,38.79,sim,NA,35,
+09-21_Hmidi_2026,6,39.13,°C,"4C, coolant 35 °C (Patil 42.33)",Sec 5.3,False,ok,4,39.13,sim,NA,35,
+09-21_Hmidi_2026,7,29.5 / 30.1,°C,"extreme values 3C / 4C, Tamb 25-45 °C, 0.003 kg/s",Sec 5.4,False,ok,3,29.5,sim,NA,NA,
+09-21_Hmidi_2026,8,29.76 -> 29.35,°C,"4C, 0.003 kg/s, nanofluid 0% -> 6%",Sec 5.5,False,ok,4,29.76,sim,25,NA,
+1-s2.0-S0017931023008578-main,1,46.7,°C,"uniform 6 m3/s (1.2 each), 15 °C; Cabinet 5 Module 4",Table 6,False,ok,NA,46.7,sim,NA,15,
+1-s2.0-S0017931023008578-main,2,66.1,°C,"non-uniform flow, inlet 5 = 2 m3/s, 15 °C (+41.5 %)",Table 6,False,ok,NA,66.1,sim,NA,15,
+1-s2.0-S0017931023008578-main,3,61.1,°C,"uniform 5 m3/s, 23 °C",Table 7,False,ok,NA,61.1,sim,NA,23,
+1-s2.0-S0017931023008578-main,4,58.9,°C,"5 m3/s, inlet 1 = 15 °C (-3.6 %); target cabinet 55.7 °C (-8.8 %)",Table 7,False,ok,NA,58.9,sim,NA,23,
+1-s2.0-S0017931023008578-main,5,74.8,°C,"5 m3/s, inlet 3 = 15 °C (+22.4 %); target cabinet 55.3 °C (-9.5 %)",Table 7,False,ok,NA,74.8,sim,NA,23,
+1-s2.0-S0017931023008578-main,6,61.8,°C,"5 m3/s, inlet 5 = 15 °C (+1.1 %); target cabinet 60.6 °C (-0.8 %)",Table 7,False,ok,NA,61.8,sim,NA,23,
+1-s2.0-S0017931023008578-main,7,61.4,°C,"uniform 7 m3/s, 31 °C",Table 8,False,ok,NA,61.4,sim,NA,31,
+1-s2.0-S0017931023008578-main,8,59.0,°C,"7 m3/s, inlet 1 = 23 °C (-3.9 %); target 56.4 °C",Table 8,False,ok,NA,59.0,sim,NA,31,
+1-s2.0-S0017931023008578-main,9,70.1,°C,"7 m3/s, inlet 3 = 23 °C (+14.2 %); target 52.0 °C",Table 8,False,ok,NA,70.1,sim,NA,31,
+1-s2.0-S0017931023008578-main,10,57.3,°C,"7 m3/s, inlet 5 = 23 °C (-6.7 %); target 56.5 °C",Table 8,False,ok,NA,57.3,sim,NA,31,
+1-s2.0-S0017931023008578-main,11,56.7,°C,"uniform 5 m3/s, all inlets 15 °C (-7.2 %)",Table 9,False,ok,NA,56.7,sim,NA,15,
+1-s2.0-S0378775321004298-main,1,319.74,K,"original U-type, no extra outlet, Fluent (20 A)",Table 6,False,ok,NA,46.59,sim,NA,NA,
+1-s2.0-S0378775321004298-main,2,313.84,K,"1 additional outlet optimum, Fluent (pred 313.74)",Table 6,False,ok,NA,40.69,sim,NA,NA,
+1-s2.0-S0378775321004298-main,3,313.62,K,"2 outlets optimum, Fluent (pred 313.69)",Table 6,False,ok,NA,40.47,sim,NA,NA,
+1-s2.0-S0378775321004298-main,4,313.52,K,"3 outlets optimum (three 4 mm outlets), Fluent (pred 313.52)",Table 6,False,ok,NA,40.37,sim,NA,NA,
+1-s2.0-S0378775321004298-main,5,314.08,K,"4 outlets optimum, Fluent (pred 314.05)",Table 6,False,ok,NA,40.93,sim,NA,NA,
+1-s2.0-S0378775321004298-main,6,314.15,K,"5 outlets optimum, Fluent (pred 314.25)",Table 6,False,ok,NA,41.0,sim,NA,NA,
+1-s2.0-S0378775321004298-main,7,6.22,K,"reduction, optimal vs original",Abstract,False,drop,NA,6.22,sim,NA,NA,"temperature reduction, not a peak temperature"
+1-s2.0-S0378775321004298-main,8,303.6; 302.0,K,"10 A, original; optimized 3 outlets",Table 8,False,ok,NA,30.45,sim,NA,NA,
+1-s2.0-S0378775321004298-main,9,319.7; 313.5,K,"20 A, original; optimized",Table 8,False,ok,NA,46.55,sim,NA,NA,
+1-s2.0-S0378775321004298-main,10,346.6; 332.8,K,"30 A, original; optimized",Table 8,False,ok,NA,73.45,sim,NA,NA,
+1-s2.0-S0735193322003311-main,1,42.44,°C,"Case 1, 9C, 1.2x10-3 flow per channel (sim)",Sec 4.1,False,ok,9,42.44,sim,30,30,
+1-s2.0-S0735193322003311-main,2,<0.4,°C,"spread of Tmax across six flow cases, all >42 °C",Sec 4.1,True,drop,9,NA,sim,30,30,"spread between cases, not a peak temperature"
+1-s2.0-S0735193322003311-main,3,1.14,%,decrease with 16 mm channel width increase,Sec 4.3,False,drop,NA,NA,sim,30,30,"percentage decrease, not a peak temperature"
+1-s2.0-S0735193322003311-main,4,47.6; 51.2; 53.2,°C,"no BTMS, 5C; 7C; 9C (from ref [34] exp)",Sec 4.3,False,ok,5,47.6,exp,30,NA,
+1-s2.0-S0735193322003311-main,5,<0.2,°C,"spread across Al2O3 fractions, 9C",Sec 4.4,True,drop,9,NA,sim,30,30,"spread across fractions, not a peak temperature"
+1-s2.0-S0735193322003311-main,6,42.4,°C,"with BTMS, 9C",Sec 4.4,False,ok,9,42.4,sim,30,30,
+1-s2.0-S0735193322003311-main,7,21,%,reduction Case 1 vs conventional liquid BTMS,Abstract/Conclusion,False,drop,NA,NA,sim,30,30,"percentage reduction, not a peak temperature"
+1-s2.0-S0735193324005979-main,1,38.7,°C,"ICNF (no inlet flow), sb=sbw=6 mm",Section 3,False,ok,5,38.7,sim,30,NA,
+1-s2.0-S0735193324005979-main,2,35.5,°C,"FIC base case sb=sbw=6 mm, 3 inlets, 1.0 m/s",Section 3,False,ok,5,35.5,sim,30,30,
+1-s2.0-S0735193324005979-main,3,31.8,°C,"sb=0.5 mm, 1.0 m/s",Section 3.1,False,ok,5,31.8,sim,30,30,
+1-s2.0-S0735193324005979-main,4,37.2,°C,sb=10 mm,Section 3.1,False,ok,5,37.2,sim,30,30,
+1-s2.0-S0735193324005979-main,5,34.8,°C,"sbw=12 mm, sb=6 mm, 1.0 m/s",Section 3.2,False,ok,5,34.8,sim,30,30,
+1-s2.0-S0735193324005979-main,6,38.1,°C,sbw=0.5 mm,Section 3.2,False,ok,5,38.1,sim,30,30,
+1-s2.0-S0735193324005979-main,7,38.6,°C,v=0.01 m/s,Section 3.3,False,ok,5,38.6,sim,30,30,
+1-s2.0-S0735193324005979-main,8,34.3,°C,v=4.0 m/s,Section 3.3,False,ok,5,34.3,sim,30,30,
+1-s2.0-S0735193324005979-main,9,37.9,°C,"1 inlet, 1.0 m/s",Section 3.4,False,ok,5,37.9,sim,30,30,
+1-s2.0-S0735193324005979-main,10,33.8,°C,5 inlets,Section 3.4,False,ok,5,33.8,sim,30,30,
+1-s2.0-S0735193324005979-main,11,32.8,°C,"ANN optimum sb=1.5, sbw=1.9 mm, 1.0 m/s, 3 inlets (7.7% lower)",Section 4.2,False,ok,5,32.8,sim,30,30,
+1-s2.0-S0735193324005979-main,12,32.7,°C,"optimum, CFD check",Section 4.2,False,ok,5,32.7,sim,30,30,
+1-s2.0-S0735193325018949-main,1,307.32,K,"0 fins, end of discharge",Section 5.1,False,ok,3,34.17,sim,25,NA,
+1-s2.0-S0735193325018949-main,2,305.94,K,"3 fins, end of discharge",Section 5.1,False,ok,3,32.79,sim,25,NA,
+1-s2.0-S0735193325018949-main,3,308.54,K,"0 fins, charging",Section 5.1,False,drop,3,35.39,sim,25,NA,value during charging phase
+1-s2.0-S0735193325018949-main,4,306.47,K,"3 fins, charging (below; 2.1 K reduction)",Section 5.1,False,drop,3,33.32,sim,25,NA,value during charging phase
+1-s2.0-S0735193326026692-main,1,39.47,°C,"SC03, constant 3e-5 kg/s (final 39.47)",Table 3,False,ok,cycle,39.47,sim,30,25,
+1-s2.0-S0735193326026692-main,2,33.23,°C,"SC03, constant 0.03 kg/s (final 32.94)",Table 3,False,ok,cycle,33.23,sim,30,25,
+1-s2.0-S0735193326026692-main,3,32.72,°C,"SC03, constant 0.1 kg/s (final 32.37)",Table 3,False,ok,cycle,32.72,sim,30,25,
+1-s2.0-S0735193326026692-main,4,33.68,°C,"SC03, on-off controller (final 33.39)",Table 3,False,ok,cycle,33.68,sim,30,25,
+1-s2.0-S0735193326026692-main,5,32.83,°C,"SC03, dynamic strategy (final 32.40)",Table 3,False,ok,cycle,32.83,sim,30,25,
+1-s2.0-S0735193326026692-main,6,38.49,°C,"NYCC, constant 3e-5 kg/s (final 38.49)",Table 3,False,ok,cycle,38.49,sim,30,25,
+1-s2.0-S0735193326026692-main,7,33.09,°C,"NYCC, constant 0.03 kg/s (final 31.62)",Table 3,False,ok,cycle,33.09,sim,30,25,
+1-s2.0-S0735193326026692-main,8,32.78,°C,"NYCC, constant 0.1 kg/s (final 31.17)",Table 3,False,ok,cycle,32.78,sim,30,25,
+1-s2.0-S0735193326026692-main,9,34.25,°C,"NYCC, on-off controller (final 33.34)",Table 3,False,ok,cycle,34.25,sim,30,25,
+1-s2.0-S0735193326026692-main,10,33.72,°C,"NYCC, dynamic strategy (final 32.73)",Table 3,False,ok,cycle,33.72,sim,30,25,
+1-s2.0-S1290072926008719-main,1,325.27,K,Hilbert order n=1,Section 3.1,False,ok,8,52.12,sim,25,NA,
+1-s2.0-S1290072926008719-main,2,-0.51 / -1.39 / -2.84 / -4.71,K,reduction vs n=1 for n=2/3/4/5,Section 3.1,False,fix,8,51.61,sim,25,NA,row gives reductions; n=2 Tmax 325.27-0.51 K
+1-s2.0-S1290072926008719-main,3,320.56,K,n=5,Section 3.1,False,ok,8,47.41,sim,25,NA,
+1-s2.0-S1290072926008719-main,4,323.9,K,"n=5, H=6 mm, W=1 mm; decreases by 1.78/2.82/3.17/3.34 K for W=2-5 mm","Section 3.2, Fig 8",False,ok,8,50.75,sim,25,NA,
+1-s2.0-S1290072926008719-main,5,319.84,K,"W=5 mm, H=7 mm (lowest); 4.78 K below H=3 mm",Section 3.2,False,ok,8,46.69,sim,25,NA,
+1-s2.0-S1290072926008719-main,6,323.05 / 323.00,K,"optimum W=5, H=3.9 mm, GPR / sim",Table 5,False,fix,8,49.85,sim,25,NA,323.05 K is GPR prediction; simulation gives 323.00 K
+1-s2.0-S135943112301788X-main,1,309,K,"4C, 675 s example","Section 3.1, Fig 11",False,ok,4,35.85,sim,20,NA,
+1-s2.0-S135943112301788X-main,2,35.90,°C,"origin design, COMSOL verification (dT 3.04, AveT 33.17)",Table 11,False,ok,4,35.90,sim,20,NA,
+1-s2.0-S135943112301788X-main,3,35.60,°C,"NSGA-II, verified (score 7.28, dT 3.67, AveT 32.91)",Table 11,False,ok,4,35.60,sim,20,NA,
+1-s2.0-S135943112301788X-main,4,35.57,°C,"MOPSO, verified (score 7.49, dT 3.67, AveT 32.87)",Table 11,False,ok,4,35.57,sim,20,NA,
+1-s2.0-S135943112301788X-main,5,35.57,°C,"DRL, verified (score 7.61, dT 3.62, AveT 32.87)",Table 11,False,ok,4,35.57,sim,20,NA,
+1-s2.0-S135943112301788X-main,6,35.63 / 35.62 / 35.61,°C,"NSGA-II / MOPSO / DRL, training results",Table 10,False,drop,4,35.63,sim,20,NA,"surrogate neural network training predictions, not verified simulation"
+1-s2.0-S135943112301788X-main,7,-0.33 (2.1%),°C,DRL vs initial system,"Abstract, Conclusions",False,drop,4,NA,sim,20,NA,"a temperature reduction, not a peak temperature"
+1-s2.0-S1359431124012675-main,1,322.12,K,"baseline staggered pin-fin, hierarchical sim",Table 7,False,ok,3,48.97,sim,NA,20,
+1-s2.0-S1359431124012675-main,2,313.58,K,"baseline, coupled sim",Table 7,False,ok,3,40.43,sim,NA,20,
+1-s2.0-S1359431124012675-main,3,317.00,K,"hierarchical sim, full-field constrained, Tmax-optimal design",Table 9,False,ok,3,43.85,sim,NA,20,
+1-s2.0-S1359431124012675-main,4,316.42,K,"hierarchical sim, multi-objective optimal",Table 9,False,ok,3,43.27,sim,NA,20,
+1-s2.0-S1359431124012675-main,5,313.13,K,"coupled sim, full-field, Tmax-optimal",Table 9,False,ok,3,39.98,sim,NA,20,
+1-s2.0-S1359431124012675-main,6,314.30,K,"coupled sim, multi-objective",Table 9,False,ok,3,41.15,sim,NA,20,
+1-s2.0-S1359431124012675-main,7,6.26,K,"reduction vs baseline, best single-objective",Abstract / Sec 4.6,False,drop,3,NA,sim,NA,20,"a temperature reduction, not a peak temperature"
+1-s2.0-S1359431124014947-main,1,30.1,°C,"baseline, end of 1200 s charge, sim",Sec 3.1,False,drop,NA,30.1,sim,NA,25,"temperature during charging, not discharge"
+1-s2.0-S1359431124014947-main,2,27.83,°C,"optimal design (T0 22 °C, d 3.9 mm, Vm 0.03 kg/s, 90°, 1.8C)",Table 3,False,drop,1.8,27.83,sim,NA,22,"temperature during charging, not discharge"
+1-s2.0-S1359431124014947-main,3,30.14,°C,baseline,Table 3,False,drop,NA,30.14,sim,NA,25,"temperature during charging, not discharge"
+1-s2.0-S1359431124014947-main,4,28.4,°C,abstract bound for optimised design,Abstract,False,drop,1.8,28.4,sim,NA,22,"charging case; abstract bound, not a reported peak"
+1-s2.0-S1359431124021422-main,1,0.53,K,"reduction Cantor fractal fin vs rectangular fin, 4C",Abstract / Conclusions,False,drop,4,NA,sim,24.85,24.85,"a temperature reduction, not a peak temperature"
+1-s2.0-S1359431124021422-main,2,0.14 / 0.08,K,reduction as n goes 1->2 and 2->3,Sec 5.1,False,drop,4,NA,sim,24.85,24.85,"temperature reductions between fractal numbers, not peaks"
+1-s2.0-S1359431124021422-main,3,308.74,K,"case 2 single RT35HC, 4C",Sec 5.2.1,False,ok,4,35.59,sim,24.85,24.85,
+1-s2.0-S1359431124021422-main,4,308.5 / 308.51,K,"case 5 / case 6 combinations, 4C",Sec 5.2.1,False,ok,4,35.35,sim,24.85,24.85,
+1-s2.0-S1359431124021422-main,5,308.43,K,"phi_II = 0.5 (minimum), 4C",Sec 5.2.2,False,ok,4,35.28,sim,24.85,24.85,
+1-s2.0-S1359431124021422-main,6,308.75,K,phi_II = 0.75 (maximum),Sec 5.2.2,False,fix,4,35.60,sim,24.85,24.85,C-rate 4C implied by baseline condition
+1-s2.0-S1359431124021422-main,7,308.43,K,"concurrent flow, 4C",Sec 5.3,False,ok,4,35.28,sim,24.85,24.85,
+1-s2.0-S1359431124021422-main,8,308.28,K,"reverse flow, 4C (case 13)",Sec 5.3 / Table 10,False,ok,4,35.13,sim,24.85,24.85,
+1-s2.0-S1359431124021422-main,9,304.98,K,"case 13, 3C",Sec 5.4.1,False,ok,3,31.83,sim,24.85,24.85,
+1-s2.0-S1359431124021422-main,10,308.28,K,"case 13, 4C",Sec 5.4.1,False,ok,4,35.13,sim,24.85,24.85,
+1-s2.0-S1359431124021422-main,11,311.76,K,"case 13, 5C",Sec 5.4.1,False,ok,5,38.61,sim,24.85,24.85,
+1-s2.0-S1359431124021422-main,12,316.74,K,"case 13, 6C",Sec 5.4.1,False,ok,6,43.59,sim,24.85,24.85,
+1-s2.0-S1359431124021422-main,13,308.28 / 308.5 / 308.94 / 309.58 / 311.14 / 313.78,K,"Tamb 298 / 303 / 308 / 313 / 318 / 323 K, 4C",Sec 5.4.2,False,ok,4,35.13,sim,24.85,24.85,
+1-s2.0-S1359431125019015-main,1,40,°C,"battery approaches ~40 °C at 4C discharge; tests at 2C, 3C, 4C","Sec 3.3, Fig 8",False,drop,4,40,exp,NA,NA,"approximate value read from Fig 8 only, no exact number"
+1-s2.0-S2352152X24020206-main,1,45,°C,"NTGK validation, exp, no external cooling",Section 2.2,False,fix,1,45,exp,28,NA,"validation at 1C discharge, ambient 28 °C"
+1-s2.0-S2352152X24020206-main,2,43.97,°C,"NTGK validation, sim, no external cooling",Section 2.2,False,fix,1,43.97,sim,28,NA,"validation at 1C discharge, ambient 28 °C"
+1-s2.0-S2352152X24020206-main,3,39.7,°C,"indirect liquid only, p=6, x=5 mm, m=0.2 kg/s, sim","Section 3.1, Fig 5",False,fix,1,39.7,sim,20,7,"1C discharge, inlet 7 °C, ambient 20 °C"
+1-s2.0-S2352152X24020206-main,4,32.5,°C,"liquid only, p=10, x=10 mm, m=0.25 kg/s, 0.7C (70 A) 3600 s, Tin 7 °C, sim","Section 3.2, Fig 9",False,ok,0.7,32.5,sim,NA,7,
+1-s2.0-S2352152X24020206-main,5,29.5,°C,"hybrid liquid+air 0.2 m/s, 0.7C 3600 s, Tamb 20 °C, battery No.2, sim","Section 4.1.1, Fig 12",False,ok,0.7,29.5,sim,20,7,
+1-s2.0-S2352152X24020206-main,6,28.7,°C,"hybrid, 0.7C (70 A) 3600 s, exp, battery No.2","Section 5, Abstract",False,ok,0.7,28.7,exp,NA,NA,
+1-s2.0-S2352152X24027981-main,1,316.52,K,"Case0 initial: 10 mm, 6 mm, 0.100 m/s, sim",Table 8,False,fix,3,43.37,sim,NA,25,"CFD dataset at 3C, inlet 25 °C; K converted"
+1-s2.0-S2352152X24027981-main,2,316.30,K,"Case1 opt: 10.47 mm, 7.95 mm, 0.080 m/s",Table 8,False,fix,3,43.15,sim,NA,25,"CFD/optimised case at 3C, inlet 25 °C; K converted"
+1-s2.0-S2352152X24027981-main,3,316.20,K,"Case2: 10.42 mm, 7.98 mm, 0.095 m/s",Table 8,False,fix,3,43.05,sim,NA,25,"CFD case at 3C, inlet 25 °C; K converted"
+1-s2.0-S2352152X24027981-main,4,315.84,K,"Case3: 10.44 mm, 7.99 mm, 0.169 m/s",Table 8,False,fix,3,42.69,sim,NA,25,"CFD case at 3C, inlet 25 °C; K converted"
+1-s2.0-S2352152X24027981-main,5,34,°C,"exp, optimized, 1C, 10 cycles",Sec 4.5,False,ok,1,34,exp,NA,NA,
+1-s2.0-S2352152X24027981-main,6,41,°C,"exp, 2C",Sec 4.5,False,ok,2,41,exp,NA,NA,
+1-s2.0-S2352152X24027981-main,7,50,°C,"exp, 3C, 0.08 m/s, within (ΔT within 5 °C)",Sec 4.5,False,drop,3,50,exp,NA,NA,"'maintained within 50 °C' is a bound, not measured peak"
+1-s2.0-S2352152X24030652-main,1,41.72,°C,"Case1.1 single row upper inflow, 5C, Tini 25, 0.004 kg/s, sim",Sec 4.1,False,ok,5,41.72,sim,25,25,
+1-s2.0-S2352152X24030652-main,2,44.97,°C,"3C, Tini40, 0.001 kg/s",Sec 4.2,False,ok,3,44.97,sim,40,25,
+1-s2.0-S2352152X24030652-main,3,73.04,°C,"no LC, 5C, Tini40",Sec 4.4,False,ok,5,73.04,sim,40,NA,
+1-s2.0-S2352152X24030652-main,4,44.95,°C,"5C Tini25, Tstart 43 °C (Tdif 1.13 °C)",Sec 4.4,False,ok,5,44.95,sim,25,25,
+1-s2.0-S2352152X24030652-main,5,45.54,°C,"5C Tini40, Tstart 40 °C; 27.5 °C below no LC",Sec 4.4,False,ok,5,45.54,sim,40,25,
+1-s2.0-S2352152X24030652-main,6,39.03,°C,"3C Tini25, LC not activated, PCM only",Sec 4.4,False,ok,3,39.03,sim,25,NA,
+1-s2.0-S2352152X24030652-main,7,44.19,°C,"3C Tini40, Tstart 43 °C; 15.18 °C below no LC",Sec 4.4,False,ok,3,44.19,sim,40,25,
+1-s2.0-S2451904923004225-main,1,336.49,K,"base geometry, 3 mm uniform spacing",Table 3,False,ok,5,63.34,sim,NA,NA,
+1-s2.0-S2451904923004225-main,2,334.02,K,BTMS-1,Table 3,False,ok,5,60.87,sim,NA,NA,
+1-s2.0-S2451904923004225-main,3,333.5938,K,BTMS-2 (text gives 333.4838 and 333.59),Table 3; Sec 3.3.2,False,ok,5,60.44,sim,NA,NA,
+1-s2.0-S2451904923004225-main,4,333.7905,K,BTMS-3,Table 3,False,ok,5,60.64,sim,NA,NA,
+1-s2.0-S2451904923004225-main,5,333.7421,K,BTMS-4,Table 3,False,ok,5,60.59,sim,NA,NA,
+1-s2.0-S2451904923004225-main,6,333.9038,K,BTMS-5,Table 3,False,ok,5,60.75,sim,NA,NA,
+1-s2.0-S2451904923004225-main,7,333.7604,K,BTMS-6 (text gives 333.6604),Table 3; Sec 3.3.2,False,ok,5,60.61,sim,NA,NA,
+1-s2.0-S2451904923004225-main,8,333.8346,K,BTMS-7,Table 3,False,ok,5,60.68,sim,NA,NA,
+1-s2.0-S2451904923004225-main,9,333.1095,K,"GA-SVM predicted, GA geometry",Sec 3.4.1,False,drop,5,59.96,sim,NA,NA,"GA-SVM surrogate prediction, not a computed cell temperature"
+1-s2.0-S2451904923004225-main,10,332.93,K,GA geometry CFD check,Sec 3.4.2,False,ok,5,59.78,sim,NA,NA,
+1-s2.0-S2451904923004225-main,11,336.34 / 339.3 / 336.91,K,GA / base / BTMS-2 at 0.010 m3/s,Sec 4,False,ok,5,63.19,sim,NA,NA,
+1-s2.0-S2451904923004225-main,12,332.9 / 336.49 / 333.49,K,GA / base / BTMS-2 at 0.015 m3/s,Sec 4,False,ok,5,59.75,sim,NA,NA,
+1-s2.0-S2451904923004225-main,13,330.26 / 333.524 / 330.986,K,GA / base / BTMS-2 at 0.020 m3/s,Sec 4,False,ok,5,57.11,sim,NA,NA,
+10-02_Gu_2026,1,42.2,°C,"uin 0, 2.5C",Section 3.1,False,ok,2.5,42.2,sim,25,NA,
+10-02_Gu_2026,2,38.11,°C,"uin 0.13 m/s, 2.5C",Section 3.1,False,ok,2.5,38.11,sim,25,25,
+10-02_Gu_2026,3,37.81 to 37.97,°C,"channel width 1 to 3 mm, approx",Section 3.3,False,ok,2.5,37.81,sim,25,25,
+10-02_Gu_2026,4,37.86,°C,"baseline δ=2 mm, w=2 mm, 0.26 m/s, Tin 25 °C, 2.5C",Section 3.5; Abstract,False,ok,2.5,37.86,sim,25,25,
+10-09_Zhao_2026,1,32.2,°C,NLFP pouch 1C natural cooling,Sec 3.2,False,ok,1,32.2,exp,29,NA,
+10-09_Zhao_2026,2,37,°C,ALFP pouch 1C natural cooling,Sec 3.2,False,ok,1,37,exp,29,NA,
+10-09_Zhao_2026,3,37,°C,NLFP pouch 2C,Sec 3.2,False,ok,2,37,exp,29,NA,
+10-09_Zhao_2026,4,47.2,°C,ALFP pouch 2C,Sec 3.2,False,ok,2,47.2,exp,29,NA,
+10-09_Zhao_2026,5,40.6,°C,NLFP hard-case 1C natural cooling,Sec 3.2,False,ok,1,40.6,exp,29,NA,
+10-09_Zhao_2026,6,42.8,°C,ALFP hard-case 1C,Sec 3.2,False,ok,1,42.8,exp,29,NA,
+10-09_Zhao_2026,7,47.8,°C,NLFP hard-case 2C (to 80% capacity),Sec 3.2,False,ok,2,47.8,exp,29,NA,
+10-09_Zhao_2026,8,52.8,°C,ALFP hard-case 2C,Sec 3.2,False,ok,2,52.8,exp,29,NA,
+10-09_Zhao_2026,9,30.7,°C,NNFM pouch 1C (1.7 A),Sec 3.2,False,ok,1,30.7,exp,27,NA,
+10-09_Zhao_2026,10,33.5,°C,NNFM pouch 2C,Sec 3.2,False,ok,2,33.5,exp,27,NA,
+10-09_Zhao_2026,11,35.2,°C,NNFM pouch 3C,Sec 3.2,False,ok,3,35.2,exp,27,NA,
+10-09_Zhao_2026,12,32.5,°C,ANFM pouch 1C,Sec 3.2,False,ok,1,32.5,exp,27,NA,
+10-09_Zhao_2026,13,36.3,°C,ANFM pouch 2C,Sec 3.2,False,ok,2,36.3,exp,27,NA,
+10-09_Zhao_2026,14,39.3,°C,ANFM pouch 3C,Sec 3.2,False,ok,3,39.3,exp,27,NA,
+10-09_Zhao_2026,15,40.1,°C,NFM hard-case 0.3C,Sec 3.2,False,ok,0.3,40.1,exp,24,NA,
+10-09_Zhao_2026,16,44.9,°C,NFM hard-case 0.4C,Sec 3.2,False,ok,0.4,44.9,exp,24,NA,
+10-09_Zhao_2026,17,48.4,°C,NFM hard-case 0.5C,Sec 3.2,False,ok,0.5,48.4,exp,24,NA,
+10-09_Zhao_2026,18,29.2,°C,ALFP pouch single-sided compressor cooling 1C,Sec 3.4,False,ok,1,29.2,exp,29,25,
+10-09_Zhao_2026,19,33.6,°C,ALFP pouch single-sided 2C,Sec 3.4,False,ok,2,33.6,exp,29,25,
+10-09_Zhao_2026,20,31.4,°C,ALFP hard-case single-sided CCL 1C,Sec 3.4,False,ok,1,31.4,exp,NA,25,
+10-09_Zhao_2026,21,37.7,°C,ALFP hard-case single-sided 2C,Sec 3.4,False,ok,2,37.7,exp,NA,25,
+10-09_Zhao_2026,22,27.8,°C,ALFP hard-case double-sided CCL 0.5C,Sec 3.4,False,ok,0.5,27.8,exp,NA,25,
+10-11_Singh_2026,1,363,K,"no thermal management, 5C",Sec 3.1,False,ok,5,89.85,sim,26.85,NA,
+10-11_Singh_2026,2,318.2,K,"pure RT-35, compartmentalized",Sec 3.1,False,ok,5,45.05,sim,26.85,NA,
+10-11_Singh_2026,3,313.5,K,RT-35/copper foam,Abstract,False,ok,5,40.35,sim,26.85,NA,
+10-11_Singh_2026,4,318.5,K,non-compartmentalized RT-31,Sec 3.1,False,ok,5,45.35,sim,26.85,NA,
+10-11_Singh_2026,5,317.6,K,non-compartmentalized RT-35,Sec 3.1,False,ok,5,44.45,sim,26.85,NA,
+11-02_Jafarmadar_2026,1,316.6-317.8,K,porosity 0.5 -> 0.99; avg melt fraction 0.013 -> 0.029,Sec 3.1,False,ok,4,43.45,sim,NA,NA,
+11-02_Jafarmadar_2026,2,"318.9, 316.9, 316.6, 333.4, 327.5, 333.4",K,"ks/kf 0.1,1,10,100,1000 (as printed, 6 values for 5 ratios)",Sec 3.1,False,ok,4,45.75,sim,NA,NA,
+11-02_Jafarmadar_2026,3,351.96,K,"air cooling, no TEG",Sec 3.3,False,ok,4,78.81,sim,NA,NA,
+11-02_Jafarmadar_2026,4,326.86,K,air + fins,Sec 3.3,False,ok,4,53.71,sim,NA,NA,
+11-02_Jafarmadar_2026,5,324.74,K,PCM,Sec 3.3,False,ok,4,51.59,sim,NA,NA,
+11-02_Jafarmadar_2026,6,318.47,K,PCM + fins,Sec 3.3,False,ok,4,45.32,sim,NA,NA,
+11-02_Jafarmadar_2026,7,322.50 -> 319.57,K,"NEPCM phi 1 -> 5 %, with TEG; liquid fraction 0.204 -> 0.227",Sec 3.3,False,ok,4,49.35,sim,NA,NA,
+11-02_Jafarmadar_2026,8,322.03 -> 319.41,K,"NEPCM phi 1 -> 5 %, no TEG; liquid fraction 0.151 -> 0.162",Sec 3.3,False,ok,4,48.88,sim,NA,NA,
+11-02_Jafarmadar_2026,9,325.8 -> 307.57,K,"s1 -> s2 PCM/air, Re 50",Sec 3.4,False,ok,4,52.65,sim,NA,NA,
+11-02_Jafarmadar_2026,10,323.36,K,s3 PCM/water; melt fraction 0.12,Sec 3.4,False,ok,4,50.21,sim,NA,NA,
+11-02_Jafarmadar_2026,11,403.6 / 421.7 / 430.6,K,"s1/s2/s3 air/PCM (coolant inner), Re 50",Sec 3.4,False,ok,4,130.45,sim,NA,NA,
+11-02_Jafarmadar_2026,12,307.8,K,"s1 water/PCM, Re 50, dP 0.92 Pa","Sec 3.4, Table 2",False,ok,4,34.65,sim,NA,NA,
+11-02_Jafarmadar_2026,13,339.0,K,"s1 air/PCM, Re 2000; melt fraction 0.15",Sec 3.4,False,ok,4,65.85,sim,NA,NA,
+11-02_Jafarmadar_2026,14,304.9,K,"s1 water/PCM, Re 2000, dP 151 Pa (best)","Sec 3.4, Table 2",False,ok,4,31.75,sim,NA,NA,
+11-02_Jafarmadar_2026,15,339.7 -> 330.6,K,A1 sector single layer air Re 50 -> 2000; LF 0.3 -> 0.1; dP ~0 -> 3.6 Pa,Sec 3.4,False,ok,4,66.55,sim,NA,NA,
+11-02_Jafarmadar_2026,16,315.5 -> 308.2,K,A2 sector water Re 50 -> 2000; dP 0.3 -> 16.1 Pa,"Sec 3.4, Table 2",False,ok,4,42.35,sim,NA,NA,
+11-02_Jafarmadar_2026,17,338.8 -> 327.0,K,A3 double layer air Re 50 -> 2000; LF 0.5 -> 0.2,Sec 3.4,False,ok,4,65.65,sim,NA,NA,
+11-02_Jafarmadar_2026,18,312.6 -> 307.5,K,A4 double layer water Re 50 -> 2000; dP 18.3 Pa,"Sec 3.4, Table 2",False,ok,4,39.45,sim,NA,NA,
+11-03_Wenping_2025,1,324.99,K,"Case 0 initial straight fin, 5C, 720 s",Sec 4.1,False,ok,5,51.84,sim,25,NA,
+11-03_Wenping_2025,2,+0.08,K,Case 1 vs Case 0,Sec 4.1,False,fix,5,51.92,sim,25,NA,Row gives delta; absolute 324.99+0.08 = 325.07 K
+11-03_Wenping_2025,3,-0.69,K,Case 2 bionic petal vs Case 0; fin/PCM volume ratio 0.2049,Sec 4.1,False,fix,5,51.15,sim,25,NA,Row gives delta; absolute 324.99-0.69 = 324.30 K
+11-03_Wenping_2025,4,"322.87, 321.73, 321.15, 320.53, 320.27, 320.35",K,"inner arc angle 10, 20, 30, 40, 50, 60°",Sec 4.2,False,ok,5,49.72,sim,25,NA,
+11-03_Wenping_2025,5,-3.77,K,Case 3 (40° inner arc) vs Case 2; fin/PCM volume ratio 0.2460,Sec 4.2,False,fix,5,47.38,sim,25,NA,Row gives delta; Case 3 absolute 320.53 K
+11-03_Wenping_2025,6,-0.34,K,Case 4 (+6 meridian straight fins) vs Case 3; volume ratio 0.2974,Sec 4.3,False,fix,5,47.04,sim,25,NA,Row gives delta; Case 4 approx 320.19 K
+11-03_Wenping_2025,7,320.07 (predicted) / 320.08 (simulated),K,Case 5; relative error 0.0031 %,Table 7,False,fix,5,46.93,sim,25,NA,"Use simulated 320.08 K, not surrogate prediction"
+11-03_Wenping_2025,8,-4.91,K,Case 5 vs Case 0; -0.11 K vs Case 4; volume ratio 0.3045,Sec 4.4.3,False,fix,5,46.93,sim,25,NA,Row gives delta; Case 5 absolute 320.08 K
+11-05_Fong_2026,1,51,°C,"smooth, RT-35, 5C, end of discharge 720 s",Sec 4.1,False,ok,5,51,sim,25,NA,
+11-05_Fong_2026,2,42,°C,"6 external ribs, 5C (2/4/6 ribs avg ~42 °C)",Sec 4.1,False,ok,5,42,sim,25,NA,
+11-06_Kursuncu_2025,1,42.0,°C,"Air BTMS, 1.72C charging",Sec 3.2,False,drop,1.72,42.0,exp,33,NA,"Value measured during charging, not discharge"
+11-07_Rana_2025,1,28.68,°C,"best: PCM-28, 25 °C, 3C; reduction 15.82 °C (35.5 %)",Table 6,False,drop,3,28.68,sim,25,NA,"Body says Tavg,max (maximum average), simulated; Table 6 mislabels Tmax"
+11-08_Xu_2025,1,35.89,°C,velocity 0.2 m/s; dTmax 2.88 °C,Sec 3.1,False,ok,5,35.89,sim,25,25,
+11-08_Xu_2025,2,36.40,°C,velocity 0.05 m/s; dTmax 2.93 °C,Sec 3.1,False,ok,5,36.40,sim,25,25,
+11-08_Xu_2025,3,37.63,°C,velocity 0.01 m/s; dTmax 3.31 °C,Sec 3.1,False,ok,5,37.63,sim,25,25,
+11-08_Xu_2025,4,35.15 / 35.65 / 36.39 / 36.94,°C,PCM layer 0.05/0.1/0.2/0.3 mm,Sec 3.2,False,ok,5,35.15,sim,25,25,
+11-08_Xu_2025,5,36.39 / 35.35,°C,aspect ratio 4:2 / 8:1 (8 mm2 area); dTmax 2.93 / 3.37 °C,Sec 3.3,False,ok,5,36.39,sim,25,25,
+11-08_Xu_2025,6,36.85,°C,"staggered, AR 4:2; dTmax 3.74 °C (aligned 36.39/2.93)",Sec 3.4.1,False,ok,5,36.85,sim,25,25,
+11-08_Xu_2025,7,35.97,°C,"staggered, AR 8:1; dTmax 4.42 °C (aligned 35.35/3.37)",Sec 3.4.1,False,ok,5,35.97,sim,25,25,
+11-08_Xu_2025,8,36.29 / 35.20,°C,"Layouts 2 and 4, AR 4:2 / 8:1",Sec 3.5,False,ok,5,36.29,sim,25,25,
+11-09_Zeinali_2026,1,310.16,K,"pure PCM, no liquid cooling, 720 s",Fig 5a,False,ok,5,37.01,sim,25,NA,
+11-09_Zeinali_2026,2,301.89 / 301.98 / 301.91 / 301.79,K,"hybrid, flow 0.0001 / 0.0002 / 0.001 / 0.002 kg/s; reductions 2.67 / 2.64 / 2.66 / 2.70% vs pure PCM",Fig 5a,False,ok,5,28.74,sim,25,25,
+11-09_Zeinali_2026,3,301.10 / 301.79 / 308.34,K,"ambient 293.15 / 298.15 / 303.15 K, 720 s",Fig 11a,False,ok,5,27.95,sim,20,25,
+11-09_Zeinali_2026,4,301.10,K,"optimal: Tin 293.15 K, 0.001 kg/s, porosity 0.9, 30 PPI; dTmax ~1.44 K",Section 4.2 / Table 7,False,ok,5,27.95,sim,25,20,
+11-09_Zeinali_2026,5,301.79 / 301.56 / 301.23,K,Tin 298.15 / 296.15 / 293.15 K; reductions 2.70 / 2.78 / 2.88% vs pure PCM 310.16 K,Fig 16a,False,ok,5,28.64,sim,25,25,
+11-09_Zeinali_2026,6,301.81 / 301.80 / 301.79,K,"porous layer porosity 0.7 / 0.8 / 0.9 (CPCM 0.9, 30 PPI)",Fig 22a,False,ok,5,28.66,sim,25,25,
+11-09_Zeinali_2026,7,~301.79,K,porous layer 20 / 30 / 40 PPI at porosity 0.9,Fig 22b,True,ok,5,28.64,sim,25,25,
+Lokhande 2023,1,343,K,"no cooling, 4C, sim",Section 4.1,False,ok,4,69.85,sim,25,NA,
+Lokhande 2023,2,326,K,"PCM mini-chamber, 4C, n-octadecane, sim",Section 4.1,False,ok,4,52.85,sim,25,NA,
+Lokhande 2023,3,343,K,"PCM block, all three PCMs, 4C end of discharge","Section 4.2, Fig 7",False,ok,4,69.85,sim,25,NA,
+Lokhande 2023,4,325 / 328 / 331,K,"mini-chamber with CPCM / n-octadecane / RT-35, 4C",Section 4.2,False,ok,4,51.85,sim,25,NA,
+Lokhande 2023,5,324,K,"mini-chamber, all PCMs, 3C and 4C (below)","Section 4.2, Fig 9",False,drop,4,50.85,sim,25,NA,"Upper bound 'below 324 K' only, not a reported peak"
+Lokhande 2023,6,340,K,"CPCM block, 4C, near","Section 4.4, Fig 12",False,ok,4,66.85,sim,25,NA,
+Lokhande 2024,1,341,K,"RT-35 block 2 mm, 4C",Section 4.1,False,ok,4,67.85,sim,25,NA,
+Lokhande 2024,2,332,K,"RT-35 block 3 mm, 4C",Section 4.1,False,ok,4,58.85,sim,25,NA,
+Lokhande 2024,3,323.15,K,"RT-35 block 3.8 mm, 4C (approx; mass +90 %)",Section 4.1,False,ok,4,50,sim,25,NA,
+Lokhande 2024,4,323.09,K,"RT-35 block 4 mm, 4C",Section 4.1,False,ok,4,49.94,sim,25,NA,
+Lokhande 2024,5,337,K,"RT-35 block 2 mm, full melt near 60 % DOD, 4C",Section 4.1,False,drop,4,63.85,sim,25,NA,"From average temperature curve (Fig 9b), not maximum"
+Lokhande 2024,6,319,K,"four-segment block, 3 mm, 4C","Abstract, Conclusions",False,ok,4,45.85,sim,25,NA,
+Lokhande 2024,7,322,K,"three-segment block, average within, 4C",Conclusions,False,drop,4,48.85,sim,25,NA,"Stated as average system temperature, not peak"
+Lokhande 2024,8,321,K,"four-segment, 4C, energy balance case",Section 4.3,False,ok,4,47.85,sim,25,NA,
+Lokhande 2025 ATE,1,63,°C,"natural convection, 3C charge, 35 °C, T1 exp",Sec 5.1,False,drop,NA,63,exp,35,NA,"Measured during 3C charging, not discharge"
+Lokhande 2025 ATE,2,51.5,°C,"PCM in mini-cavity 1, OM-42 only, 3C",Sec 5.3,False,drop,NA,51.5,exp,35,NA,PCM temperature during charging
+Lokhande 2025 ATE,3,45.5,°C,"PCM in mini-cavity 18, OM-42 only, 3C",Sec 5.3,False,drop,NA,45.5,exp,35,NA,PCM temperature during charging
+Lokhande 2025 ATE,4,59.5,°C,"segmented OM-46/OM-42 mini-cavity, 3C, 35 °C",Sec 5.3,False,drop,NA,59.5,exp,35,NA,Cell temperature during 3C charging
+Lokhande 2025 ATE,5,64,°C,"PCM mini-cavity alone, 3C",Sec 5.4,False,drop,NA,64,exp,35,NA,Cell temperature during 3C charging
+Lokhande 2025 ATE,6,57.25,°C,"hybrid 0.234 m/s, cell stays below",Sec 5.4,False,drop,NA,57.25,exp,35,NA,Cell temperature during 3C charging
+Lokhande 2025 ATE,7,68,°C,"segmented PCM only, ambient 37 °C, T1 (above)",Sec 5.4,False,drop,NA,68,exp,37,NA,Cell temperature during 3C charging
+Lokhande 2025 ATE,8,62.5,°C,"hybrid 0.08 m/s, 37 °C",Sec 5.4,False,drop,NA,62.5,exp,37,NA,Cell temperature during 3C charging
+Lokhande 2025 ATE,9,58.25,°C,"hybrid 0.234 m/s, 37 °C",Sec 5.4,False,drop,NA,58.25,exp,37,NA,Cell temperature during 3C charging
+Lokhande 2025 ATE,10,59.75,°C,"0.08 m/s, Sec 5.5",Sec 5.5,False,drop,NA,59.75,exp,37,NA,Cell temperature during 3C charging
+Lokhande 2025 ATE,11,56.5,°C,0.234 m/s,Sec 5.5,False,drop,NA,56.5,exp,37,NA,Cell temperature during 3C charging
+Lokhande 2025 ATE,12,64.5,°C,"sim segmented PCM, 37 °C","Sec 5.6, Fig 17",False,drop,NA,64.5,sim,37,NA,"Simulated 3C charging, not discharge"
+Lokhande 2025 ATE,13,60.5,°C,"sim hybrid 0.08 m/s, cell at 1200 s (cooling system 54.5 °C)",Sec 5.6,False,drop,NA,60.5,sim,37,NA,"Simulated 3C charging, not discharge"
+Lokhande 2025 ATE,14,58.5,°C,sim hybrid 0.234 m/s,Sec 5.6,False,drop,NA,58.5,sim,37,NA,"Simulated 3C charging, not discharge"
+Lokhande 2025 ATE,15,60,°C,"cycling 3C charge/0.5C discharge, cycles 1–20",Sec 5.7,False,drop,NA,60,exp,NA,NA,Peak occurs during 3C charging phase of cycles
+Lokhande 2025 ATE,16,50–55,°C,cycling 2C charge/1C discharge,Sec 5.7,False,drop,NA,50,exp,NA,NA,Peak occurs during 2C charging phase
+Lokhande 2025 ATE,17,58.2,°C,"S1 trigger 50 °C, 0.08 m/s; dT cell-PCM 6.4, 4.8 W",Table 4,False,drop,NA,58.2,exp,NA,NA,Pump-trigger tests during charging
+Lokhande 2025 ATE,18,60.1,°C,"S2 trigger 55 °C, 0.08 m/s; dT 8.1, 3.2 W",Table 4,False,drop,NA,60.1,exp,NA,NA,Pump-trigger tests during charging
+Lokhande 2025 ATE,19,54.3,°C,"S3 trigger 55 °C, 0.234 m/s; dT 5.2, 5.6 W",Table 4,False,drop,NA,54.3,exp,NA,NA,Pump-trigger tests during charging
+Lokhande 2025 ATE,20,61.8,°C,"S4 trigger 60 °C, 0.234 m/s; dT 9.5, 4.9 W",Table 4,False,drop,NA,61.8,exp,NA,NA,Pump-trigger tests during charging
+Lokhande 2025 ATE,21,3,°C,"reduction of Tmax by OM-42 mini-cavity vs natural conv (Tavg 2.75 °C), 3C 35 °C, limit 59 °C",Conclusions,False,drop,NA,3,exp,35,NA,"Temperature reduction, not peak; also charging"
+Lokhande 2025 ATE,22,56,°C,"hybrid segmented, 3C, 37 °C, 0.234 m/s",Conclusions,False,drop,NA,56,exp,37,NA,Cell temperature during 3C charging
+Lokhande 2025 ICHMT,1,323.15,K,OM-42 mini-chamber 7 mm keeps within; OM-37/OM-30 near 325 K,Sec 4.1,False,ok,NA,50,sim,NA,NA,
+Lokhande 2025 ICHMT,2,328,K,PCM mini-chamber thickness 3 mm,Sec 4.2,False,ok,NA,54.85,sim,NA,NA,
+Lokhande 2025 ICHMT,3,330,K,variable velocity (Re 10/30/80 channels) limit,Sec 4.3,False,fix,4,56.85,sim,NA,26.85,Variable velocity results given at 4C; inlet 300 K
+Lokhande 2025 ICHMT,4,312,K,"delayed cooling 2C (continuous <306 K), pump <5 min",Sec 4.3,False,fix,2,38.85,sim,NA,26.85,2C delayed cooling; inlet water 300 K per table
+Lokhande 2025 JPS,1,<42,°C,"natural air, 1C charge, exp",Sec 4.1,True,drop,NA,42,exp,30,NA,"Peak during 1C charging, bound not value"
+Lokhande 2025 JPS,2,<46,°C,"natural air, 2C charge, exp",Sec 4.1,True,drop,NA,46,exp,30,NA,"Peak during 2C charging, bound not value"
+Lokhande 2025 JPS,3,>55,°C,"natural air, 3C charge, exp",Sec 4.1,True,drop,NA,55,exp,30,NA,Peak during 3C charging
+Lokhande 2025 JPS,4,55,°C,"mini-cavity PCM depth 2 mm, 3C, sim",Sec 4.1 Fig 3c,False,drop,NA,55,sim,30,NA,"Simulated 3C charging, not discharge"
+Lokhande 2025 JPS,5,51.5,°C,"PCM depth 3 mm, 3C, sim (6.36 % lower)",Sec 4.1 Fig 3c,False,drop,NA,51.5,sim,30,NA,"Simulated 3C charging, not discharge"
+Lokhande 2025 JPS,6,49,°C,"PCM depth 5 mm, 3C, sim (10.91 % lower)",Sec 4.1 Fig 3c,False,drop,NA,49,sim,30,NA,"Simulated 3C charging, not discharge"
+Lokhande 2025 JPS,7,46,°C,"PCM depth 7 mm, 3C, sim (16.36 % lower)",Sec 4.1 Fig 3c,False,drop,NA,46,sim,30,NA,"Simulated 3C charging, not discharge"
+Lokhande 2025 JPS,8,60,°C,"PCM block, 3C end of charge",Sec 4.2,False,drop,NA,60,exp,30,NA,PCM block system temperature during 3C charging
+Lokhande 2025 JPS,9,47.5 / 45,°C,"OM-46 mini-cavity T1/T2, no melting",Sec 4.2,False,drop,NA,47.5,exp,30,NA,Cell temperature during 3C charging
+Lokhande 2025 JPS,10,<50,°C,"all mini-cavity PCMs, 2C",Sec 4.2,True,drop,NA,50,exp,30,NA,"2C charging, bound only"
+Lokhande 2025 JPS,11,49,°C,"PCM mini-cavity, cycling 3C",Sec 4.3 Fig 7d,False,drop,NA,49,exp,30,NA,Peak during 3C charging cycles
+Lokhande 2025 JPS,12,~54–54.5,°C,"PCM blocks, 3C",Conclusions,True,drop,NA,54,exp,30,NA,"3C charging, approximate range"
+Lokhande 2025 JPS,13,50.75,°C,"OM-37 mini-cavity, 3C (8.15 % vs nat conv)",Conclusions,False,drop,NA,50.75,exp,30,NA,Peak during 3C charging
+Lokhande 2025 JPS,14,51.25,°C,"OM-42 mini-cavity, 3C (7.24 %)",Conclusions,False,drop,NA,51.25,exp,30,NA,Peak during 3C charging
+Lokhande 2025 JPS,15,52.25,°C,"OM-46 mini-cavity, 3C (5.43 %; abstract 5.34 %)",Conclusions / Abstract,False,drop,NA,52.25,exp,30,NA,Peak during 3C charging
+Lokhande 2025 JPS,16,<52,°C,segmented OM-37/OM-42 mini-cavity,Abstract,True,drop,NA,52,exp,30,NA,"Charging peak, bound only"
+s10973-026-16096-w,1,38.6,°C,"no PCM, 1C, exp",Table 6,False,ok,1,38.6,exp,27,NA,
+s10973-026-16096-w,2,49.3,°C,"no PCM, 2C, exp",Table 6,False,ok,2,49.3,exp,27,NA,
+s10973-026-16096-w,3,61.4,°C,"no PCM, 3C, exp",Table 6,False,ok,3,61.4,exp,27,NA,
+s10973-026-16096-w,4,34.2,°C,"RT44HC PCM, 1C, exp",Table 7,False,ok,1,34.2,exp,27,NA,
+s10973-026-16096-w,5,41.7,°C,"RT44HC PCM, 2C, exp",Table 7,False,ok,2,41.7,exp,27,NA,
+s10973-026-16096-w,6,46.2,°C,"RT44HC PCM, 3C, exp",Table 7,False,ok,3,46.2,exp,27,NA,
+s10973-026-16096-w,7,42.8,°C,ANN-PSO optimum predicted (2C),Table 11,False,fix,2,42.8,sim,27,NA,"ANN-PSO model prediction, not measured; 10 mm PCM, 2.2 m/s air"

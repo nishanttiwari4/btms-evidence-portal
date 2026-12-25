@@ -39,7 +39,7 @@ label{display:grid;gap:5px;font-size:14px;font-weight:500}
 select,input[type=number]{font:16px Inter,sans-serif;padding:10px;border:1px solid var(--rule);border-radius:7px;background:var(--bg);color:var(--ink);min-height:44px}
 input[type=range]{width:100%;accent-color:var(--acc);min-height:30px}
 select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.row{display:flex;gap:10px;align-items:center}
+.row{display:flex;gap:10px;align-items:center}.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .row input[type=number]{width:90px}
 .hint{font-size:13px;color:var(--mute);font-weight:400}
 </style>
@@ -50,8 +50,11 @@ select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid 
 <label>Cell format<select id="fm"></select></label>
 <label>Chemistry<select id="ch"></select></label>
 <label>Battery scale<select id="sl"></select></label>
-<label>Discharge rate (C)
-<div class="row"><input id="cr" type="range" min="-1.6" max="2.7" step="0.01"><input id="crn" type="number" min="0.2" max="15" step="0.1"></div></label>
+<label>Load given as<select id="lm"><option value="c">C-rate</option><option value="p">Pack power and energy</option></select></label>
+<label id="lcr">Discharge rate (C)
+<div class="row"><input id="cr" type="range" min="-0.699" max="0.903" step="0.005"><input id="crn" type="number" min="0.2" max="8" step="0.1" inputmode="decimal" title="0.2 to 8C"></div></label>
+<div id="lpw" hidden><div class="row2"><label>Pack power (kW)<input id="pP" type="number" min="0" step="any" value="100"></label><label>Pack energy (kWh)<input id="pE" type="number" min="0" step="any" value="50"></label></div></div>
+<p class="hint" id="lhint">Enter a discharge rate from 0.2C to 8C.</p>
 <label>Evidence used<select id="ev"><option value="all">All studies</option><option value="exp">Experimental studies only</option></select></label>
 <p class="hint">Ambient and coolant inlet temperatures are rarely reported with peak temperature, so the estimate reflects the conditions of the published tests, not a chosen ambient.</p>
 </form>
@@ -194,9 +197,9 @@ footer{border-top:1px solid var(--rule);padding:20px 0 40px;font-size:14px;color
 footer p{max-width:80ch}
 </style>
 <footer><div class="wrap">
-<p><strong>How the estimate is made.</strong> Every peak temperature reported with a discharge rate in the coded database is a data point. Points of the selected cooling system are ranked by distance: one doubling of C-rate counts as one unit, and a different geometry, cell format, chemistry or battery scale (single cell, module of 2–20 cells, pack of more than 20) adds a penalty. The twelve nearest points (at most three per study) give a weighted median and a 10–90 % range; experimental points carry more weight. Coverage is good when at least five studies, two of them experimental, lie within one doubling of the selected rate.</p>
+<p><strong>How the estimate is made.</strong> Every peak temperature in the coded database was checked against its paper; only values confirmed as the maximum temperature of a cell, module or pack during discharge at a stated rate of 0.2–8C are used (652 values from 79 studies). Of the 1,029 rows checked, 243 were removed, mostly because they were recorded during charging, were cold-plate rather than cell temperatures, or were reductions or bounds rather than peaks, and 56 were corrected. Points of the selected cooling system are ranked by distance: one doubling of C-rate counts as one unit, and a different geometry, cell format, chemistry or battery scale (single cell, module of 2–20 cells, pack of more than 20) adds a penalty. The twelve nearest points (at most three per study) give a weighted median and a 10–90 % range; measured points carry more weight. Studies tested at high rates usually used stronger cooling, so their peaks are not higher than those at moderate rates; within a single study the rise above coolant or ambient temperature grows with rate (median exponent 0.95 over 36 rate series in 17 studies). The estimates on a grid of rates from 0.2C to 8C are therefore replaced by the closest curve that rises or stays level with rate (isotonic regression), and the value at the chosen rate is reported. With the power option, the rate is pack power divided by pack energy (for example 100 kW on a 50 kWh pack is 2C), and the heat balance runs a constant-power discharge. Coverage is good when at least five studies, two with measured values, lie within one doubling of the selected rate.</p>
 <p><strong>Design ranges.</strong> Dimensions and operating conditions were extracted from 194 cooling papers (954 numeric values from 163 studies) and converted to common units (mm, L/min, m/s, °C). Mass flow rates were converted assuming water. A few outliers remain from unit ambiguities in the papers, so the typical 10–90 % band is the safer guide.</p>
-<p><strong>Status.</strong> Prototype built from the review database (9,808 values from 252 studies; this view uses the cooling studies that report peak temperature with a C-rate). It is not a design tool: estimates inherit the scatter of the published tests, and no deep-learning contour model is included yet.</p>
+<p><strong>Status.</strong> Prototype built from the review database (9,808 values from 252 studies). In a leave-one-study-out test the peak-temperature estimate had a mean absolute error of 8.4 K over 640 values from 78 studies, against 7.7 K for the median of the same cooling type; for measured values it was 8.7 K against 9.0 K. It is not a design tool: estimates inherit the scatter of the published tests.</p>
 <p id="cnt"></p>
 </div><p>Source code, data and licence: <a href="https://github.com/nishanttiwari4/btms-evidence-portal">github.com/nishanttiwari4/btms-evidence-portal</a>. Code under the MIT licence; data under CC BY 4.0. When you use a result, please cite the review and the original studies listed with each estimate.</p>
 </footer>
@@ -210,9 +213,13 @@ const CTS=['Liquid cold plate','Hybrid PCM','PCM','Air','Immersion'];
 const FMS=['Cylindrical','Pouch','Prismatic'];
 const SLS=['Single cell','Module (2–20 cells)','Pack (more than 20 cells)'];
 function opts(el,list,any){const cur=el.value;el.innerHTML=(any?['Any']:[]).concat(list).map(v=>`<option>${esc(v)}</option>`).join('');if([...el.options].some(o=>o.value===cur))el.value=cur}
+const KS=0,MONO=true;let HELD=null;
+function pav(y){const b=y.map(v=>[v,1]);let i=0;while(i<b.length-1){if(b[i][0]>b[i+1][0]){const n=b[i][1]+b[i+1][1];b[i]=[(b[i][0]*b[i][1]+b[i+1][0]*b[i+1][1])/n,n];b.splice(i+1,1);i=Math.max(i-1,0)}else i++}return b.flatMap(([v,n])=>Array(n).fill(v))}
 function wmed(v,w,q){const a=v.map((x,i)=>[x,w[i]]).sort((p,r)=>p[0]-r[0]);const t=w.reduce((s,x)=>s+x,0);let c=0;for(const [x,ww] of a){c+=ww;if(c>=q*t)return x}return a.length?a[a.length-1][0]:NaN}
 function setGeo(){const ct=$('ct').value;opts($('ge'),[...new Set(D.filter(s=>s.ct===ct).map(s=>s.ge))].sort(),true)}
-function rate(){return Math.max(0.2,Math.min(15,+$('crn').value||1))}
+function rawRate(){if($('lm').value==='p'){const P=+$('pP').value,E=+$('pE').value;return P>0&&E>0?P/E:NaN}return +$('crn').value||1}
+function rate(){const r=rawRate();return isNaN(r)?1:Math.max(0.2,Math.min(8,r))}
+function loadNote(){const r=rawRate(),c=rate();if($('lm').value==='p'){const t=isNaN(r)?'Enter a pack power and a pack energy above zero.':`Equivalent rate ${r.toFixed(2)}C (power ÷ energy = ${(+$('pP').value).toFixed(1)} kW ÷ ${(+$('pE').value).toFixed(1)} kWh)`+(r>8?'; above 8C, so the estimate uses 8C.':r<0.2?'; below 0.2C, so the estimate uses 0.2C.':'.')+' The heat balance below runs this as a constant-power discharge.';$('lhint').textContent=t;$('crn').value=c.toFixed(2);$('cr').value=Math.log10(c)}else{$('lhint').textContent='Enter a discharge rate from 0.2C to 8C.'}}
 const OUT=[['Tavg','Average cell temperature','°C',1],['pump_power','Pumping power','W',2],['h','Heat transfer coefficient','W/m²·K',0],['melt_frac','PCM liquid fraction','%',0],['melt_time','PCM full-melt time','min',1]];
 function outNA(q,ct,ge){
   const passive=ct==='PCM';
@@ -250,12 +257,14 @@ const OCV={NMC:[3.0,3.35,3.45,3.55,3.62,3.68,3.75,3.85,3.94,4.02,4.1,4.19],NCA:[
 const OX=[0,.05,.1,.2,.3,.4,.5,.6,.7,.8,.9,1],VCUT={NMC:2.75,NCA:2.75,LFP:2.5,LTO:1.5,LCO:3.0},VMAX={NMC:4.2,NCA:4.2,LFP:3.65,LTO:2.8,LCO:4.2};
 function ocv(ch,x){const v=OCV[ch]||OCV.NMC;x=Math.max(0,Math.min(1,x));let i=1;while(i<OX.length-1&&OX[i]<x)i++;return v[i-1]+(v[i]-v[i-1])*(x-OX[i-1])/(OX[i]-OX[i-1])}
 function sim(o,UA,C,rest){
-  const cp=1000,m=o.m/1000,I=C*o.Q,tD=3600/C,tEnd=tD+rest*60,dt=Math.max(0.5,Math.min(5,tEnd/3000)),Lh=200e3,Tm=40,band=4,mp=o.pm/1000,cpp=2000,ch=OCV[o.ch]?o.ch:'NMC',vc=VCUT[ch];
+  const cpw=!!o.cpw,Pc=C*o.Q*vnom(o.ch);let I=C*o.Q;const tD=(cpw?1.6:1)*3600/C;const cp=1000,m=o.m/1000,tEnd=tD+rest*60,dt=Math.max(0.5,Math.min(5,tEnd/3000)),Lh=200e3,Tm=40,band=4,mp=o.pm/1000,cpp=2000,ch=OCV[o.ch]?o.ch:'NMC',vc=VCUT[ch];
   let T=o.Ta,t=0,run=null,cum=0,cut=null,Ah=0,Wh=0;const out=[];let mf=0;
   while(t<=tEnd){const soc=Math.max(0,1-Ah/o.Q);let on=t<tD&&cut===null;
     const R=o.R/1000*(1+1.5*Math.max(0,0.15-soc)/0.15+0.4*Math.max(0,(25-T)/25));
-    let V=ocv(ch,soc)-(on?I*R:0);
-    if(on&&V<=vc){cut=t;on=false;V=ocv(ch,soc)}
+    const E0=ocv(ch,soc);if(on&&cpw){const dsc=E0*E0-4*Pc*R;if(dsc<0){cut=t;on=false}else I=Pc/((E0+Math.sqrt(dsc))/2)}
+    if(soc<=0&&on){cut=t;on=false}
+    let V=E0-(on?I*R:0);
+    if(on&&V<=vc){cut=t;on=false;V=E0}
     let q=on?I*I*R:0;
     if(on){Ah+=I*dt/3600;Wh+=V*I*dt/3600}
     const sh=T>o.T1-15?m*cp*(0.02/60)*Math.exp(1.35e5/8.314*(1/(o.T1+273.15)-1/(T+273.15))):0;q+=sh;
@@ -267,11 +276,12 @@ function sim(o,UA,C,rest){
     if(out.length===0||t-out[out.length-1][0]>=tEnd/400)out.push([t,T,q,qo,cum/1000,mf,V,on?1:0]);
     if(T>220)break;t+=dt}
   out.cut=cut;out.Ah=Ah;out.Wh=Wh;out.vc=vc;out.tEnd=cut??Math.min(tD,t);return out}
+function vnom(ch){const v=OCV[ch]||OCV.NMC;return v.reduce((a,x)=>a+x,0)/v.length}
 function tmaxOf(r){return Math.max(...r.map(x=>x[1]))}
 function heat(ct,ge,fm,ch,C,Tp){
   hdef(fm==='Cylindrical'?'21700':fm,ch,ct);
   const isP=['PCM','Hybrid PCM'].includes(ct);$('hPCMl').style.display=isP?'':'none';
-  const o={ch,Q:+$('hQ').value||5,R:+$('hR').value||10,m:+$('hM').value||70,Ta:+$('hTa').value||25,pm:isP?(+$('hPm').value||0):0,T1:(T1C[ch]||T1C.Any)[0]};
+  const o={cpw:$('lm').value==='p',ch,Q:+$('hQ').value||5,R:+$('hR').value||10,m:+$('hM').value||70,Ta:+$('hTa').value||25,pm:isP?(+$('hPm').value||0):0,T1:(T1C[ch]||T1C.Any)[0]};
   const rest=Math.max(0,+$('hRest').value||0);
   const target=o.Ta+Math.max(0.5,(Tp??o.Ta+10)-25);
   let lo=-4,hi=2.5;for(let i=0;i<34;i++){const mid=(lo+hi)/2,tm=tmaxOf(sim(o,10**mid,C,0));if(tm>target)lo=mid;else hi=mid}
@@ -290,7 +300,7 @@ function heat(ct,ge,fm,ch,C,Tp){
   $('hstat').innerHTML=[
     [`Peak with cooling: ${tm.toFixed(1)} °C`,`${zn}${above>0?' · '+Math.round(above/60)+' min above 45 °C':''}`,zc],
     [`Delivered: ${rs.Ah.toFixed(1)} Ah (${Math.round(rs.Ah/o.Q*100)} %), ${rs.Wh.toFixed(0)} Wh`,rs.cut!=null?`cut-off ${rs.vc} V reached after ${(rs.cut/60).toFixed(0)} min; mean ${(rs.Wh/Math.max(rs.Ah,1e-9)).toFixed(2)} V`:`full discharge in ${(tD/60).toFixed(0)} min; mean ${(rs.Wh/Math.max(rs.Ah,1e-9)).toFixed(2)} V`,rs.Ah/o.Q>0.9?'z0':'z1'],
-    [`Heat generated: ${(qg/1000).toFixed(1)} kJ`,`over ${(rs.tEnd/60).toFixed(0)} min at ${C}C, ${(C*o.Q).toFixed(1)} A, peak ${Math.max(...rs.map(x=>x[2])).toFixed(1)} W`,'z0'],
+    [`Heat generated: ${(qg/1000).toFixed(1)} kJ`,`over ${(rs.tEnd/60).toFixed(0)} min at ${o.cpw?'constant power '+(C*o.Q*vnom(ch)).toFixed(1)+' W per cell (≈'+C.toFixed(2)+'C)':C+'C, '+(C*o.Q).toFixed(1)+' A'}, peak ${Math.max(...rs.map(x=>x[2])).toFixed(1)} W`,'z0'],
     [`Heat cleared ${back!=null?'in '+back.toFixed(0)+' min':'not within rest'}`,`time after discharge to return within 1 K of ${o.Ta} °C`,back!=null&&back<=rest?'z0':'z1'],
     [`${fl}: ${tf>=o.T1?'runaway onset':tf.toFixed(1)+' °C'}`,ron?`onset (${o.T1} °C) reached after ${(ron[0]/60).toFixed(0)} min`:pas?`${fzn} without the latent-heat buffer`:`${fzn} with the remaining natural convection`,fzc],
     [`Cooling conductance: ${UA>=1?UA.toFixed(2):UA.toPrecision(2)} W/K`,miss?`could not match the ${Tp.toFixed(1)} °C estimate with these cell inputs; ${o.pm>0?'with natural convection alone the PCM holds the peak lower':'even natural convection keeps the peak lower; check capacity, resistance and mass'}`:`tuned to the ${Tp!=null?Tp.toFixed(1)+' °C literature estimate':'default'}${pas?'':'; '+fl.toLowerCase()+' = '+UAf.toPrecision(2)+' W/K'}`,'z0']
@@ -370,18 +380,22 @@ function ageing(ch,C,rs,rf,Ta){
 function run(){
   const ct=$('ct').value,ge=$('ge').value,fm=$('fm').value,ch=$('ch').value,sl=$('sl').value,ev=$('ev').value,C=rate();
   let S=D.filter(s=>s.ct===ct&&(ev==='all'||s.ev==='Experiment'));
-  const P=[];
-  for(const s of S){const pen=(ge!=='Any'&&s.ge!==ge?0.6:0)+(fm!=='Any'&&s.fm!==fm?0.8:0)+(ch!=='Any'&&s.ch!==ch?0.4:0)+(sl!=='Any'&&s.sl!==sl?0.7:0);
-    for(const p of s.pts){const d=Math.abs(Math.log(p[0]/C))/Math.LN2+pen;P.push({s,p,d,w:(s.ev==='Experiment'?1.5:1)/Math.pow(0.15+d,2)})}}
+  const B=[];
+  for(const s of S){const pen=(ge!=='Any'&&s.ge!==ge?0.6:0)+(fm!=='Any'&&s.fm!==fm?0.8:0)+(ch!=='Any'&&s.ch!==ch?0.4:0)+(sl!=='Any'&&s.sl!==sl?0.7:0);for(const p of s.pts)if(ev==='all'||p[4]==='e')B.push({s,p,pen})}
+  const at=c=>{const P=B.map(b=>{const d=Math.abs(Math.log(b.p[0]/c))/Math.LN2+b.pen,Tr=b.p[5]??25;return {s:b.s,p:b.p,d,sv:Tr+(b.p[1]-Tr)*Math.pow(c/b.p[0],KS),w:(b.p[4]==='e'?1.5:1)/Math.pow(0.15+d,2)}}).sort((x,y)=>x.d-y.d);
+    const used=[],per={};for(const q of P){if((per[q.s.id]||0)>=3)continue;per[q.s.id]=(per[q.s.id]||0)+1;used.push(q);if(used.length>=12)break}
+    if(!used.length)return {P,used,m:null};const v=used.map(q=>q.sv),w=used.map(q=>q.w);return {P,used,m:wmed(v,w,.5),lo:wmed(v,w,.1),hi:wmed(v,w,.9),c}};
+  const E0=at(C);let E={...E0};HELD=null;
+  if(MONO&&E0.m!=null){const xs=[],ys=[];for(let i=0;i<=40;i++){const c=Math.exp(Math.log(0.2)+i*(Math.log(8)-Math.log(0.2))/40),e=at(c);if(e.m!=null){xs.push(Math.log(c));ys.push(e.m)}}
+    const f=pav(ys),x=Math.log(C);let fC=f[0];if(x>=xs[xs.length-1])fC=f[f.length-1];else for(let i=1;i<xs.length;i++)if(x<=xs[i]){fC=f[i-1]+(f[i]-f[i-1])*(x-xs[i-1])/(xs[i]-xs[i-1]);break}
+    const sh=fC-E0.m;if(Math.abs(sh)>=0.05){E.m+=sh;E.lo+=sh;E.hi+=sh;HELD=[E0.m,E.m]}}
+  const E1=E0,P=E.P,used=E.used;
   dims(ct,ge);more(ct,ge,fm,ch,sl,ev,C);
-  P.sort((a,b)=>a.d-b.d);
-  const used=[],per={};for(const q of P){if((per[q.s.id]||0)>=3)continue;per[q.s.id]=(per[q.s.id]||0)+1;used.push(q);if(used.length>=12)break}
-  const near=[...new Set(used.filter(q=>Math.abs(Math.log(q.p[0]/C))/Math.LN2<=1).map(q=>q.s))];
-  const nExp=near.filter(s=>s.ev==='Experiment').length;
+  const near=[...new Set(E0.used.filter(q=>Math.abs(Math.log(q.p[0]/C))/Math.LN2<=1).map(q=>q.s))];
+  const nExp=near.filter(s=>s.pts.some(p=>p[4]==='e')).length;
   let cov,cls;if(near.length>=5&&nExp>=2){cov='Good';cls='good'}else if(near.length>=2){cov='Limited';cls='lim'}else{cov='Outside';cls='out'}
   if(!used.length){['kT','kD','kP'].forEach(k=>$(k).textContent='–');$('kTr').textContent='';$('kC').innerHTML='<span class="cov out">No data</span>';$('msg').textContent='No study in the database reports this cooling system with the selected evidence filter.';draw([],[],C,null);$('cards').innerHTML='';return}
-  const v=used.map(q=>q.p[1]),w=used.map(q=>q.w);
-  const m=wmed(v,w,.5),lo=wmed(v,w,.1),hi=wmed(v,w,.9);
+  const m=E.m,lo=E.lo,hi=E.hi;
   $('kT').textContent=m.toFixed(1)+' °C';LASTT=m;$('kTr').textContent=`range ${lo.toFixed(1)}–${hi.toFixed(1)} °C`;
   const st=[...new Set(used.map(q=>q.s))];
   const rD=pred('dTmax',ct,ge,fm,ch,sl,ev,C),rP=outNA('dP',ct,ge)?null:pred('dP',ct,ge,fm,ch,sl,ev,C);
@@ -389,7 +403,8 @@ function run(){
   const pf=v=>v>=1000?(v/1000).toFixed(1)+' kPa':Math.round(v)+' Pa';
   $('kP').textContent=outNA('dP',ct,ge)?'Not applicable':rP?pf(rP.m):'not reported';$('kPn').textContent=outNA('dP',ct,ge)?'no coolant circulates':rP?`range ${pf(rP.lo)}–${pf(rP.hi)} · ${rP.n} studies`:'';
   $('kC').innerHTML=`<span class="cov ${cls}">${cov}</span>`;$('kCn').textContent=`${near.length} studies within one doubling of ${C.toFixed(1)}C, ${nExp} experimental`;
-  $('msg').textContent=cov==='Outside'?'Few published studies sit near this choice. Treat the estimate as an extrapolation and check the studies below.':cov==='Limited'?'Only a few studies sit near this choice, so the range is wide and the estimate is uncertain.':'Several studies, including experiments, sit near this choice.';
+  const heldTxt=HELD?` The nearest published values give ${HELD[0].toFixed(1)} °C; this is ${HELD[1]>HELD[0]?'raised':'lowered'} to ${HELD[1].toFixed(1)} °C so that the estimate rises, or stays level, as the rate rises (studies at high rates usually used stronger cooling).`:'';
+  $('msg').textContent=(cov==='Outside'?'Few published studies sit near this choice. Treat the estimate as an extrapolation and check the studies below.':cov==='Limited'?'Only a few studies sit near this choice, so the range is wide and the estimate is uncertain.':'Several studies, including experiments, sit near this choice.')+heldTxt;
   draw(D.filter(s=>s.ct===ct).flatMap(s=>s.pts),used.map(q=>q.p),C,[m,lo,hi]);
   heat(ct,ge,fm,ch,C,m);
   const best={};for(const q of P){if(!best[q.s.id]||q.d<best[q.s.id].d)best[q.s.id]=q}
@@ -466,8 +481,9 @@ function covTable(){
   $('cov').innerHTML=`<thead><tr><th>Cooling system</th>${FMS.map(f=>`<th>${f}</th>`).join('')}<th>All</th></tr></thead><tbody>${rows.join('')}</tbody>`;
 }
 function runLight(){const C=rate();const g=k=>$(k).value;more(g('ct'),g('ge'),g('fm'),g('ch'),g('sl'),g('ev'),C);const ct=g('ct'),ge=g('ge');if(!outNA('dP',ct,ge)){const r=pred('dP',ct,ge,g('fm'),g('ch'),g('sl'),g('ev'),C),pf=v=>v>=1000?(v/1000).toFixed(1)+' kPa':Math.round(v)+' Pa';$('kP').textContent=r?pf(r.m):'not reported';$('kPn').textContent=r?`range ${pf(r.lo)}–${pf(r.hi)} · ${r.n} studies`:''}}
-function syncR(){$('crn').value=Math.pow(10,+$('cr').value).toFixed(1);run()}
-function syncN(){$('cr').value=Math.log10(rate());run()}
+function syncR(){$('crn').value=Math.pow(10,+$('cr').value).toFixed(1);loadNote();run()}
+function syncN(){if(+$('crn').value>8)$('crn').value='8';if(+$('crn').value<0.2)$('crn').value='0.2';$('cr').value=Math.log10(rate());loadNote();run()}
+function syncL(){const p=$('lm').value==='p';$('lpw').hidden=!p;$('lcr').style.opacity=p?0.55:1;$('cr').disabled=p;$('crn').disabled=p;loadNote();run()}
 Promise.all([fetch('studies.json').then(r=>r.json()),fetch('ranges.json').then(r=>r.json())]).then(([j,rg])=>{
   D=j;RG=rg;opts($('ct'),CTS.filter(c=>D.some(s=>s.ct===c)));opts($('fm'),FMS,true);opts($('ch'),['LFP','NMC','NCA','LTO','LCO'],true);opts($('sl'),SLS,true);
   setGeo();$('crn').value='3.0';$('cr').value=Math.log10(3);covTable();
@@ -475,7 +491,9 @@ Promise.all([fetch('studies.json').then(r=>r.json()),fetch('ranges.json').then(r
 }).catch(()=>{$('msg').textContent='The study data could not be loaded.'});
 $('ct').addEventListener('change',()=>{setGeo();run()});
 ['ge','fm','ch','sl','ev'].forEach(k=>$(k).addEventListener('change',run));
-$('cr').addEventListener('input',syncR);
+$('cr').addEventListener('input',syncR);$('lm').addEventListener('change',syncL);['pP','pE'].forEach(k=>$(k).addEventListener('input',()=>{const P=+$('pP').value,E=+$('pE').value;let lim=false;if(P>0&&E>0&&P/E>8){$('pP').value=+(8*E).toFixed(2);lim=true}loadNote();if(lim)$('lhint').textContent+=' Pack power is limited to 8 × pack energy (8C).';run()}));
+['crn','pP','pE'].forEach(k=>$(k).addEventListener('keydown',e=>{if(['e','E','+','-'].includes(e.key))e.preventDefault()}));
+$('crn').addEventListener('input',()=>{const v=$('crn').value;if(v!==''&&+v>8){$('crn').value='8';$('lhint').textContent='The maximum discharge rate is 8C.';$('cr').value=Math.log10(8);run()}});
 ['hQ','hR','hM','hTa','hRest','hPm','aDOD'].forEach(k=>$(k).addEventListener('change',()=>{const g=k=>$(k).value;heat(g('ct'),g('ge'),g('fm'),g('ch'),rate(),LASTT)}));$('crn').addEventListener('change',syncN);
 const ro=new ResizeObserver(()=>{if(D.length)run()});ro.observe($('sv'));
 let TOP=[],HS=null,DL=null,AG=null;

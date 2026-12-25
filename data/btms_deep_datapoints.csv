@@ -5434,7 +5434,7 @@ mlb,1-s2.0-S1364032126008440-main,dTmax,60.17,% reduction,"ANN + NSGA-II bionic 
 mlb,1-s2.0-S1364032126008440-main,dP,25.06,% reduction,"ANN + NSGA-II bionic cold plate vs conventional channel (Zheng et al. [80]), synthesis",Table 5
 mlb,1-s2.0-S1364032126008440-main,MAE,0.007,°C,"MFPI-CNN with 10 high-fidelity samples, prediction time about 0.036 s (Jiang et al. [82]), synthesis",Table 5
 mlb,1-s2.0-S1364032126008440-main,RMSE,9.30–20.89,s,"ConvTransformer remaining time to thermal runaway (Huang et al. [84]), synthesis",Table 5
-mlb,1-s2.0-S1364032126008440-main,pump_power,2663.6 to 2097.3,J,"AMPC + RLS vs on-off control, pump energy; temperature RMSE 0.058 to 0.029 K (Fang et al. [86]), synthesis",Table 5
+mlb,1-s2.0-S1364032126008440-main,other,2663.6 to 2097.3,J,"pump energy (J), AMPC + RLS vs on-off control, pump energy; temperature RMSE 0.058 to 0.029 K (Fang et al. [86]), synthesis",Table 5
 mlb,1-s2.0-S2352152X23000853-main,other,double,-,"publications on battery fire and BTMS with ML in 2021 vs 2020, own bibliometric synthesis",Fig 2.5 / Section 2.3.3
 mlb,1-s2.0-S2352152X24020206-main,cell,"LFP prismatic, 100 Ah, 3.6 V, 200x145x27 mm, 48 cells in 3 rows, 5 mm spacing",-,pack,Section 2.1
 mlb,1-s2.0-S2352152X24020206-main,mesh,124674,cells,"grid test 46,944–191,879, Tmax 43.75–43.33 °C, error <0.23 %","Section 2.2, Fig 3"
@@ -8907,7 +8907,7 @@ sd,10-06_Osaimi_2026,other,10^7,-,mushy zone constant,Section 2.2
 sd,10-06_Osaimi_2026,valid_err,5.6,%,"max deviation surface T vs Sun et al., 16 W",Section 2.3
 sd,10-06_Osaimi_2026,valid_err,0.045,-,max abs liquid fraction difference,Section 2.3
 sd,10-06_Osaimi_2026,mesh,172046,cells,1.0 mm mesh selected; time step 0.75 s,Section 2.4
-sd,10-06_Osaimi_2026,melt_time,546,s,"working time to 60 °C, natural convection only",Section 3.1
+sd,10-06_Osaimi_2026,other,546,s,"battery working time to 60 °C (not a PCM melting time), natural convection only",Section 3.1
 sd,10-06_Osaimi_2026,melt_time,905,s,"working time, PCM only (0 fins)",Section 3.2
 sd,10-06_Osaimi_2026,melt_time,"1331, 1688, 1954, 1999",s,"working time to 60 °C, 4, 8, 12, 16 straight fins 1 mm",Section 3.2
 sd,10-06_Osaimi_2026,melt_time,450 / 3345,s,"melt onset / complete, no fins",Table 3

@@ -120,6 +120,8 @@ def scale(t):
     return "Single cell", None
 
 
+VER = pd.read_csv(HERE / "tmax_verified.csv", keep_default_na=False)
+PAP = {k: d for k, d in pd.read_csv(HERE / "tmax_verified_papers.csv", keep_default_na=False).set_index("paper").to_dict("index").items()}
 out = []
 for paper, g in L[L.folder.isin(["cold_plate", "cp2", "sd", "sd2", "pcm", "mlb", "ml", "imm"])].groupby("paper"):
     sc = S.get(paper, "")
@@ -129,23 +131,20 @@ for paper, g in L[L.folder.isin(["cold_plate", "cp2", "sd", "sd2", "pcm", "mlb",
     t = (celltxt.get(paper, "") + " " + sc).lower()
     f, size = fmt(t)
     scl, ncell = scale(t)
-    pc = [c for v in g[g.Q == "Crate"].value for c in num(v)]
-    if not pc:  # fall back to a single C-rate named in the study description
-        pc = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)\s?C\b", sc)]
+    # peak temperatures come from the paper-by-paper verification (data/tmax_verified.csv):
+    # only rows confirmed as a battery peak during discharge at a stated rate of 0.2-8C are used
     pts = []
-    for _, r in g[g.Q == "Tmax"].iterrows():
-        v = one(r.value)
-        if v is None or "%" in r.unit:
+    for _, r in VER[VER.paper == paper].iterrows():
+        if r.verdict not in ("ok", "fix") or r.bound:
             continue
-        T = v - 273.15 if r.unit.strip().startswith("K") and v > 150 else v
-        if not 15 < T < 120:
+        try:
+            c, T = float(r["C"]), float(r["T"])
+        except ValueError:
             continue
-        c = crate(r.conditions)
-        if c is None and len(set(pc)) == 1:
-            c = pc[0]
-        if c is None or not 0.1 <= c <= 20:
+        if not (0.2 <= c <= 8 and 15 < T < 120):
             continue
-        pts.append([round(c, 2), round(T, 2), r["conditions"][:90], r["where"][:30]])
+        tr = next((float(x) for x in (r.inlet, r.amb) if re.fullmatch(r"-?\d+(\.\d+)?", str(x))), None)
+        pts.append([round(c, 2), round(T, 2), str(r.orig_conditions)[:90], str(r.where)[:30], "e" if r.ev == "exp" else "s", tr])
     if not pts:
         continue
     dts = [one(v) for v, u in zip(g[g.Q == "dTmax"].value, g[g.Q == "dTmax"].unit) if "%" not in u]
@@ -156,14 +155,14 @@ for paper, g in L[L.folder.isin(["cold_plate", "cp2", "sd", "sd2", "pcm", "mlb",
         if x is not None and u.strip() in ("Pa", "kPa"):
             dps.append(x * 1e3 if u.strip() == "kPa" else x)
     rf = ref.get(paper, {})
-    exp = bool(re.search(r"\bexp", sc.lower()))
+    exp = any(p[4] == "e" for p in pts)
     val = any(g.Q == "valid_err")
     out.append(dict(id=paper, a=rf.get("a", ""), y=rf.get("y", ""), j=rf.get("j", ""), doi=rf.get("doi", ""),
                     sc=sc[:220], ct=ct, sl=scl, nc=ncell, ge=geom(ct, sc), fm=f, sz=size, ch=chem(t),
                     ev="Experiment" if exp else ("Simulation, validated" if val else "Simulation only"),
                     pts=pts, dT=round(float(np.median(dts)), 2) if dts else None,
                     dp=round(float(np.median(dps)), 1) if dps else None, nv=int(len(g)),
-                    ok=status.get(paper, "read") == "read"))
+                    ok=status.get(paper, "read") == "read", Ah=PAP.get(paper, {}).get("Ah"), ncell=PAP.get(paper, {}).get("ncells")))
 
 (OUT / "studies.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
 df = pd.DataFrame(out)

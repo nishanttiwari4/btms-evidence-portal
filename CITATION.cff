@@ -9,7 +9,7 @@ authors:
 repository-code: "https://github.com/nishanttiwari4/btms-evidence-portal"
 url: "https://nishanttiwari4.github.io/btms-evidence-portal/"
 license: MIT
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-25"
 keywords:
   - battery thermal management
